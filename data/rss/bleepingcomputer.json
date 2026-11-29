@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-11-29T14:00:14Z",
+ "updated_at": "2026-11-29T15:00:43Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-11-29T14:00:14Z",
+  "last_success_at": "2026-11-29T15:00:43Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:384e70d4be824e97d419d7d21a8f41f157501580c97871218bb776818b8c1b65",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "published_at": "2026-11-29T14:20:29Z",
+   "published_raw": "Sun, 29 Nov 2026 09:20:29 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "authors": [
+    {
+     "name": "Sponsored by Webz.io",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:db9e1de7767d7da018c824da6dd57493bd2a40ecd1a8e1ac4b99d5c436a86735",
    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
@@ -1276,48 +1297,6 @@
    "authors": [
     {
      "name": "Lawrence Abrams",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:3f0cae6c7721af8aa66c77a2d5e29d931e21f306e875ba2694cdccae841f0982",
-   "url": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft",
-   "title": "Five warning signs of ransomware breach before encryption or data theft",
-   "published_at": "2026-11-19T15:00:10Z",
-   "published_raw": "Thu, 19 Nov 2026 10:00:10 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Ransomware attacks often involve credential theft, lateral movement, and attempts to disable security controls long before encryption begins. Acronis examines five warning signs that can help defenders detect intrusions earlier, contain malicious activity, and protect critical systems and backups. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-   "authors": [
-    {
-     "name": "Sponsored by Acronis",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:cd4bf7be45d06b8fa03afe3cefcbc3e7e7827104a12424e11f6ab58342c95c59",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers",
-   "title": "Critical NGINX ‘NGINX2Root’ bugs let attackers hijack servers",
-   "published_at": "2026-11-19T14:57:24Z",
-   "published_raw": "Thu, 19 Nov 2026 09:57:24 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Two critical NGINX vulnerabilities dubbed \"nginx2root\" allow unauthenticated attackers to execute code remotely on vulnerable web servers, with researchers demonstrating how the flaws can be chained with a Linux kernel bug to gain root access. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
      "uri": "",
      "email": ""
     }
