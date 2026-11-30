@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-11-30T06:00:44Z",
+ "updated_at": "2026-11-30T07:00:46Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-11-30T06:00:44Z",
+  "last_success_at": "2026-11-30T07:00:46Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -73,7 +73,7 @@
    "categories": [
     "vulnerability"
    ],
-   "description": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2",
+   "description": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-4450081562192654236",
    "authors": [
     {
