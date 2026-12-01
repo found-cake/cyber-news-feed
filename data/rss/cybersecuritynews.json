@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-01T07:00:18Z",
+ "updated_at": "2026-12-01T08:00:19Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-01T07:00:18Z",
+  "last_success_at": "2026-12-01T08:00:19Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:213f129918f08a7f29e6b8dcf02db72fd34c7c3ef7763c369e30c70a8399faa5",
+   "url": "https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools",
+   "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies",
+   "published_at": "2026-12-01T07:44:38Z",
+   "published_raw": "Tue, 01 Dec 2026 07:44:38 +0000",
+   "categories": [
+    "AI",
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) says hackers are using AI tools such as ARTEX, PentAGI, and HexStrike to run cyberattacks faster and at greater scale. In a November 30 alert, CISA said it had observed and responded to numerous incidents involving these tools across federal civilian agencies, state, local, tribal, and territorial [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/\">CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=177155",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/CISA-says-hackers-used-AI-tools-like-ARTEX-PentAGI-HexStrike-in-Attack-Targeting-federal-agencies.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "177155",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The U.S. Cybersecurity and Infrastructure Security Agency (CISA) says hackers are using <a href=\"https://cybersecuritynews.com/hackers-use-artex/\" target=\"_blank\" rel=\"noreferrer noopener\">AI tools such as ARTEX, PentAGI, and HexStrike</a> to run cyberattacks faster and at greater scale.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In a November 30 alert, CISA said it had observed and responded to numerous incidents involving these tools across federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations in the United States.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The alert also names Cairn and Cyber Strike AI. It does not identify the federal agencies involved, give an exact incident count, or say which tool appeared in each case. <a href=\"https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">CISA describes multiple incidents</a> across several sectors, not one attack in which hackers used all five tools.</p>\n\n\n\n<p class=\"wp-block-paragraph\">CISA calls these tools agentic offensive frameworks. They use large language models to automate parts of an attack that an operator would otherwise carry out manually.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The agency says the tools do not change the weaknesses hackers target or the methods they use. Instead, automation lets attackers pursue more targets and try more routes into networks in less time.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Earlier Cyber Security News coverage of <a href=\"https://cybersecuritynews.com/fbi-reveals-hackers-artex-ai-usage/amp/\" target=\"_blank\" rel=\"noopener\">the FBI’s ARTEX warning</a> reported that attackers gained privileged access in under three hours in some cases. Privileged access gives an account broader control than a standard user has. That finding came from a separate FBI warning and does not establish how quickly the federal incidents unfolded.</p>\n\n\n\n<h2 id=\"h-ai-tools-artex-pentagi-hexstrike-target-federal-agencies\" class=\"wp-block-heading\"><strong>AI Tools ARTEX PentAGI HexStrike Target Federal Agencies</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">CISA urges organizations to remove systems from the public internet when they do not need to be reachable and to restrict access when they do. Teams should patch the highest-risk flaws first.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If a fix cannot be applied promptly, they should consider taking the affected system offline or adding controls that limit access. Federal teams can consult CISA’s risk-based patching directive and our <a href=\"https://cybersecuritynews.com/cisa-patch-vulnerabilities-3-days/amp/\" target=\"_blank\" rel=\"noopener\">coverage of the three-day patch deadline</a> for the highest-risk cases.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The agency also recommends <a href=\"https://cybersecuritynews.com/artex-ai-agents-2/\" target=\"_blank\" rel=\"noreferrer noopener\">phishing-resistant multifactor authentication</a> and retiring older sign-in methods. Public-facing devices and accounts used by applications should have access only to the internal resources they need. Separating networks into smaller sections can help stop a break-in on one system from spreading to others.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Security teams should send logs to a separate, monitored platform and protect those records from tampering. CISA recommends looking for sudden bursts of activity, security tools that have been turned off, and unusual connections to outside services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Outgoing traffic is worth checking because it may show a compromised system contacting an external service or sending data out. Teams can use logs to see whether those changes align with other signs of a break-in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">CISA also wants organizations to rehearse incident response before an attack. Exercises should cover break-ins through public-facing systems, compromised accounts,<a href=\"https://cybersecuritynews.com/fully-automated-ai-attacks/\" target=\"_blank\" rel=\"noreferrer noopener\"> misuse of application programming interface (API) permissions</a>, and exposed credentials.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Teams should know who owns each system, who can approve or carry out containment, and how to collect evidence such as disk images and memory captures. For defenders, the key question is how much damage an attacker can do before anyone notices.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Removing unnecessary internet access reduces the number of systems attackers can reach. Limiting permissions can contain the damage if an attacker gets in. Keeping separate logs helps responders determine what happened, even if the affected system’s records are no longer reliable.</p>\n\n\n\n<p class=\"has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong>Give your SOC the alert context on the latest threats to stop incidents quickly -&gt; <a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noopener\">Integrate Threat Intel from 16K SOCs</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/\">CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:ce9d6b9893700203e1b06758ad952128ff46daead6783b0f87c52ee46e131fbe",
    "url": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch",
