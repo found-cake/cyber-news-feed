@@ -1,33 +1,33 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-01T08:00:19Z",
+ "updated_at": "2026-12-01T09:00:19Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-01T08:00:19Z",
+  "last_success_at": "2026-12-01T09:00:19Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
   {
-   "id": "sha256:dc28f7b8ab3fbc261b65a06f4ac9d3f719ceb7fb39b41574b38de8c0448f04d7",
-   "url": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
-   "title": "wfx-loot Campaign Update: 30 November 2026",
-   "published_at": "2026-11-30T09:47:07Z",
-   "published_raw": "Mon, 30 Nov 2026 09:47:07 GMT",
+   "id": "sha256:88ff9b28fff4711c78adf99da083657d3cb82db839b817f6c09366fb64e437f6",
+   "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
+   "published_at": "2026-12-01T08:33:45Z",
+   "published_raw": "Tue, 01 Dec 2026 08:33:45 GMT",
    "categories": [],
-   "description": "Update on the wfx-loot GitHub Actions secret stealer: scale, status, GitHub response, and cloud persistence cleanup.",
-   "feed_id": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
+   "description": "A coordinated botnet of compromised GitHub accounts launched a widespread attack, opening seemingly harmless pull requests before pushing a malicious shell script directly to default branches. The script, dubbed \"wfx\", executed through GitHub Actions to steal secrets before the attackers quickly reverted their changes, leaving minimal traces.",
+   "feed_id": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
    "authors": [],
    "media": [
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0d3dfb3950a16aa9057b4c_6af566c804a4ab1184d3df63_image%2520(4).png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
      "kind": "thumbnail",
      "medium": ""
     },
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0d3dfb3950a16aa9057b4c_6af566c804a4ab1184d3df63_image%2520(4).png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
      "kind": "content",
      "medium": "image"
     }
@@ -124,6 +124,30 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6aff84b920eec38ad55d1a44_6aff849ef714ce5d9a1d2c24_cve-2026-123007-cover-v3.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:dc28f7b8ab3fbc261b65a06f4ac9d3f719ceb7fb39b41574b38de8c0448f04d7",
+   "url": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
+   "title": "wfx-loot Campaign Update: 30 November 2026",
+   "published_at": "2026-11-30T09:47:07Z",
+   "published_raw": "Mon, 30 Nov 2026 09:47:07 GMT",
+   "categories": [],
+   "description": "Update on the wfx-loot GitHub Actions secret stealer: scale, status, GitHub response, and cloud persistence cleanup.",
+   "feed_id": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0d3dfb3950a16aa9057b4c_6af566c804a4ab1184d3df63_image%2520(4).png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0d3dfb3950a16aa9057b4c_6af566c804a4ab1184d3df63_image%2520(4).png",
      "kind": "content",
      "medium": "image"
     }
