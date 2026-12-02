@@ -1,21 +1,45 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-02T18:00:30Z",
+ "updated_at": "2026-12-02T19:00:31Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-02T18:00:30Z",
+  "last_success_at": "2026-12-02T19:00:31Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
   {
+   "id": "sha256:b9b2b3f846ddfc3f3e488ded216bfe5eb842e836b20ff77133bff97af87363a9",
+   "url": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
+   "title": "TrojanPony: What 500 Surviving Fake Skill Forks Show",
+   "published_at": "2026-12-02T18:59:36Z",
+   "published_raw": "Wed, 02 Dec 2026 18:59:36 GMT",
+   "categories": [],
+   "description": "All 500 known TrojanPony skill forks are still on GitHub. 307 of their owners were registered in 100 minutes, and their history holds 11 loader builds.",
+   "feed_id": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b106954c4fd59e1925d21fe_6b1069336902a43240f3ce10_trojanpony-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b106954c4fd59e1925d21fe_6b1069336902a43240f3ce10_trojanpony-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
    "id": "sha256:8445fb8353a5e36d51d5a493bc356d7083ec2e544a5b1dfc6ce8ebd3edd6d702",
    "url": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
    "title": "From Developer Access to Production: The GitHub Attack Path",
-   "published_at": "2026-12-01T20:51:35Z",
-   "published_raw": "Tue, 01 Dec 2026 20:51:35 GMT",
+   "published_at": "2026-12-02T18:57:39Z",
+   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
    "categories": [],
    "description": "How stolen GitHub tokens expose Actions secrets and production access. Learn how credentials are compromised, check for impact, and respond.",
    "feed_id": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
@@ -35,35 +59,11 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:88ff9b28fff4711c78adf99da083657d3cb82db839b817f6c09366fb64e437f6",
-   "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
-   "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
-   "published_at": "2026-12-01T08:33:45Z",
-   "published_raw": "Tue, 01 Dec 2026 08:33:45 GMT",
-   "categories": [],
-   "description": "A coordinated botnet of compromised GitHub accounts launched a widespread attack, opening seemingly harmless pull requests before pushing a malicious shell script directly to default branches. The script, dubbed \"wfx\", executed through GitHub Actions to steal secrets before the attackers quickly reverted their changes, leaving minimal traces.",
-   "feed_id": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:5d3b81260cbcaa63cf0e1945664ea5951c1fdc95612f3e7c8a6526bbb448a094",
    "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
    "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
-   "published_at": "2026-11-27T12:18:58Z",
-   "published_raw": "Fri, 27 Nov 2026 12:18:58 GMT",
+   "published_at": "2026-12-02T18:57:39Z",
+   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
    "categories": [],
    "description": "PolinRider malware was force-pushed into AsyncAPI, CircuitVerse and Open Food Facts pull requests and ran in CircuitVerse's release CI. How it works, IOCs, and how to check your projects.",
    "feed_id": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
@@ -86,8 +86,8 @@
    "id": "sha256:6615e25125b13cfbabc23d2f0b53de57619c76ac2ba271b0fcf4e80d65c3818b",
    "url": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
    "title": "Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and Run Code",
-   "published_at": "2026-11-26T09:16:51Z",
-   "published_raw": "Thu, 26 Nov 2026 09:16:51 GMT",
+   "published_at": "2026-12-02T18:57:39Z",
+   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
    "categories": [],
    "description": "Drupal CVE-2026-132165 (Fail2Install) is an unauthenticated installer flaw that can reinstall a live site and run code. We reproduced the re-entry, confirmed the fix, and show how to detect and block it.",
    "feed_id": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
@@ -107,23 +107,23 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:2d9b527583111477e2b7a0d96fc2abf5441213947b300b214bd966ad2cd8e09c",
-   "url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
-   "title": "The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign",
-   "published_at": "2026-11-25T08:38:56Z",
-   "published_raw": "Wed, 25 Nov 2026 08:38:56 GMT",
+   "id": "sha256:88ff9b28fff4711c78adf99da083657d3cb82db839b817f6c09366fb64e437f6",
+   "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
+   "published_at": "2026-12-02T18:57:39Z",
+   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
    "categories": [],
-   "description": "Binance says its $6.34 billion theft began when an engineer ran a fake interview assignment on his work computer. JFrog has now exposed a fake company, AccuraSoftHire, built to run the same trick. We decoded the attacker's server history from a public Ethereum wallet and found npm packages from the interview task that stayed installable for up to seven months. Here is what to check on your developer machines.",
-   "feed_id": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "description": "A coordinated botnet of compromised GitHub accounts launched a widespread attack, opening seemingly harmless pull requests before pushing a malicious shell script directly to default branches. The script, dubbed \"wfx\", executed through GitHub Actions to steal secrets before the attackers quickly reverted their changes, leaving minimal traces.",
+   "feed_id": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
    "authors": [],
    "media": [
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
      "kind": "thumbnail",
      "medium": ""
     },
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
      "kind": "content",
      "medium": "image"
     }
@@ -134,8 +134,8 @@
    "id": "sha256:f23af9874ff4eaa683a6b58b9cdc10ac06487ed1a0c25008f6a2146538dd6e73",
    "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
    "title": "nginx2root (CVE-2026-123007): HTTP/2 Flaw Lets Attackers Run Code on Unpatched nginx Servers",
-   "published_at": "2026-11-24T10:57:03Z",
-   "published_raw": "Tue, 24 Nov 2026 10:57:03 GMT",
+   "published_at": "2026-11-25T21:52:14Z",
+   "published_raw": "Wed, 25 Nov 2026 21:52:14 GMT",
    "categories": [],
    "description": "nginx 1.31.9 and 1.30.7 fix an HTTP/2 flaw that a public exploit turns into unauthenticated code execution. See what stopped the exploit in our lab, how to patch and confirm the fix, and how to find nginx on developer machines.",
    "feed_id": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
@@ -148,6 +148,30 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6aff84b920eec38ad55d1a44_6aff849ef714ce5d9a1d2c24_cve-2026-123007-cover-v3.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:2d9b527583111477e2b7a0d96fc2abf5441213947b300b214bd966ad2cd8e09c",
+   "url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "title": "The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign",
+   "published_at": "2026-11-25T21:52:14Z",
+   "published_raw": "Wed, 25 Nov 2026 21:52:14 GMT",
+   "categories": [],
+   "description": "Binance says its $6.34 billion theft began when an engineer ran a fake interview assignment on his work computer. JFrog has now exposed a fake company, AccuraSoftHire, built to run the same trick. We decoded the attacker's server history from a public Ethereum wallet and found npm packages from the interview task that stayed installable for up to seven months. Here is what to check on your developer machines.",
+   "feed_id": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
      "kind": "content",
      "medium": "image"
     }
