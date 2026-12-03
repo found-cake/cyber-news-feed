@@ -1,15 +1,59 @@
 {
  "schema_version": 1,
  "source": "boannews",
- "updated_at": "2026-12-03T09:00:29Z",
+ "updated_at": "2026-12-03T10:00:29Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T09:00:29Z",
+  "last_success_at": "2026-12-03T10:00:29Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:4c811bd02e644535389e8ae6357f64c181ddb609a76238b1aee8af27adfb249e",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147772",
+   "title": "계정 하나 뚫린 ‘솔트웨어’… 고객사 AWS 키 유출 가능성",
+   "published_at": "2026-12-03T18:20:21Z",
+   "published_raw": "2026-12-03 18:20:21",
+   "categories": [
+    "사건·사고",
+    "긴급경보"
+   ],
+   "description": "공공기관·대학·기업의 클라우드를 운영하는 관리사업자(MSP) 솔트웨어에서 외부 해킹으로 내부 시스템이 침해됐다. 회사는 고객사 아마존웹서비스(AWS) 연동 키(액세스 키) 유출 가능성을 가정해 긴급 점검을 요청했으나, 실제 피해 확산 여부는 확인되지 않았다. 솔트웨어가 3일 보낸 고객사 공지에 따르면 지난 2일 외부 공격자가 자체 클라우드 관리 플랫폼 ‘핏클라우드’(FitCloud) 계정을 도용해 내부 시스템에 침입했다. 공격자는 이 과정에서 솔트웨어의 관리자 접속 권한(자격 증명)을 빼내 일부 고객사의 AWS 계정에 무단 접근했다",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "조재호 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:4b29e4ddcaa3297ff67eb16d8a69b302bf2ec163972f339e31f69ad34570d438",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147770",
+   "title": "“우리만 안전해선 부족” 네이버, 중소 파트너·수탁사 보안 챙긴다",
+   "published_at": "2026-12-03T18:12:35Z",
+   "published_raw": "2026-12-03 18:12:35",
+   "categories": [
+    "IT·과학",
+    "Case Study"
+   ],
+   "description": "개인정보 처리 위탁이 경영관리와 클라우드 전반으로 넓어지면서, 기업 담장 밖 파트너사와 수탁사 보안까지 챙겨야 한다는 현장 해법이 제시됐다.최성준 네이버 데이터 프로텍션 앤 프라이버시 리더는 3일 ‘제30회 해킹방지워크샵’에서 ‘점검에서 동행으로’를 주제로 발표했다. 파트너사에는 ESG 차원의 자발적 지원을, 수탁사에는 법적 관리·감독을 적용하는 이원화 전략이다. 최 리더는 “개인정보보호 수준을 함께 끌어올려 안전하게 사업하고 함께 성장하는 것이 공통 목표”라고 말했다.파트너사 지원은 ‘우리 회사만 안전해서는 충분하지 않다’는 문제",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "조재호 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:86cf551a8d42b4789c07b05b9691b61f670c9611ce3bf09f340572436599ca77",
    "url": "https://www.boannews.com/news/articleView.html?idxno=147768",
@@ -5978,28 +6022,6 @@
    "authors": [
     {
      "name": "엄호식 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:1fd917437fb58bb52cb9f28130e470aa00dda7d3d092622f7f40955492f5f81e",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147431",
-   "title": "이스트시큐리티, 앤트로픽 사이버 검증 프로그램 ‘CVP’ 합류",
-   "published_at": "2026-11-23T09:17:35Z",
-   "published_raw": "2026-11-23 09:17:35",
-   "categories": [
-    "비즈니스",
-    "보도자료"
-   ],
-   "description": "이스트소프트 보안 전문 자회사 이스트시큐리티(대표 정상원)가 앤트로픽이 추진하는 ‘사이버 검증 프로그램’(CVP)에 합류한다. 이스트시큐리티는 CVP 합류를 통해 앤트로픽 클로드를 활용해 자사 소프트웨어 및 시스템의 취약점 연구를 강화하고, 연구 결과를 ‘알약 에이전틱 엔드포인트 탐지 및 대응(EDR)’ 등 보안 제품 역량 강화에 반영하겠다고 23일 밝혔다. CVP는 앤트로픽이 검증된 보안 전문가와 조직의 사이버 방어 업무를 지원하는 프로그램이다. 참여자는 허용된 엄무 범위 안에서 사이버보안 관련 안전장치가 일부 조정된 AI 모델",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "김기찬 기자",
      "uri": "",
      "email": ""
     }
