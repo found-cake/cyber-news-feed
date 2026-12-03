@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-03T19:00:38Z",
+ "updated_at": "2026-12-03T20:00:27Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-03T17:00:31Z",
-  "last_error_at": "2026-12-03T19:00:38Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-03T20:00:27Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:3413d9847cca5470e0c0f4053f9dcc21ed289c4499582cc37d8703c479784015",
+   "url": "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested",
+   "title": "GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit",
+   "published_at": "2026-12-03T17:27:37Z",
+   "published_raw": "Thu, 03 Dec 2026 17:27:37 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability News"
+   ],
+   "description": "<p>An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more than $600,000 in damages over his use of an alleged Claude AI flaw. The founder, who goes by Orkan, said on Discord that the flaw gave him “essentially ‘unlimited’” access to Claude Opus 5.5 and that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/\">GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=178835",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/GTA-VI-PC-Port-Developer-Arrested.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "178835",
+     "content_encoded": "<p class=\"wp-block-paragraph\">An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more than $600,000 in damages over his use of an alleged Claude AI flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The founder, who goes by Orkan, said on Discord that the flaw gave him “essentially ‘unlimited’” access to Claude Opus 5.5 and that it has since been patched. The project’s administrators said separately that police arrested him. Neither Anthropic nor police have publicly confirmed those claims.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“We will not be continuing with the porting,” Orkan wrote in the shutdown announcement. In a follow-up, he said the dispute had “nothing to do with Rockstar Games” and that a company had accused him of abusing an exploit.</p>\n\n\n\n<p class=\"wp-block-paragraph\">He did not name the company or explain how it calculated the amount. <a href=\"https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Dexerto’s reporting on the Discord posts</a> did not identify a lawsuit or court order requiring him to pay.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The administrators’ announcement included a Snapchat image that appears to show officers entering a property. It does not show who was arrested or why.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large\"><img decoding=\"async\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw1c1HSXOziiq1Rplzk4BWV5HcVbeKAfyN6vC4BcCTU4TR3HEOBKs3pkOy2yehEInmKIm8ihrtIjglQEK4RYCmOhsRa0IIXXs8gOLIEMnUZxIvxJbU_qmUt80-dCBkgStXFTFv_xhTgwRZSWYB94fh-PdO7DEOF_EdAonP9eb2s0Y5zrhqodCo2UnTk3Eu/w384-h640/Discord%20-%20GTA%20VI%20PC%20Port%20Developer%20Arrested.webp\" alt=\"\"/></figure>\n</div>\n\n\n<p class=\"wp-block-paragraph\">The available data does not establish a link between the reported arrest and the damages claim. It also does not establish that Anthropic is the company seeking payment.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Anthropic’s <a href=\"https://platform.claude.com/docs/en/api/rate-limits\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">rate-limit documentation</a> distinguishes spending caps from request and token limits. Tokens measure text processed or generated.</p>\n\n\n\n<p class=\"wp-block-paragraph\">These controls are not interchangeable. Reaching a weekly allowance, exceeding a per-minute limit, and running up charges are different events. Orkan’s post does not identify which control allegedly failed or how much Claude usage was involved.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News previously covered <a href=\"https://cybersecuritynews.com/claude-code-vulnerabilities/\" target=\"_blank\" rel=\"noreferrer noopener\">documented Claude Code flaws</a> that could allow unwanted commands to run or expose API keys. Those flaws are separate from Orkan’s claim.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Discord posts provide no technical evidence of a stolen key, a billing error, or a flaw in the model itself. For teams using Claude through an API key, <a href=\"https://support.claude.com/en/articles/9767949-api-key-best-practices-keep-your-keys-safe-and-secure\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Anthropic recommends reviewing usage logs and setting spending or workspace limits where available</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Leonida Legacy was one of several fan projects that emerged as developers tried to run a leaked Xbox build on Windows. In a separate report on Foxhound, Dexerto said that the project’s developer used up their company’s weekly Claude allowance.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Hitting a subscription limit is not evidence that the limit was bypassed. Dexerto also reported that <a href=\"https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">GitHub disabled Project Leonida</a> and its forks on November 24 after a copyright complaint from Take-Two. That notice does not establish why Leonida Legacy stopped work.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Orkan also warned readers against running untrusted Windows executables. Cyber Security News has covered <a href=\"https://cybersecuritynews.com/fake-github-chatgpt-claude-malware/\" target=\"_blank\" rel=\"noreferrer noopener\">fake GitHub downloads that paired signed installers with malware</a>, showing why a familiar file name or a valid signature on one file does not make the entire download safe.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/\">GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:bd8b221d65ad4468cab58b3349ae0412d0fc14f66f8341a37b950e7e137d7774",
    "url": "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence",

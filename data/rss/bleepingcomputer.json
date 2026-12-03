@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-03T19:00:38Z",
+ "updated_at": "2026-12-03T20:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T19:00:38Z",
+  "last_success_at": "2026-12-03T20:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:e25efdb6416d37818979d1fd95ec937599d4ca8ef5839a4dc9e9c5610e28dffd",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "published_at": "2026-12-03T19:21:39Z",
+   "published_raw": "Thu, 03 Dec 2026 14:21:39 -0500",
+   "categories": [
+    "security",
+    "Linux"
+   ],
+   "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:7fb3d9e122975ff7804f9dc0786f054a186d7122ac3b5063c3b13a264f8d9432",
    "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains",
@@ -1577,49 +1599,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:e95e27eb950ea73702357c717f14ee79c99dff464d407b60520ba2e166cb119e",
-   "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets",
-   "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "published_at": "2026-11-23T20:00:20Z",
-   "published_raw": "Mon, 23 Nov 2026 15:00:20 -0500",
-   "categories": [
-    "security",
-    "Artificial Intelligence"
-   ],
-   "description": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:a0de9d3c092a62fb4ff38ac8ccc3d2e584f3f95bce1a788b6d95edf0308e1442",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials",
-   "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-   "published_at": "2026-11-23T19:42:20Z",
-   "published_raw": "Mon, 23 Nov 2026 14:42:20 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-   "authors": [
-    {
-     "name": "Lawrence Abrams",
      "uri": "",
      "email": ""
     }
