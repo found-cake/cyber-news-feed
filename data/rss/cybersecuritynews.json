@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-03T15:00:32Z",
+ "updated_at": "2026-12-03T16:00:29Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T15:00:32Z",
+  "last_success_at": "2026-12-03T16:00:29Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:550b024eed95aa70bcd7857dd5fbad2ed743ccd713c4c593eea23c8477749dba",
+   "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws",
+   "title": "Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails",
+   "published_at": "2026-12-03T15:32:43Z",
+   "published_raw": "Thu, 03 Dec 2026 15:32:43 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Microsoft"
+   ],
+   "description": "<p>Microsoft has patched three zero-click flaws in Microsoft 365 Copilot that could let an outside attacker steal confidential company data without the recipient opening a malicious email. Cato AI Labs, which calls the findings ReLeak, showed that Copilot could pull the message into a normal work request, follow instructions inside it, and send private information [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/\">Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=178732",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Copilot-Zero-Click-Flaws.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "178732",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Microsoft has patched three zero-click flaws in Microsoft 365 Copilot that could let an outside attacker steal confidential company data without the recipient opening a malicious email. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Cato AI Labs, which calls the findings ReLeak, showed that Copilot could pull the message into a normal work request, follow instructions inside it, and send private information outside the organization. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Cato says it is not aware of any customers affected by the attacks. The findings follow <a href=\"https://cybersecuritynews.com/zero-click-microsoft-365-copilot-vulnerability/\" target=\"_blank\" rel=\"noopener\">EchoLeak</a>, a zero-click Copilot flaw disclosed in June 2025 and tracked as CVE-2025-32711. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Both cases started with an email from an outside sender. What changed was what Copilot could do after reading it. ReLeak showed that file creation and code execution gave the assistant two more ways to disclose data, alongside an image-loading route similar to the one seen in EchoLeak.</p>\n\n\n\n<h2 id=\"h-microsoft-copilot-zero-click-flaws\" class=\"wp-block-heading\"><strong>Microsoft Copilot Zero-Click Flaws</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Zero-click does not mean the data is left as soon as the email arrives. In Cato’s tests, the user still had to make a normal request to Copilot. The attack started when the assistant retrieved the email as part of its search for relevant information.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The user did not have to open the message, click a link, or approve any transfer. That distinction matters because a mailbox can feed content to Copilot even when the recipient never reads it.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/prompt-injection\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Microsoft calls this indirect prompt injection</a>. The attacker puts instructions in content the assistant reads instead of typing them directly into the chat. Cato said all three ReLeak chains got past Microsoft’s protections against instructions hidden in retrieved content. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Copilot could then use the employee’s existing permissions to read internal information the outside sender could not access. The flaws did not give the sender new account permissions. They let the sender influence how Copilot used access it already had.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The first chain involved an image in a Copilot reply. The browser could load the image through Bing because Copilot’s browser policy trusted that service. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Bing then made a separate request outside Microsoft’s environment, and Cato’s test server recorded confidential data from an internal email. The browser’s policy controlled what the browser could load directly, not what the trusted service could request on its own. </p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh73Gwa0rfPGA83WrS4oDzn-hKMNVn3KOUnvVOBT0RDb_HSoBM92rBCbta0HgoJi3C3TDTx1K0A_3AK4boJEXoodZeuCWCPOm4VhTFEP-Y6zw3xalKgp3U34zHu8nXagER-zDZTfa2Tt_EIyO6Bt6-c2mUl8MkX5jWHdHaebRiXJdGVTyWMl8fFiuQKstL5/s1600/Microsoft%20Copilot%20Zero-Click%20Flaws.webp\" alt=\"Microsoft 365 Copilot 0-Click Flaws\"/><figcaption class=\"wp-element-caption\">Microsoft 365 Copilot 0-Click Flaws (Credit: Cato AI Labs)</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Earlier <a href=\"https://cybersecuritynews.com/microsoft-365-copilot-one-click-vulnerability/amp/\" target=\"_blank\" rel=\"noopener\">SearchLeak reporting</a> also identified Bing image search as a route for data theft, though that separate flaw required a click.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The second chain involved files Copilot generated and saved to OneDrive or SharePoint. Cato observed Microsoft’s background systems contacting an external server between one and eight minutes after the chat ended. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The researchers saw the behavior with Word, Excel, PowerPoint, and PDF files. No one had to open the document. The request came from Microsoft’s infrastructure, so browser controls couldn&#8217;t stop it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The third chain involved Copilot’s code interpreter, which runs code in an isolated environment called a sandbox. Microsoft describes that environment as blocking network traffic, but Cato showed that code running inside it could still send confidential data to an outside server. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Unlike the other two routes, this one did not depend on loading an image or waiting for another service to process a file.</p>\n\n\n\n<p class=\"wp-block-paragraph\">According to Cato’s disclosure timeline, the researchers reported the flaws between July 29 and August 20, 2026. Microsoft patched the code interpreter issue on September 17, the background file-processing issue on November 11, and the Bing image route on November 15. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The tests confirmed that data could leave the organization before those fixes. They did not establish that attackers stole customer data in the wild.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For Microsoft 365 administrators, the fixes close the three reported routes, but the findings still give teams a reason to review what Copilot can read and what its tools can send outside the company. </p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Microsoft’s Copilot security guidance</a> describes ways to limit which SharePoint content Copilot can find and detect prompt injection in incoming mail with Defender for Office 365 Plan 2. Those controls address different parts of the problem and should not be treated as interchangeable.<a href=\"https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth\" target=\"_blank\" rel=\"noopener\"></a></p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://genai.owasp.org/llm2026/llm012026-prompt-injection/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">OWASP’s prompt injection guidance</a> also recommends giving AI tools only the permissions they need and checking sensitive actions outside the model. ReLeak shows why that second check matters. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A filter may miss a malicious instruction, but an independent control can still stop the assistant from sending private data where it does not belong. Telling employees not to click suspicious links would not have stopped these tests.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/\">Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:c89b13d504713f7c2dfddd670dafd01e6e5eae3bba17f03c15576690e4f7fedc",
+   "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads",
+   "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
+   "published_at": "2026-12-03T15:16:08Z",
+   "published_raw": "Thu, 03 Dec 2026 15:16:08 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Privacy"
+   ],
+   "description": "<p>On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads. Investigators found that millions of deceptive ads generated billions of impressions across the European Union, exposing users to potentially severe financial losses. An impression counts each time [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/facebook-instagram-scam-ads/\">EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=178709",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/EU-Finds-Meta-Lacking-on-Scam-Ads.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "178709",
+     "content_encoded": "<p class=\"wp-block-paragraph\">On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Investigators found that millions of deceptive ads generated billions of impressions across the European Union, exposing users to potentially severe financial losses. An impression counts each time an ad is displayed, not a unique viewer or a confirmed victim. The <a href=\"https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Commission’s findings</a> are preliminary, and no fine has been imposed.</p>\n\n\n\n<h2 id=\"h-eu-warns-of-facebook-and-instagram-scam-ads\" class=\"wp-block-heading\"><strong>EU Warns of Facebook and Instagram Scam Ads</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Some ads used AI-generated or altered images and videos to impersonate public figures. They falsely claimed that those people had made money from an investment, making the offer look like a personal recommendation. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Users who clicked were typically sent to a fake website, where they could be asked to enter payment details. The Commission did not say how many users paid or how much they lost.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In a separate investigation, researchers documented <a href=\"https://cybersecuritynews.com/scammers-use-whatsapp-groups/\" target=\"_blank\" rel=\"noopener\">deepfake ads that pushed users into WhatsApp investment groups</a>. Those ads led to groups where people posing as analysts urged members to buy real stocks. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The cases show why the ad is only the first step: the request for money or a trade can come later, outside the platform where the user first saw the offer.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Commission said Meta did not properly assess how likely scam ads were to spread or how much harm they could cause. The risk remained largely unchanged across Meta’s first four annual risk reports for Facebook and Instagram. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Investigators said Meta did not do enough to detect fake accounts set up to publish large volumes of ads, often through automation. Users who spotted the ads also lacked effective tools to report them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The regulator wants Meta to verify who is behind ads, make it easier to report many suspicious ads at once, and share early warnings with trusted partners such as banks. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It also called for better training and resources for human reviewers and stronger checks to catch scam ads before and after users report them. Meta had previously announced <a href=\"https://cybersecuritynews.com/meta-new-anti-scam-tools/\" target=\"_blank\" rel=\"noopener\">plans to expand advertiser verification</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Meta rejected the findings. The company said it had removed 16 million accounts tied to criminal scam centers since last year and taken down more than 159 million scam ads over the past year.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It said 92% of those ads were removed before anyone reported them. The takedown figures do not answer the Commission’s separate question of whether Meta did enough to prevent users from seeing the ads in the first place.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The findings are part of proceedings the Commission opened in April 2024. The inquiry drew on public evidence, Meta’s responses, and complaints from regulators in Ireland, Czechia, and Austria. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Meta can review the investigation file and respond in writing, while the <a href=\"https://digital-strategy.ec.europa.eu/en/policies/dsa-board\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">European Board for Digital Services</a> will be consulted. If the Commission confirms a breach, it can impose a fine of up to 6% of Meta’s total worldwide annual turnover.  Until then, the findings put Meta’s safeguards under scrutiny without establishing a final violation.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/facebook-instagram-scam-ads/\">EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:e23a1c2e733cedefca1a4674f773a96a233fa95b0d342668d7c29bcf4e5519d3",
    "url": "https://cybersecuritynews.com/china-linked-hackers-routers",
