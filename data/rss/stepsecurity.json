@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-03T14:00:36Z",
+ "updated_at": "2026-12-03T15:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T14:00:36Z",
+  "last_success_at": "2026-12-03T15:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:434b88c6840efc0fbb034c443c514cdb0e9bb9165c1c5b95bd230281f2494d7b",
+   "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+   "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+   "published_at": "2026-12-03T14:43:05Z",
+   "published_raw": "Thu, 03 Dec 2026 14:43:05 GMT",
+   "categories": [],
+   "description": "This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories.",
+   "feed_id": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:b9b2b3f846ddfc3f3e488ded216bfe5eb842e836b20ff77133bff97af87363a9",
    "url": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
