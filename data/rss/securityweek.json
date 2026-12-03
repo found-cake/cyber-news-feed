@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-03T13:00:27Z",
+ "updated_at": "2026-12-03T14:00:36Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T13:00:27Z",
+  "last_success_at": "2026-12-03T14:00:36Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:0088a017ea992e1ca7728b9d7b1823d91aec7c6bf46942bedf36baf705c23348",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "published_at": "2026-12-03T13:51:00Z",
+   "published_raw": "Thu, 03 Dec 2026 13:51:00 +0000",
+   "categories": [
+    "Data Protection",
+    "Government",
+    "Featured",
+    "NSA",
+    "PQC",
+    "Quantum"
+   ],
+   "description": "<p>The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.</p>\n<p>The post <a href=\"https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/\">Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51192",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:6d9f16b676b936404fa209d88c193c0fcb8aab4fcbd98569ab0df676223b5a2b",
    "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso",
@@ -2055,76 +2091,6 @@
    "authors": [
     {
      "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:666c9425a09bfe91ba92f82825c4df71754bdcb575ba69983bce5a514aa94381",
-   "url": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path",
-   "title": "phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path",
-   "published_at": "2026-11-23T13:58:07Z",
-   "published_raw": "Mon, 23 Nov 2026 13:58:07 +0000",
-   "categories": [
-    "Vulnerabilities",
-    "PHP",
-    "PHPAfterShell",
-    "vulnerability"
-   ],
-   "description": "<p>If a session overwrite operation is interrupted, an attacker who controls the fresh data could trigger data deserialization and RCE.</p>\n<p>The post <a href=\"https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/\">phpAfterShell Vulnerability Revives PHP2Shell&#8217;s Attack Path</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51007",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:508496655d9b13397335508ebd78ac1dd09d3b550cb3c75183183d0896ee63de",
-   "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw",
-   "title": "GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw",
-   "published_at": "2026-11-23T13:26:22Z",
-   "published_raw": "Mon, 23 Nov 2026 13:26:22 +0000",
-   "categories": [
-    "Malware & Threats",
-    "Network Security",
-    "exploited",
-    "GL.iNet",
-    "KVM",
-    "vulnerability"
-   ],
-   "description": "<p>Attackers abused a flaw in the GoodCloud remote management service to push malware to devices, and cleaning them requires new firmware.</p>\n<p>The post <a href=\"https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/\">GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51005",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
      "uri": "",
      "email": ""
     }
