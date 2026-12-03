@@ -1,15 +1,118 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-03T12:00:29Z",
+ "updated_at": "2026-12-03T13:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-03T12:00:29Z",
+  "last_success_at": "2026-12-03T13:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:6d9f16b676b936404fa209d88c193c0fcb8aab4fcbd98569ab0df676223b5a2b",
+   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso",
+   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "published_at": "2026-12-03T12:23:15Z",
+   "published_raw": "Thu, 03 Dec 2026 12:23:15 +0000",
+   "categories": [
+    "CISO Conversations",
+    "CISO Strategy",
+    "CISO"
+   ],
+   "description": "<p>Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.</p>\n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/\">CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51147",
+   "authors": [
+    {
+     "name": "Kevin Townsend",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:52bf0a1f48a39332a9d893baa68c05c57f6c8db2452df96b3d016b87e7b47ee0",
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "published_at": "2026-12-03T12:13:50Z",
+   "published_raw": "Thu, 03 Dec 2026 12:13:50 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "Django",
+    "Django4Shell",
+    "vulnerability"
+   ],
+   "description": "<p>Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.</p>\n<p>The post <a href=\"https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/\">Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51189",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:9dea857b7a6fa24463ff502ef5c20ff4e6ce519ba3ea39dd4c22b4549d25cdeb",
+   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "published_at": "2026-12-03T12:01:49Z",
+   "published_raw": "Thu, 03 Dec 2026 12:01:49 +0000",
+   "categories": [
+    "Data Breaches",
+    "Accenture",
+    "data breach",
+    "Featured",
+    "Inc Ransom",
+    "Ransomware"
+   ],
+   "description": "<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p>\n<p>The post <a href=\"https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/\">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51187",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:c220369ac61027d4156d247f3f2f9152481b8d6af5413f3ae718aaa1f9137b7d",
    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform",
@@ -2019,42 +2122,6 @@
    ],
    "description": "<p>Attackers abused a flaw in the GoodCloud remote management service to push malware to devices, and cleaning them requires new firmware.</p>\n<p>The post <a href=\"https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/\">GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51005",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:d3541bec95e7fea7f80b007954bdbee01b5315435f64e903a2e4f941d5f4b188",
-   "url": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos",
-   "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-   "published_at": "2026-11-23T12:16:20Z",
-   "published_raw": "Mon, 23 Nov 2026 12:16:20 +0000",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Breaches",
-    "AI",
-    "data breach",
-    "data leak",
-    "Dragos"
-   ],
-   "description": "<p>Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/\">AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51003",
    "authors": [
     {
      "name": "Eduard Kovacs",
