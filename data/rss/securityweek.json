@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-04T10:01:02Z",
+ "updated_at": "2026-12-04T11:01:03Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-04T10:01:02Z",
+  "last_success_at": "2026-12-04T11:01:03Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:3c166e5c4e881e5430e58259989a7cefadc2c11210daf1619ee21c21e8ed6014",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "published_at": "2026-12-04T10:51:24Z",
+   "published_raw": "Fri, 04 Dec 2026 10:51:24 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "JetBrains",
+    "TeamCity",
+    "vulnerability"
+   ],
+   "description": "<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>\n<p>The post <a href=\"https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/\">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51207",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:d8ddb310c8c2e11a00cd2987b07273df5ac5935fc2412ef7063bd930049667c0",
+   "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban",
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "published_at": "2026-12-04T10:42:06Z",
+   "published_raw": "Fri, 04 Dec 2026 10:42:06 +0000",
+   "categories": [
+    "Government",
+    "Ransomware",
+    "ban",
+    "Featured",
+    "UK"
+   ],
+   "description": "<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/\">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51205",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:3b5794ee90db264ced630a6fa807b9f9f3c3d113d93a7065eb67ad1ec5513597",
    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
@@ -2085,80 +2155,6 @@
    ],
    "description": "<p>Hackers stole personal information from the company’s customer portal and supplier relationship management platform.</p>\n<p>The post <a href=\"https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/\">1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51027",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:8e94987797ee0959368e599663c7bb086d3807d92ab49f7ffb55df070d59bbc7",
-   "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking",
-   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-   "published_at": "2026-11-24T10:44:44Z",
-   "published_raw": "Tue, 24 Nov 2026 10:44:44 +0000",
-   "categories": [
-    "ICS/OT",
-    "Vulnerabilities",
-    "Bluetooth",
-    "braking",
-    "Featured",
-    "ICS",
-    "truck",
-    "vulnerability"
-   ],
-   "description": "<p>Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents.</p>\n<p>The post <a href=\"https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/\">Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51025",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:13aac15fdd3f1ab0ac58ab109602dd8a9600f1a9788efc82255b2612529a4468",
-   "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine",
-   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-   "published_at": "2026-11-24T10:35:04Z",
-   "published_raw": "Tue, 24 Nov 2026 10:35:04 +0000",
-   "categories": [
-    "ICS/OT",
-    "Australia",
-    "cyberattack",
-    "Featured",
-    "mining",
-    "Peninsula Energy"
-   ],
-   "description": "<p>The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.</p>\n<p>The post <a href=\"https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/\">Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51022",
    "authors": [
     {
      "name": "Ionut Arghire",
