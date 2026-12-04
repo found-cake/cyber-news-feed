@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-04T18:01:03Z",
+ "updated_at": "2026-12-04T19:01:02Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-04T18:01:03Z",
+  "last_success_at": "2026-12-04T19:01:02Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "published_at": "2026-12-04T18:09:49Z",
+   "published_raw": "Fri, 04 Dec 2026 13:09:49 -0500",
+   "categories": [
+    "security",
+    "Google"
+   ],
+   "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:73cedc03e63019965669b96910df83f90299a2937bd722561fb3824efe0da94c",
    "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
@@ -1616,28 +1638,6 @@
    ],
    "description": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
    "feed_id": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:bdaf2dfefc0dfe88407e62bbcdaa0121eee448aa2f86cc851a05ddea4467b703",
-   "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems",
-   "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-   "published_at": "2026-11-24T18:59:52Z",
-   "published_raw": "Tue, 24 Nov 2026 13:59:52 -0500",
-   "categories": [
-    "security",
-    "Education"
-   ],
-   "description": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
    "authors": [
     {
      "name": "Bill Toulas",
