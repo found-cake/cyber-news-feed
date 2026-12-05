@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-05T11:00:26Z",
+ "updated_at": "2026-12-05T12:00:25Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-05T11:00:26Z",
+  "last_success_at": "2026-12-05T12:00:25Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:d16ef013a64341e6668aab987416b2c5bba701e0474425655098ee3dadd50bf1",
+   "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
+   "published_at": "2026-12-05T11:06:42Z",
+   "published_raw": "Sat, 05 Dec 2026 11:06:42 GMT",
+   "categories": [],
+   "description": "910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub.",
+   "feed_id": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:434b88c6840efc0fbb034c443c514cdb0e9bb9165c1c5b95bd230281f2494d7b",
    "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
