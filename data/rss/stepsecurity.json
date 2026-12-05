@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-05T21:00:30Z",
+ "updated_at": "2026-12-05T22:00:24Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-05T21:00:30Z",
+  "last_success_at": "2026-12-05T22:00:24Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -172,54 +172,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:f23af9874ff4eaa683a6b58b9cdc10ac06487ed1a0c25008f6a2146538dd6e73",
-   "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
-   "title": "nginx2root (CVE-2026-123007): HTTP/2 Flaw Lets Attackers Run Code on Unpatched nginx Servers",
-   "published_at": "2026-11-25T21:52:14Z",
-   "published_raw": "Wed, 25 Nov 2026 21:52:14 GMT",
-   "categories": [],
-   "description": "nginx 1.31.9 and 1.30.7 fix an HTTP/2 flaw that a public exploit turns into unauthenticated code execution. See what stopped the exploit in our lab, how to patch and confirm the fix, and how to find nginx on developer machines.",
-   "feed_id": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6aff84b920eec38ad55d1a44_6aff849ef714ce5d9a1d2c24_cve-2026-123007-cover-v3.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6aff84b920eec38ad55d1a44_6aff849ef714ce5d9a1d2c24_cve-2026-123007-cover-v3.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:2d9b527583111477e2b7a0d96fc2abf5441213947b300b214bd966ad2cd8e09c",
-   "url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
-   "title": "The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign",
-   "published_at": "2026-11-25T21:52:14Z",
-   "published_raw": "Wed, 25 Nov 2026 21:52:14 GMT",
-   "categories": [],
-   "description": "Binance says its $6.34 billion theft began when an engineer ran a fake interview assignment on his work computer. JFrog has now exposed a fake company, AccuraSoftHire, built to run the same trick. We decoded the attacker's server history from a public Ethereum wallet and found npm packages from the interview task that stayed installable for up to seven months. Here is what to check on your developer machines.",
-   "feed_id": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afc104b00c3796d657efd84_6afc1024a3e5238386d1fbb4_accurasofthire-cover-v3.png",
      "kind": "content",
      "medium": "image"
     }
