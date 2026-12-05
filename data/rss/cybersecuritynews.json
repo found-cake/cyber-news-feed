@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-05T19:00:29Z",
+ "updated_at": "2026-12-05T20:00:26Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-05T18:00:25Z",
-  "last_error_at": "2026-12-05T19:00:29Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-05T20:00:26Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:fd865db5e769aae55ac9c08d2e11da47125ddd4973dc5d639c81643bc3277abc",
+   "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses",
+   "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+   "published_at": "2026-12-05T18:25:15Z",
+   "published_raw": "Sat, 05 Dec 2026 18:25:15 +0000",
+   "categories": [
+    "Cyber AI",
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the findings do not pose an [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/\">OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=179420",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenAI-and-Anthropic-Cryptography-Weaknesses.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "179420",
+     "content_encoded": "<p class=\"wp-block-paragraph\">OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the findings do not pose an immediate threat to the public and do not affect U.S. post-quantum cryptography standards.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The companies reported their findings to the U.S. government and consulted officials on what to disclose and when. A December 2 <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">joint statement from U.S. cybersecurity agencies</a> acknowledged discoveries affecting some cryptography in use but said recent AI advances did not present an immediate and widespread threat.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The companies have not publicly disclosed which algorithms are affected or explained how their models revealed the weaknesses.</p>\n\n\n\n<h2 id=\"h-openai-and-anthropic-confirm-cryptography-weaknesses\" class=\"wp-block-heading\"><strong>OpenAI and Anthropic Confirm Cryptography Weaknesses </strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">A weakness in the mathematics differs from a coding error in a single product. Updating one application can fix an implementation error, but a weakness in the design may affect multiple products that rely on the same method.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Without more details, website operators cannot tell from the announcement whether their HTTPS certificates, VPNs, or software-signing systems use the affected cryptography. The disclosure does not say that anyone has decrypted internet traffic.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In their <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">joint disclosure</a>, OpenAI and Anthropic said they had restricted access to the findings and tightened security around their most capable models. They are also adding safeguards to commercial and internal models to limit their use in developing attacks on widely used cryptography.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Both companies said they would move their own systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems moving sooner.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Post-quantum cryptography uses methods designed to resist attacks from future quantum computers. As Cyber Security News explained in its <a href=\"https://cybersecuritynews.com/nist-post-quantum-cryptography-guidance/\" target=\"_blank\" rel=\"noreferrer noopener\">coverage of NIST’s migration guidance</a>, ML-KEM helps two systems establish a shared secret for encryption.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ML-DSA and SLH-DSA provide digital signatures, which verify who signed software or data and whether it has changed. Upgrading how a connection sets up encryption does not also upgrade the signature used to verify a server’s identity.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The companies said the discoveries were unrelated to Anthropic’s separate research on lattice cryptography.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://cybersecuritynews.com/nsa-post-quantum-cryptography/\" target=\"_blank\" rel=\"noreferrer noopener\">NSA’s December 2 advisory announcement</a> urged national security system operators to accelerate the transition. The agency warned that adversaries already collect encrypted information in the hope of decrypting it later.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It also singled out firmware signatures, which devices use to verify updates, and hardware trust mechanisms because replacing their cryptography can require replacing the equipment itself.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The shift is already reaching web infrastructure. Cyber Security News reported that <a href=\"https://cybersecuritynews.com/lets-encrypt-quantum-safe-https-certificates/\" target=\"_blank\" rel=\"noreferrer noopener\">Let’s Encrypt is accelerating work on post-quantum HTTPS certificates</a>, with early February 2027 as a target rather than a confirmed launch date.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The rollout depends partly on browser support, illustrating why changing how websites prove their identity takes coordination across providers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Security teams need not wait for the affected algorithms to be named. They can inventory where public-key cryptography is used, ask vendors which products support NIST’s standards, and identify equipment that cannot be upgraded.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Prioritizing systems that protect data that must remain confidential for years gives teams a concrete starting point without assuming that today’s encrypted connections have been compromised.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/\">OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:9c75344e84760dba21240d5c1861e88ab41deb82e384a3104cfed12da15a1540",
    "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited",
