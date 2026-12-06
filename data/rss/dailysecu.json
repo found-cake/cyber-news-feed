@@ -1,15 +1,78 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-06T02:00:24Z",
+ "updated_at": "2026-12-06T03:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-06T02:00:24Z",
+  "last_success_at": "2026-12-06T03:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:9595db6009a910f15738a76a591e45b42e8a835a1fa80c236f3bb6395006fcdf",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+   "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+   "published_at": "2026-12-06T11:03:52Z",
+   "published_raw": "2026-12-06 11:03:52",
+   "categories": [
+    "이슈"
+   ],
+   "description": "네트워크 장비 제조사 지엘아이넷(GL.iNet)이 해킹 피해를 조사하면서 고객 공유기에 원격 명령을 내릴 수 있는 연결을 직접 사용했다고 밝혔다.회사는 12월 4일 사고 경과를 공개하고, 고객 장비의 로그에서 발견된 일부 외부 연결이 자사 조사 활동에서 발생했다고 설명했다. 사건의 발단은 원격 관리 서비스 굿클라우드(GoodCloud) 침해였다. 회사는 11월 20일 이상 활동을 탐지했다. 조사 결과 공격자가 굿클라우드의 결함을 악용해 연결된 일부 공유기와 원격 KVM 장비에 무단 명령을 보냈으며, 일부 장비에서는 악성코드도 발견됐",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:1f6d1dd9bc181a324812189f9f4a762c90f3fe6d715d8bbf5d7ab3f8c9a6e54a",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
+   "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
+   "published_at": "2026-12-06T10:57:01Z",
+   "published_raw": "2026-12-06 10:57:01",
+   "categories": [
+    "이슈"
+   ],
+   "description": "리눅스 서버에서 특정 IPv6 통신이 방화벽의 접근 제한을 우회할 수 있는 취약점이 공개됐다.레드햇은 12월 4일 보안 권고를 내고 장기지원 대상인 레드햇 엔터프라이즈 리눅스(RHEL) 7에도 수정 커널을 배포했다. 취약점 식별번호는 CVE-2026-139281이다. 문제는 리눅스 커널이 네트워크 연결을 추적하는 과정에서 발생한다. 특정 조건에서는 방화벽이 확인한 목적지 포트와 패킷이 실제 전달되는 포트가 달라진다. 이 때문에 외부 접속을 막아 둔 서비스에도 통신이 도달할 수 있다. 레드햇은 이 결함을 ‘치명적’으로 분류했고, 아마",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:96a4cb0492866e97b77d1d1377729aad0816dcf7649add38907dbb78cc34ae25",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+   "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
+   "published_at": "2026-12-06T10:53:33Z",
+   "published_raw": "2026-12-06 10:53:33",
+   "categories": [
+    "이슈"
+   ],
+   "description": "일본 상장사 크루즈(CROOZ)의 업무용 클라우드에서 호텔 투숙객의 여권번호와 전·현직 임직원의 급여이체 관련 정보 등이 유출됐다. 크루즈는 12월 4일 적시공시를 통해 외부인이 11월 23일부터 26일까지 그룹의 클라우드 서버에 무단 접근해 파일 일부를 빼낸 사실을 확인했다고 밝혔다. 유출된 호텔 사업 관련 기록은 약 4,000건으로 이름, 생년월일, 국적, 여권번호 등이 포함됐다. 전자상거래 사업 위탁업체의 연락처와 은행 계좌 등 약 150건, 퇴직자를 포함한 그룹 임직원의 주소·긴급연락처·급여이체 관련 정보 등 약 1,000건",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:2db10ad9fdaf005860a92a2db54d83d9faeb2a0091a067411c40ff16772c9ae9",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209998",
