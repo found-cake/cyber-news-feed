@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-07T18:00:40Z",
+ "updated_at": "2026-12-07T19:00:43Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-07T18:00:40Z",
+  "last_success_at": "2026-12-07T19:00:43Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:5e1d08f834adf7c625c5143aeafc552273cd865bca47a9b5d6e04266bf1982e7",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "published_at": "2026-12-07T18:25:28Z",
+   "published_raw": "Mon, 07 Dec 2026 13:25:28 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "authors": [
+    {
+     "name": "Bill Toulas",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:d31e58d9e5e77c553fbf62098e41189b8aacb09e69603ed27d1aa19b33de1d89",
    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem",
@@ -95,9 +116,9 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:9d72acd79e5bf25db9cd5e634d61c8d346312cf5fd54f485cf4f30283a3f4b36",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "id": "sha256:a230d2539242b1ad5239b3858f75bbe05d6d0d74d9b253a4341d961a096a3190",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
    "published_at": "2026-12-07T09:34:17Z",
    "published_raw": "Mon, 07 Dec 2026 04:34:17 -0500",
    "categories": [
@@ -105,7 +126,7 @@
     "Microsoft"
    ],
    "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "authors": [
     {
      "name": "Sergiu Gatlan",
@@ -301,6 +322,28 @@
    "authors": [
     {
      "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:9d72acd79e5bf25db9cd5e634d61c8d346312cf5fd54f485cf4f30283a3f4b36",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "published_at": "2026-12-07T09:34:17Z",
+   "published_raw": "Mon, 07 Dec 2026 04:34:17 -0500",
+   "categories": [
+    "security",
+    "Microsoft"
+   ],
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan",
      "uri": "",
      "email": ""
     }
@@ -1538,27 +1581,6 @@
    "authors": [
     {
      "name": "Lawrence Abrams",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:9e1e908954fec7720e5552a07dd32f1e9865b444f6e59b0f0114e7257ceba9d5",
-   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "published_at": "2026-11-27T18:57:42Z",
-   "published_raw": "Fri, 27 Nov 2026 13:57:42 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
      "uri": "",
      "email": ""
     }
