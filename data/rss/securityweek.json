@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-07T07:00:25Z",
+ "updated_at": "2026-12-07T08:00:24Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-07T07:00:25Z",
+  "last_success_at": "2026-12-07T08:00:24Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:b24b8e88084fd72fb30de52b1578512f46a81457b815c15ad1b61c125f54df1f",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "published_at": "2026-12-07T07:48:45Z",
+   "published_raw": "Mon, 07 Dec 2026 07:48:45 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "Exchange",
+    "exploited",
+    "Featured",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51244",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:52730fd2110dafc71fde5ce1d48a77aa5ae0c767ca0d2e53ef7cc0844573bf70",
    "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead",
@@ -1556,78 +1592,6 @@
    "authors": [
     {
      "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:ae2c9dfba41e1efb8a46ce0c735db2d2082ce865f158d53f87efb53df392cd69",
-   "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach",
-   "title": "Hex Package Manager Warns of Potential Data Breach",
-   "published_at": "2026-11-27T07:44:49Z",
-   "published_raw": "Fri, 27 Nov 2026 07:44:49 +0000",
-   "categories": [
-    "Data Breaches",
-    "Vulnerabilities",
-    "data breach",
-    "Elixir and Erlang",
-    "exploited",
-    "Hex",
-    "vulnerability"
-   ],
-   "description": "<p>A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.</p>\n<p>The post <a href=\"https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/\">Hex Package Manager Warns of Potential Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51098",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:0434c971935f3bbd7a68f9de6570ff5bca1ad999d70ed55bf0e1e83d44ec632a",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
-   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-   "published_at": "2026-11-27T07:36:14Z",
-   "published_raw": "Fri, 27 Nov 2026 07:36:14 +0000",
-   "categories": [
-    "Data Breaches",
-    "cyberattack",
-    "data breach",
-    "Featured",
-    "SAP"
-   ],
-   "description": "<p>SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.</p>\n<p>The post <a href=\"https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/\">SAP Confirms Cyberattack, Source Code Reportedly Compromised  </a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51096",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
      "uri": "",
      "email": ""
     }
