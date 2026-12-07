@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-07T17:00:41Z",
+ "updated_at": "2026-12-07T18:00:40Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-07T17:00:41Z",
+  "last_success_at": "2026-12-07T18:00:40Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -14,21 +14,32 @@
    "id": "sha256:21664ffe9b676f5f9c318cb62abdf1466af7adcf9d1fe33f5b319d945cba1c5e",
    "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
    "title": "Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When GitHub Pushed Back",
-   "published_at": "2026-12-07T16:43:27Z",
-   "published_raw": "Mon, 07 Dec 2026 16:43:27 GMT",
+   "published_at": "2026-12-07T17:16:56Z",
+   "published_raw": "Mon, 07 Dec 2026 17:16:56 GMT",
    "categories": [],
    "description": "Rebuilt from public GitHub data: 25 recovered payloads, a canary that beat GitHub's detection, and the commit tell that could have caught the HashiCorp CI attack.",
    "feed_id": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
    "authors": [],
-   "media": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b16e8451b28d1c27320ce09_6b16e81f7f07fc5bf00480eb_hashicorp-ci-attack-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b16e8451b28d1c27320ce09_6b16e81f7f07fc5bf00480eb_hashicorp-ci-attack-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
    "source_metadata": {}
   },
   {
    "id": "sha256:fb4f588559cfe8f2c5c08e387fafb07b60a1cac55e8114d6ad411cd6788932a4",
    "url": "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
    "title": "Introducing On-Device Firewall: Block Public Registries and Malicious Domains on Developer Machines",
-   "published_at": "2026-12-07T14:22:56Z",
-   "published_raw": "Mon, 07 Dec 2026 14:22:56 GMT",
+   "published_at": "2026-12-07T17:16:56Z",
+   "published_raw": "Mon, 07 Dec 2026 17:16:56 GMT",
    "categories": [],
    "description": "On-Device Firewall blocks public package registries and malicious domains on developer machines, so every npm and pip install goes through Secure Registry.",
    "feed_id": "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
@@ -41,6 +52,54 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b16bf974871e1d81a734b2c_image%20(161).png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:d16ef013a64341e6668aab987416b2c5bba701e0474425655098ee3dadd50bf1",
+   "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
+   "published_at": "2026-12-07T17:16:56Z",
+   "published_raw": "Mon, 07 Dec 2026 17:16:56 GMT",
+   "categories": [],
+   "description": "910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub.",
+   "feed_id": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:434b88c6840efc0fbb034c443c514cdb0e9bb9165c1c5b95bd230281f2494d7b",
+   "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+   "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+   "published_at": "2026-12-07T17:16:56Z",
+   "published_raw": "Mon, 07 Dec 2026 17:16:56 GMT",
+   "categories": [],
+   "description": "This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories.",
+   "feed_id": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
      "kind": "content",
      "medium": "image"
     }
@@ -65,54 +124,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b162f860a4c59fd96e8b47b_SCR-20261207-itvf.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:d16ef013a64341e6668aab987416b2c5bba701e0474425655098ee3dadd50bf1",
-   "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
-   "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
-   "published_at": "2026-12-05T11:06:42Z",
-   "published_raw": "Sat, 05 Dec 2026 11:06:42 GMT",
-   "categories": [],
-   "description": "910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub.",
-   "feed_id": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b13eb33131960a210153fe6_6b13eb1f60504ff22fa29f4d_miou-agent-starts-it-cover.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:434b88c6840efc0fbb034c443c514cdb0e9bb9165c1c5b95bd230281f2494d7b",
-   "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
-   "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
-   "published_at": "2026-12-03T14:43:05Z",
-   "published_raw": "Thu, 03 Dec 2026 14:43:05 GMT",
-   "categories": [],
-   "description": "This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories.",
-   "feed_id": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b117dc66886f057e5388213_Gemini%20CLI%20CVE-2026-85259%20cover%201280x720%20(thumbnail).png",
      "kind": "content",
      "medium": "image"
     }
