@@ -1,15 +1,59 @@
 {
  "schema_version": 1,
  "source": "boannews",
- "updated_at": "2026-12-08T07:00:40Z",
+ "updated_at": "2026-12-08T08:00:40Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-08T07:00:40Z",
+  "last_success_at": "2026-12-08T08:00:40Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:a86cf63838acc6153bbd0efcdf415aed81e1f8dd10ce9fa41606286edfbd8048",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147857",
+   "title": "패스워드 매니저 고객정보 유출로 '서버' 리스크 부각... 한국 주도 국제표준 X.qspm 주목",
+   "published_at": "2026-12-08T16:13:24Z",
+   "published_raw": "2026-12-08 16:13:24",
+   "categories": [
+    "비즈니스",
+    "보도자료"
+   ],
+   "description": "글로벌 패스워드 매니저인 원패스워드(1Password)의 고객정보 유출 사고를 계기로, 사용자 정보를 보관하는 중앙 서버 자체가 공격 대상이 된다는 점이 다시 확인되면서 한국이 주도하는 '서버리스 패스워드 매니저' 국제표준에 관심이 모이고 있다.원패스워드 사고, 비밀번호가 아닌 ‘서버의 회원 정보’가 털렸다원패스워드는 11월 19일 직원의 회사 GitHub 계정이 탈취된 정황을 조사하기 시작했으며 공격자가 이 계정으로 소스코드에 접근하고 백엔드 서비스에 악성코드를 배포해 고객 관리 데이터를 내려받았다고 밝혔다. 유출 항목은 고객 이",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "원병철 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:3ad30e0e270cc7b495713b4281325d083734ec71014d52d9a04765741a7434e4",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147856",
+   "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+   "published_at": "2026-12-08T16:06:00Z",
+   "published_raw": "2026-12-08 16:06:00",
+   "categories": [
+    "사건·사고",
+    "긴급경보"
+   ],
+   "description": "간편결제 서비스 ‘페이코’를 운영하는 NHN페이코에서 해킹 공격으로 인해 570만건 이상의 개인정보가 유출되는 대규모 사고가 발생했다. NHN페이코는 5일 외부인의 비인가 접근을 통한 악성코드 설치로 개인정보 유출 사실을 확인했다고 8일 밝혔다. 사고 경위를 보면, 11월 29일 오전 5시25분 NHN페이코가 이용하는 전산 인프라 서비스에 외부 해커가 공격을 시도했다. 이후 보안 취약점을 악용해 관리자 권한을 탈취, 서버 관리 영역에 악성 프로그램을 설치했다. 이 과정에서 지난 5일 NHN페이코 서버에 저장된 개인정보가 외부로 유출",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "김기찬 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:7a743b3517402794211ec2daffa1b4bb2353f5799faf5589f71f7a4245448701",
    "url": "https://www.boannews.com/news/articleView.html?idxno=147839",
@@ -4555,28 +4599,6 @@
    "authors": [
     {
      "name": "강초희 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:b4f1db4f5d5c6ed80fbd44da46cba1f3f568bfb444bbe2a06115612deff58964",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147476",
-   "title": "[2026 보안 이슈 결산-9] AI가 진화시킨 영상보안, 신뢰성이 화두로",
-   "published_at": "2026-11-28T07:54:00Z",
-   "published_raw": "2026-11-28 07:54:00",
-   "categories": [
-    "시큐리티월드",
-    "인사이트"
-   ],
-   "description": "2026년 국내 영상보안 시장은 생성형 AI와 엣지 AI를 중심으로 기술 혁신과 보안 강화를 동시에 경험한 한 해였다. 영상 속 상황을 이해하고 설명하는 AI 관제 기술이 공공과 민간 현장에 빠르게 확산된 반면, IP 카메라 해킹과 개인정보 유출 우려가 커지면서 보안 인증 강화와 공급망 리스크 대응 역시 업계 주요 과제로 떠올랐다.생성형·엣지 AI로 진화한 지능형 관제시각언어모델(VLM)을 활용한 영상관제 기술은 올해 영상보안 시장에서 가장 주목받은 변화 중 하나였다. 생성형 AI는 단순 객체 인식을 넘어 행동과 주변 환경을 종합적",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "엄호식 기자",
      "uri": "",
      "email": ""
     }
