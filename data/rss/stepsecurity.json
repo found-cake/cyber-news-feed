@@ -1,21 +1,45 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-08T16:00:43Z",
+ "updated_at": "2026-12-08T17:00:45Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-08T16:00:43Z",
+  "last_success_at": "2026-12-08T17:00:45Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
   {
+   "id": "sha256:209339f61b684ae45680fc0586d48d1bbe85a8390cd66f235db603be232bbbdb",
+   "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+   "title": "Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines",
+   "published_at": "2026-12-08T16:51:50Z",
+   "published_raw": "Tue, 08 Dec 2026 16:51:50 GMT",
+   "categories": [],
+   "description": "Mops Stealer copies .claude, .codex and .gemini folders. How to detect it on Windows endpoints and developer machines, with KQL queries and IOCs.",
+   "feed_id": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1831b9db6aaf966ed1118a_6b1831946c6c5c4390cb70b7_mops-stealer-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1831b9db6aaf966ed1118a_6b1831946c6c5c4390cb70b7_mops-stealer-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
    "id": "sha256:21664ffe9b676f5f9c318cb62abdf1466af7adcf9d1fe33f5b319d945cba1c5e",
    "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
    "title": "Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
-   "published_at": "2026-12-08T15:16:22Z",
-   "published_raw": "Tue, 08 Dec 2026 15:16:22 GMT",
+   "published_at": "2026-12-08T16:37:32Z",
+   "published_raw": "Tue, 08 Dec 2026 16:37:32 GMT",
    "categories": [],
    "description": "Rebuilt from public GitHub data: 25 recovered payloads, a canary that got past held workflows, and the commit tell that could have caught the HashiCorp CI attack.",
    "feed_id": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
