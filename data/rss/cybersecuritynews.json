@@ -1,15 +1,49 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-08T03:00:45Z",
+ "updated_at": "2026-12-08T04:00:41Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-08T02:00:40Z",
-  "last_error_at": "2026-12-08T03:00:45Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-08T04:00:41Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:ed877d209c2ead2872346060a66544cd5221f8284971ba85819a7fd3523d7255",
+   "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand",
+   "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+   "published_at": "2026-12-08T02:37:24Z",
+   "published_raw": "Tue, 08 Dec 2026 02:37:24 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero. The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/\">Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=180166",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Nestle-Faces-80-Million-Ransom-Demand.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "180166",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data was stolen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A Nestlé spokesperson <a href=\"https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">told AFP</a> that the company had brought in outside cybersecurity specialists and found no impact on operations. The ransom demand came from Emperador’s leak-site post, not from Nestlé’s statement. Cyber Security News previously reported a separate, unverified <a href=\"https://cybersecuritynews.com/emperador-ransomware-group-claim/\" target=\"_blank\" rel=\"noreferrer noopener\">Emperador data theft claim against Budweiser maker AB InBev</a>.</p>\n\n\n\n<h2 id=\"h-nestle-breach-claim\" class=\"wp-block-heading\"><strong>Nestlé Breach Claim</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Emperador claims it holds 51 GB of data across 360,000 files, including 987,909 records it describes as employee files, 138,421 ID photos and 24.4 million payment-related log messages.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The group also claims to have customer information, SAP job data, and secrets linked to NestPay. Its leak-site listing displays 17 GB, while the description claims 51 GB. Neither figure has been independently verified.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Cyberattaque.org’s analysis of four sample files</a> identified 500 distinct Microsoft accounts across two directory exports. Of those, 305, or 61%, appeared to be external guest accounts.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The files used fields consistent with Microsoft Entra ID, formerly Azure Active Directory, which companies use to manage accounts and access to applications. Some entries contained names, job titles, email addresses, and phone numbers. A partner’s presence in the directory does not mean its own systems were breached.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nestlé reported 271,000 employees worldwide in its <a href=\"https://www.nestle.com/media/mediaeventscalendar/allevents/2025-annual-report\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">2025 annual reporting</a>. The gap between that figure and the group’s claim does not establish how many people may be affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A directory can include guest accounts and other entries that do not represent current employees, and the sample does not show how the full dataset breaks down.</p>\n\n\n\n<h2 id=\"h-payment-logs-do-not-establish-card-exposure\" class=\"wp-block-heading\"><strong>Payment Logs do not Establish Card Exposure</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The sample archive also contained one ID-style photo and a partial log file. Cyberattaque.org recovered 1,206 complete entries from roughly four seconds of activity on October 8.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The entries referenced NestPay and payment processor Adyen and contained transaction details and partial card information. The outlet found no full card numbers or usable card security codes in the sample. The timestamps show when the entries were logged, not when anyone obtained them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The case is best described for now as an alleged data theft and extortion attempt. As Cyber Security News explains in its coverage of <a href=\"https://cybersecuritynews.com/data-extortion-ransomware-without-encryption/\">data extortion without encryption</a>, a threat to publish files does not establish that attackers locked systems with ransomware.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nestlé says operations are continuing as normal, but that does not rule out data theft. The company has not publicly established what data, if any, was copied, how it was obtained, or who may have been affected.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/\">Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:626cbb9ff9cdd3bb30a9c8601da8beb9600cfd1962fc5a6630fcf5baafbf64e3",
    "url": "https://cybersecuritynews.com/steal-hashicorp-release-keys",
