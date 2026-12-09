@@ -1,15 +1,99 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-09T16:00:29Z",
+ "updated_at": "2026-12-09T17:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T16:00:29Z",
+  "last_success_at": "2026-12-09T17:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:a4fd99d054242326f382b73b877a863fcb78e048534d6fd8798f9b57c04599c7",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210122",
+   "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
+   "published_at": "2026-12-10T01:46:54Z",
+   "published_raw": "2026-12-10 01:46:54",
+   "categories": [
+    "이슈"
+   ],
+   "description": "기업의 원격 유지보수와 시스템 관리에 널리 사용되는 팀뷰어(TeamViewer)에서 취약점 위험도 평가체계(CVSS) 최고 점수인 10.0점의 치명적인 보안 취약점이 발견됐다.한국인터넷진흥원(KISA)은 9일 팀뷰어 제품에서 발생하는 원격 코드 실행 취약점 CVE-2026-125690에 대한 보안 업데이트를 권고했다.이번 문제는 팀뷰어 클라이언트에 존재하는 복수의 취약점이 연계된 것으로, 공격자가 별도의 인증이나 이용자 상호작용 없이 네트워크를 통해 영향을 받는 장치에서 코드를 실행할 수 있다.영향 범위도 광범위하다. 팀뷰어 풀 클",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:7724741546607f5c8fbf82aa63269ba0df26d20b7be2128ce6da9287189b6033",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210121",
+   "title": "인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점…위험도 9.8",
+   "published_at": "2026-12-10T01:40:09Z",
+   "published_raw": "2026-12-10 01:40:09",
+   "categories": [
+    "이슈"
+   ],
+   "description": "마이크로소프트 닷넷 프레임워크(.NET Framework)에서 공격자가 별도의 인증 절차 없이 원격으로 코드를 실행할 수 있는 치명적인 보안 취약점이 발견됐다.한국인터넷진흥원(KISA)은 9일 해당 취약점에 대한 보안 업데이트 권고문을 발표하고 영향을 받는 제품을 사용하는 기업과 기관에 신속한 패치 적용을 당부했다.취약점 식별번호는 CVE-2026-142748로, 취약점 위험도 평가체계(CVSS) 기준 9.8점의 치명적인 취약점이다.문제는 ASP.NET의 런타임 컴파일 처리 과정에서 발생하는 코드 삽입 취약점이다. 공격에 성공할 경",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:2c94241a82c84febae9ed2579519750c9df714091f465141490e7b4137cc5f5f",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210120",
+   "title": "KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패치 권고",
+   "published_at": "2026-12-10T01:37:25Z",
+   "published_raw": "2026-12-10 01:37:25",
+   "categories": [
+    "이슈"
+   ],
+   "description": "한국인터넷진흥원(KISA)이 9일 마이크로소프트 12월 정기 보안 업데이트에 따른 보안 권고문을 공개하고 기업과 공공기관에 신속한 보안 패치 적용을 권고했다.MS가 지난 8일 발표한 보안 업데이트 대상은 총 14개 제품군으로, 이 가운데 11개 제품군이 긴급, 3개 제품군이 중요 등급으로 분류됐다. KISA 권고문에 수록된 취약점 목록은 총 1329개다.윈도우11과 윈도우 서버 2016·2019·2022·2025에서는 권한 상승 취약점이 주요 위협으로 분류됐다. 공격자가 취약점을 악용해 시스템 내에서 더 높은 권한을 확보할 수 있는",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:b756689b265f6315eaa1bee59414ebc5bc41a122316e1cf7684979a952b414f9",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+   "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+   "published_at": "2026-12-10T01:14:21Z",
+   "published_raw": "2026-12-10 01:14:21",
+   "categories": [
+    "이슈"
+   ],
+   "description": "극동대학교가 외부 해커의 공격으로 교내 정보시스템이 침해되고 개인정보가 유출된 정황을 확인했다. 대학 측은 해당 시스템의 외부 접속을 차단하고 관계기관 신고와 정밀 조사에 착수했다.극동대학교는 9일 오후 9시 5분 공식 홈페이지에 ‘개인정보 유출 정황 발생에 따른 사과 및 안내 말씀’을 게시하고 학생역량강화시스템에서 외부 비인가 접근 및 개인정보 유출 정황을 확인했다고 밝혔다.대학 측에 따르면 외부 공격자는 지난 11월 22일 학생역량강화시스템의 보안 취약점을 악용해 비인가 파일을 업로드하고 사용자 목록 파일을 생성했다. 이 같은",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:54a4367807f47734e11eedf9e36af6eb5578e67657cfc5558b48b0e94d69e78d",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210115",
