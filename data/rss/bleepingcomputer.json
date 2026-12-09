@@ -1,15 +1,57 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-09T15:00:30Z",
+ "updated_at": "2026-12-09T16:00:29Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T15:00:30Z",
+  "last_success_at": "2026-12-09T16:00:29Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:78b86ccb54315936668249b3b5c83ff55df8c7c063dd1fb7a7813e5f73ef5d89",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "published_at": "2026-12-09T15:52:58Z",
+   "published_raw": "Wed, 09 Dec 2026 10:52:58 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "authors": [
+    {
+     "name": "Bill Toulas",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:b03cedcbb71633449922706dc6b81024938fa19e85a752ef867c83ab158485da",
+   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security",
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "published_at": "2026-12-09T15:01:11Z",
+   "published_raw": "Wed, 09 Dec 2026 10:01:11 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "authors": [
+    {
+     "name": "Sponsored by Specops Software",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:9903682a66cc9f4ddf0567f28a5b3178fce0a8c0836276fe8ec308a3bc1113ee",
    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
@@ -1943,27 +1985,6 @@
    "authors": [
     {
      "name": "Sergiu Gatlan",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:11e970eaa6595aa1514e0236f4da3186e3a38866d38b0f0bc93310e4d70a4fee",
-   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "published_at": "2026-11-29T15:16:42Z",
-   "published_raw": "Sun, 29 Nov 2026 10:16:42 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
      "uri": "",
      "email": ""
     }
