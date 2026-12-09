@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-09T07:00:41Z",
+ "updated_at": "2026-12-09T08:00:40Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T07:00:41Z",
+  "last_success_at": "2026-12-09T08:00:40Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -65,6 +65,33 @@
    "source_metadata": {}
   },
   {
+   "id": "sha256:3afb3ea310795702858865840b0eb1b35d2db4139920a30cf482485956c16c8f",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "published_at": "2026-12-09T07:04:21Z",
+   "published_raw": "2026-12-09T12:34:21.062+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7193495056261635743",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s260-e100/iis2bleed.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
    "id": "sha256:26a85b116311b546906e7ba7b74b64e3b4cc42db485eef273989681983b06ddd",
    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
@@ -73,7 +100,7 @@
    "categories": [
     "vulnerability"
    ],
-   "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported.\n\nThe flaw",
+   "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7166651984380402500",
    "authors": [
     {
@@ -713,33 +740,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:8fa00f315dca2190f908c5822e0f3e838213e2ecdfae4911269ec60c4819164e",
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "published_at": "2026-12-01T16:31:45Z",
-   "published_raw": "2026-12-01T22:01:45.059+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-549556701732017825",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s260-e100/uefi.png",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -868,6 +868,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s260-e100/cisa.png",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:8fa00f315dca2190f908c5822e0f3e838213e2ecdfae4911269ec60c4819164e",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "published_at": "2026-12-01T16:31:45Z",
+   "published_raw": "2026-12-01T22:01:45.059+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-549556701732017825",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s260-e100/uefi.png",
      "kind": "thumbnail",
      "medium": ""
     }
