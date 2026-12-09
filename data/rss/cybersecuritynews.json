@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-09T05:00:42Z",
+ "updated_at": "2026-12-09T06:00:40Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T05:00:42Z",
+  "last_success_at": "2026-12-09T06:00:40Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:b93acafd458c191a86f9f45ffd0ef2c62155230a79e5f0695fb0b03855749990",
+   "url": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed",
+   "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+   "published_at": "2026-12-09T05:15:30Z",
+   "published_raw": "Wed, 09 Dec 2026 05:15:30 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update. Until then, administrators need to install the December package [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/\">Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=180807",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Exchange-Zero-day-Remains-Unfixed.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "180807",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix <a href=\"https://cybersecuritynews.com/exchange-server-0-day-exploited/\" target=\"_blank\" rel=\"noreferrer noopener\">CVE-2026-145693</a>, a zero-day that Microsoft says attackers are already exploiting.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The company plans to deliver a permanent fix in a future Exchange SE update. Until then, administrators need to install the December package for the vulnerabilities it addresses and separately verify that Microsoft’s temporary protection for the zero-day is active.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.microsoft.com/en-us/download/details.aspx?id=108934\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">December Exchange update</a>, listed as Exchange SE RTM SU13 and KB5133455, brings the server to build 15.02.2562.058. Microsoft says the release addresses vulnerabilities reported by security partners and found through its own testing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Exchange Online customers are already protected against the vulnerabilities covered by the package, but organizations with local Exchange servers or machines running Exchange Management Tools still need to update those systems.</p>\n\n\n\n<h2 id=\"h-exchange-zero-day-remains-unfixed\" class=\"wp-block-heading\"><strong>Exchange Zero-day Remains Unfixed</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft disclosed the vulnerability on December 6. It affects Outlook Web Access (OWA), the browser-based email interface for on-premises Exchange.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft says a specially crafted email can cause attacker-controlled JavaScript to run in the recipient’s browser session if they open it in OWA and certain interaction conditions are met. The vulnerability affects Exchange SE at every update level, including the December release. Exchange Online is not affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The exposure is substantial, though it does not show how many organizations were attacked. As <a href=\"https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/\">Cyber Security News reported</a>, Censys counted 211,794 internet-reachable OWA web properties, of which about 54,000 reported Exchange SE builds. Those figures measure reachable web properties, not confirmed vulnerable or compromised servers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft’s <a href=\"https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588\">mitigation advisory</a> says the Exchange Emergency Mitigation Service can apply the temporary protection automatically on servers running a June 2026 build or newer, provided the service is enabled.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators can confirm it in the Exchange Health Checker HTML report. For servers that cannot use the service, Microsoft provides an updated Exchange On-premises Mitigation Tool.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The protection reuses the workaround for <a href=\"https://cybersecuritynews.com/microsoft-exchange-server-vulnerability-exploited/\">May’s Exchange vulnerability, CVE-2026-42897</a>. Servers that still have that mitigation in place are already covered.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The workaround does not protect webmail users on Internet Explorer or Edge in Internet Explorer mode. It can also interfere with calendar printing and inline images in OWA. Microsoft suggests using Outlook desktop for those tasks while the temporary protection remains in place.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Hybrid organizations must patch their local Exchange servers even if they use them only for management. Exchange security updates are cumulative, so administrators on a supported baseline can install the latest package without applying each missed security update.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft recommends rebooting after installation and checking that all Exchange services start. Disabled services can indicate that setup was interrupted.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Exchange team also flagged a separate <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353\">Windows Server vulnerability, CVE-2026-135353</a>, that may affect Exchange deployments. It recommends installing the <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\">.NET Framework update for CVE-2026-142748</a> on all Exchange servers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft rates both vulnerabilities 9.8 out of 10 and had not detected exploitation of either when it published the advisories. Neither update fixes the Outlook Web Access zero-day.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For organizations still running Exchange Server 2016 or 2019, the December package offers no upgrade path in place. Microsoft says the final Extended Security Update period has ended and it no longer tests those versions for new vulnerabilities.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The company recommends moving to a supported Exchange release rather than waiting for another patch for either product.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n<p>The post <a href=\"https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/\">Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:c8b7493d1077e2cb89a9f9116e2a84c5e97ef07adf6c3f31c1137df3e20b3522",
    "url": "https://cybersecuritynews.com/microsoft-teams-android-flaw",
