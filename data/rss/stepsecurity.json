@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-09T09:00:45Z",
+ "updated_at": "2026-12-09T10:00:48Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T09:00:45Z",
+  "last_success_at": "2026-12-09T10:00:48Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -13,21 +13,21 @@
   {
    "id": "sha256:21664ffe9b676f5f9c318cb62abdf1466af7adcf9d1fe33f5b319d945cba1c5e",
    "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
-   "title": "Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
-   "published_at": "2026-12-09T08:36:55Z",
-   "published_raw": "Wed, 09 Dec 2026 08:36:55 GMT",
+   "title": "Seven Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
+   "published_at": "2026-12-09T09:16:31Z",
+   "published_raw": "Wed, 09 Dec 2026 09:16:31 GMT",
    "categories": [],
-   "description": "Rebuilt from public GitHub data: 26 recovered payloads, a canary that got past held workflows, and the commit tell that could have caught the HashiCorp CI attack.",
+   "description": "Two compromised HashiCorp bots pushed secret-stealing workflows to 12 repos on December 5. How the attacker adapted when runs were held, and how to catch it.",
    "feed_id": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
    "authors": [],
    "media": [
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b181b207370d558db18df40_6b181af493c39e11344989fa_hashicorp-ci-attack-cover-v2.png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b191c6e50ff57c30e6351ce_6b191c388655e1e95d917caf_hashicorp-ci-attack-cover-v3.png",
      "kind": "thumbnail",
      "medium": ""
     },
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b181b207370d558db18df40_6b181af493c39e11344989fa_hashicorp-ci-attack-cover-v2.png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b191c6e50ff57c30e6351ce_6b191c388655e1e95d917caf_hashicorp-ci-attack-cover-v3.png",
      "kind": "content",
      "medium": "image"
     }
