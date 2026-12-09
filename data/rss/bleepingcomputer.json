@@ -1,15 +1,57 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-09T08:00:40Z",
+ "updated_at": "2026-12-09T09:00:45Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-09T08:00:40Z",
+  "last_success_at": "2026-12-09T09:00:45Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:d9cd4da376c125b37142ba6e4f8e8d6a0d46d35789f5acea9929870f156817ff",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "published_at": "2026-12-09T09:00:37Z",
+   "published_raw": "Wed, 09 Dec 2026 04:00:37 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "authors": [
+    {
+     "name": "Ionut Ilascu",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:186b47e2d58fec69d309279eb5c4822282d26423eeec50fa4367c4caf0e28e2b",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "published_at": "2026-12-09T08:25:38Z",
+   "published_raw": "Wed, 09 Dec 2026 03:25:38 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:932979cd72748b377604f909c52e1b3fd40d772ff7d9a2ee905a393693d67341",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness",
