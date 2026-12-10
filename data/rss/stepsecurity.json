@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-10T08:00:24Z",
+ "updated_at": "2026-12-10T09:00:25Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T08:00:24Z",
+  "last_success_at": "2026-12-10T09:00:25Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:a6ca8c518d7e176f3bc6f05d9517083ff840feeb36baf462508ca8777a758aa3",
+   "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+   "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
+   "published_at": "2026-12-10T09:00:23Z",
+   "published_raw": "Thu, 10 Dec 2026 09:00:23 GMT",
+   "categories": [],
+   "description": "Three accounts with write access pushed six secret-stealing payloads to Fivetran repositories on December 8–9. None used an outside server; the data went into commits and job logs.",
+   "feed_id": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b19eb2183911c2f15dcc428_6b19ea3203b8f56902e8a4ed_fivetran-ci-attack-cover-v2.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b19eb2183911c2f15dcc428_6b19ea3203b8f56902e8a4ed_fivetran-ci-attack-cover-v2.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:2495d2987f02571c10a6c9ba41776a474758e43b854cc1fb951a8f433b6e65e5",
    "url": "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
@@ -28,30 +52,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1a1aa6ffa6ed883f05c207_cover.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:a6ca8c518d7e176f3bc6f05d9517083ff840feeb36baf462508ca8777a758aa3",
-   "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
-   "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
-   "published_at": "2026-12-10T00:14:32Z",
-   "published_raw": "Thu, 10 Dec 2026 00:14:32 GMT",
-   "categories": [],
-   "description": "Three accounts with write access pushed six secret-stealing payloads to Fivetran repositories on December 8–9. None used an outside server; the data went into commits and job logs.",
-   "feed_id": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b19eb2183911c2f15dcc428_6b19ea3203b8f56902e8a4ed_fivetran-ci-attack-cover-v2.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b19eb2183911c2f15dcc428_6b19ea3203b8f56902e8a4ed_fivetran-ci-attack-cover-v2.png",
      "kind": "content",
      "medium": "image"
     }
