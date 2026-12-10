@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-10T04:00:24Z",
+ "updated_at": "2026-12-10T05:00:23Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T04:00:24Z",
+  "last_success_at": "2026-12-10T05:00:23Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:53303f0a94ad4220b7a1f4166a3dfa520f13ebb566cbc7fd99c8ff17fbb5e5ae",
+   "url": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory",
+   "title": "New NGINX Vulnerability Could Expose Web Server Memory to Hackers Without Login",
+   "published_at": "2026-12-10T04:49:06Z",
+   "published_raw": "Thu, 10 Dec 2026 04:49:06 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>F5 disclosed a vulnerability in NGINX Plus and NGINX Open Source on December 9, 2026, that could let a remote attacker read data from a web server’s memory without logging in. Tracked as CVE-2026-141133, the issue affects the core HTTP module, ngx_http_core_module. It does not expose every server running an affected version. The leak depends [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nginx-vulnerability-expose-memory/\">New NGINX Vulnerability Could Expose Web Server Memory to Hackers Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=181230",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/NGINX-Vulnerability-Expose-Memory.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "181230",
+     "content_encoded": "<p class=\"wp-block-paragraph\">F5 disclosed a vulnerability in NGINX Plus and NGINX Open Source on December 9, 2026, that could let a remote attacker read data from a web server’s memory without logging in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tracked as CVE-2026-141133, the issue affects the core HTTP module, <code>ngx_http_core_module</code>. It does not expose every server running an affected version. The leak depends on how NGINX builds file paths and whether the resulting value is returned to the client.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 credited memN0ps of Palo Alto Networks Unit 42 with reporting the issue. The advisory describes an information leak in the part of NGINX that handles web traffic, known as the data plane. It does not report exposure of the management layer or say that attackers can run code through this vulnerability.</p>\n\n\n\n<h2 id=\"h-nginx-vulnerability-exposes-server-memory\" class=\"wp-block-heading\"><strong>NGINX Vulnerability Exposes Server Memory</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">NGINX uses the <code>root</code> and <code>alias</code> settings to determine where to look for files on disk. Those settings can use variables instead of fixed paths.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 says the problem occurs when one of those variables contains a null character, a byte that the copying routine treats as the end of the path. NGINX stops copying at that point but keeps the original length, leaving part of the memory reserved for the path unwritten.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If the server returns <code>$document_root</code> to the client, the response can include bytes from that unwritten portion. The bytes come from the NGINX worker process, which handles web requests. F5 does not identify specific data that would be exposed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News previously covered a <a href=\"https://cybersecuritynews.com/f5-patches-multiple-nginx-vulnerabilities/\">separate NGINX memory disclosure</a> involving the slice module. That July issue had different configuration requirements and should not be confused with the December disclosure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://nginx.org/en/security_advisories.html\">NGINX security advisory list</a> identifies Open Source 1.30.9 on the stable branch and 1.31.11 on the mainline branch as fixed releases. The preceding 1.30.8 and 1.31.10 releases are affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For NGINX Plus, F5 lists fixes in 37.0.10.1 and 37.3.2.1, with no fix listed for R33 through R36. Those customers need to move to a release that includes the patch.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The advisory also covers several products highlighted in Cyber Security News’ <a href=\"https://cybersecuritynews.com/multiple-nginx-vulnerabilities/\">October NGINX patch coverage</a>, but the December fixes are newer. F5 lists NGINX Instance Manager 2.25.2, F5 WAF for NGINX 5.14.6 or 5.16.4, NGINX Gateway Fabric 2.9.2, and NGINX Ingress Controller 5.8.2 or 2026-lts-r13.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It lists no fix for affected NGINX App Protect WAF branches. F5 marks BIG-IP, F5OS, and NGINX One Console as not vulnerable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should check both the installed version and the active configuration. Start with internet-facing servers that build file paths from variables, and check whether any responses expose <code>$document_root</code>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://my.f5.com/manage/s/article/K000163956\">F5 security advisory</a> recommends avoiding variables that can contain null characters in <code>root</code> or <code>alias</code> settings. Where a fixed path meets the application’s needs, using one removes the variable from that setting while teams prepare the update.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A configuration change can reduce exposure, but upgrading to a fixed release addresses the underlying vulnerability. Teams running an older branch with no listed fix should plan a move to a patched branch rather than assume that an unlisted version is safe. F5 says it does not evaluate releases that have reached the end of technical support.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n<p>The post <a href=\"https://cybersecuritynews.com/nginx-vulnerability-expose-memory/\">New NGINX Vulnerability Could Expose Web Server Memory to Hackers Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:1b2ca52063b2e21db3dbdef6157bb9893dad8a11c989709878a85fa19c223017",
    "url": "https://cybersecuritynews.com/msi-security-breach",
@@ -65,7 +101,13 @@
      "email": ""
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/HashiCorp-HCP-Terraform-Cloud.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
    "source_metadata": {
     "cybersecuritynews": {
      "guid_is_permalink": "false",
@@ -7470,41 +7512,6 @@
      "guid_is_permalink": "false",
      "post_id": "176715",
      "content_encoded": "<p class=\"wp-block-paragraph\">India’s Computer Emergency Response Team (CERT-In) warned that a <a href=\"https://cybersecuritynews.com/claude-exploited-software-flaws/\" target=\"_blank\" rel=\"noreferrer noopener\">SQL injection flaw</a> in DIGIT Core v2.9 could let a remote attacker read, change, or delete sensitive database records without logging in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The agency rated the flaw high severity in its<a href=\"https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&amp;VLCODE=CIVN-2026-0570\" target=\"_blank\" rel=\"noreferrer noopener nofollow\"> official vulnerability advisory, CIVN-2026-0570</a>, and recommended upgrading to DIGIT Core v2.9.3. The advisory does not report active exploitation or confirm that any records were exposed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The flaw affects the platform’s User and Access Control Service components. DIGIT is an open-source platform that helps local governments and other organizations build digital public services using shared software components and data registries.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The records at risk depend on what each organization stores in its database and what the affected services can access. CERT-In traced the issue to the way the affected components handle user input when building database queries.</p>\n\n\n\n<p class=\"wp-block-paragraph\">SQL is the language an application uses to read or update information in a database. A SQL injection flaw occurs when the application fails to keep user input separate from its database commands.</p>\n\n\n\n<h2 id=\"h-digit-core-sql-vulnerability\" class=\"wp-block-heading\"><strong>DIGIT Core SQL Vulnerability</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">As Cyber Security News explains in its <a href=\"https://cybersecuritynews.com/sql-injection-attacks/\" target=\"_blank\" rel=\"noopener\">guide to SQL injection attacks and prevention</a>, that mistake can allow an attacker to make the database carry out actions the application never intended. In this case, the attacker does not need an account.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The risk goes beyond data theft. Database changes could leave staff relying on incorrect records. At the same time, deleted entries could interrupt services even if no information is stolen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">CERT-In did not identify specific organizations or types of records affected. That makes this warning different from the <a href=\"https://cybersecuritynews.com/django-sql-injection-vulnerability-exploited/\" target=\"_blank\" rel=\"noopener\">Django SQL injection case Cyber Security News covered</a>, where exploitation was reported.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The DIGIT advisory describes what could happen on a vulnerable system, not evidence that an attack has occurred. Administrators should check which version is actually running and use the eGov Foundation’s DIGIT Core v2.9.3 release to update affected deployments.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The inventory should cover test and staging environments as well as production, particularly where those environments hold copies of live records. After the upgrade, teams should confirm that the fixed version is running and check that normal <a href=\"https://cybersecuritynews.com/access-control-systems-for-business-key-cards-mobile-credentials-and-beyond/\" target=\"_blank\" rel=\"noreferrer noopener\">user and access-control functions</a> still work.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For affected deployments reachable from the internet, teams should also preserve available application and database logs and review them for unexpected database activity or unexplained record changes.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For example, a spike in database errors is worth checking against application logs. However, it does not by itself prove that anyone accessed sensitive data. Patching closes the known flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Reviewing logs answers a separate question about what may have happened before the update. If logging was limited, a review that finds nothing unusual cannot rule out earlier access.</p>\n\n\n\n<p class=\"has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong>Give your SOC the alert context on the latest threats to stop incidents quickly -&gt; <a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noopener\">Integrate Threat Intel from 16K SOCs</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/\">CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
-    }
-   }
-  },
-  {
-   "id": "sha256:248d71c2676599c95336c8d93b2b0405cb371c0f2f7a9838736926b695e68350",
-   "url": "https://cybersecuritynews.com/decathlon-data-breach",
-   "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses",
-   "published_at": "2026-11-30T04:54:58Z",
-   "published_raw": "Mon, 30 Nov 2026 04:54:58 +0000",
-   "categories": [
-    "Cyber Security",
-    "Cyber Security News",
-    "Data Breach"
-   ],
-   "description": "<p>French sporting goods retailer Decathlon confirmed that someone gained unauthorized access to customer data held by an external service provider on November 22, 2026. The breach affected some customers who ordered through Decathlon’s French website. Files later published on a cybercrime forum contained names, email addresses, phone numbers, postal addresses, order information, and delivery details. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/decathlon-data-breach/\">Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-   "feed_id": "https://cybersecuritynews.com/?p=176714",
-   "authors": [
-    {
-     "name": "Guru Baran",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [
-    {
-     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Decathlon-Data-Breach.webp",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {
-    "cybersecuritynews": {
-     "guid_is_permalink": "false",
-     "post_id": "176714",
-     "content_encoded": "<p class=\"wp-block-paragraph\">French sporting goods retailer Decathlon confirmed that someone gained unauthorized access to customer data held by an external service provider on November 22, 2026. The breach affected some customers who ordered through Decathlon’s French website.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Files later published on a cybercrime forum contained names, email addresses, phone numbers, postal addresses, order information, and delivery details. Decathlon said no passwords or banking information were compromised.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://haveibeenpwned.com/Breach/Decathlon\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Have I Been Pwned</a> added the breach on November 29 and lists 137.5K affected email addresses. Its public page rounds the figure, so it does not independently confirm the exact 137,535 count in the headline.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Decathlon said it blocked the unauthorized access and would contact affected customers by email. The company also said it planned to notify France’s data protection authority, the CNIL.</p>\n\n\n\n<h2 id=\"h-decathlon-data-breach\" class=\"wp-block-heading\"><strong>Decathlon Data Breach</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://frenchbreaches.com/alertes/decathlon-fuite-donnees-163000-clients-commandes-livraisons-mwsnl2jcqpydbdbuhw\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">FrenchBreaches’ analysis of the leaked files</a> found 163,646 contact and delivery records containing 137,550 distinct email addresses. A separate file held 255,011 order rows.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Those figures measure different things. One shopper can appear in several delivery records or place several orders, so neither file’s row count establishes how many people were affected. The reason for the small difference between the published email counts is unclear.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some records dated back to 2021. Alongside contact details, the files included order references, delivery dates, parcel tracking information and, in some cases, notes about the delivery address. Those fields reveal more than a mailing list would. They can connect a named customer to a specific purchase and delivery location.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Decathlon said the incident occurred at an outside provider rather than in its main customer account database. Public reporting has not identified the provider or explained how the attacker gained access.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The incident echoes the <a href=\"https://cybersecuritynews.com/trezor-shipmonk-data-breach/amp\" target=\"_blank\" rel=\"noreferrer noopener\">Trezor ShipMonk breach</a>, a separate case in which customer order data was exposed through a shipping partner without a breach of the retailer’s own systems.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The most immediate concern is phishing. A text or email claiming that a parcel could not be delivered may seem legitimate if it includes a real order reference or postal address.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A request to pay a small redelivery fee can then lead to a fake payment page. Cyber Security News previously covered <a href=\"https://cybersecuritynews.com/new-phaas-platform-phoenix\" target=\"_blank\" rel=\"noreferrer noopener\">fake parcel delivery texts linked to the Phoenix phishing operation</a>. That campaign illustrates the tactic, but it has not been linked to the Decathlon breach.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers who receive an unexpected delivery notice should open the Decathlon app or visit the retailer’s website directly and check their order history. If a carrier is listed, use its official tracking page rather than the link in the message. A correct name, address, or order number does not prove the sender is genuine.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers can also check their email address through Have I Been Pwned. Decathlon’s statement that banking data was not exposed applies to the breach itself. Anyone who later entered card details on a suspicious delivery page should contact their card issuer promptly.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n<p>The post <a href=\"https://cybersecuritynews.com/decathlon-data-breach/\">Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
     }
    }
   }
