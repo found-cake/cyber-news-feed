@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-10T06:00:24Z",
+ "updated_at": "2026-12-10T07:00:25Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T06:00:24Z",
+  "last_success_at": "2026-12-10T07:00:25Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -85,6 +85,87 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s260-e100/anyrun-1.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "published_at": "2026-12-10T06:41:22Z",
+   "published_raw": "2026-12-10T12:11:22.600+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-4800163023330146629",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s260-e100/ivanti-hackers.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "published_at": "2026-12-10T06:25:53Z",
+   "published_raw": "2026-12-10T11:55:53.101+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-8322885961337499268",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s260-e100/f5-malware.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "published_at": "2026-12-10T06:20:08Z",
+   "published_raw": "2026-12-10T11:50:08.671+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-5143043399775923766",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s260-e100/cisco-email.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -659,87 +740,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:5aaea9ffd02216e8fb2c685f6210e61d9e793c3281bbc8a0a48ce58577fb4bcb",
-   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "published_at": "2026-12-03T17:43:10Z",
-   "published_raw": "2026-12-03T23:13:10.090+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-5811591951678757074",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s260-e100/plc2shell.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:56f63d45e10ca98b79df925e7ee0f76840387e0402de8542a39dccd2c3a576e7",
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "published_at": "2026-12-03T09:33:45Z",
-   "published_raw": "2026-12-03T15:03:45.707+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-9178842859130185462",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s260-e100/vbulletin.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:8c9e07c24d82057aadb23fb38748d8e09f653fcf3c145469206c6a9881db2fcb",
-   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "published_at": "2026-12-03T06:44:42Z",
-   "published_raw": "2026-12-03T12:14:42.976+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-6022539767098751386",
-   "authors": [
-    {
-     "name": "Ravie Lakshmanan",
-     "uri": "http://www.blogger.com/profile/09767675513435997467",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s260-e100/teamcity.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -868,6 +868,87 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s260-e100/cisa.png",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:5aaea9ffd02216e8fb2c685f6210e61d9e793c3281bbc8a0a48ce58577fb4bcb",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "published_at": "2026-12-03T17:43:10Z",
+   "published_raw": "2026-12-03T23:13:10.090+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-5811591951678757074",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s260-e100/plc2shell.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:56f63d45e10ca98b79df925e7ee0f76840387e0402de8542a39dccd2c3a576e7",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "published_at": "2026-12-03T09:33:45Z",
+   "published_raw": "2026-12-03T15:03:45.707+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-9178842859130185462",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s260-e100/vbulletin.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:8c9e07c24d82057aadb23fb38748d8e09f653fcf3c145469206c6a9881db2fcb",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "published_at": "2026-12-03T06:44:42Z",
+   "published_raw": "2026-12-03T12:14:42.976+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-6022539767098751386",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s260-e100/teamcity.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
