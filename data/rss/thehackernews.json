@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-10T07:00:25Z",
+ "updated_at": "2026-12-10T08:00:24Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T07:00:25Z",
+  "last_success_at": "2026-12-10T08:00:24Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -85,6 +85,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s260-e100/anyrun-1.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:162952dfcef95f7afa2a19df0584cea62573fe067cb48446b59f8cc5c8814750",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "published_at": "2026-12-10T07:27:01Z",
+   "published_raw": "2026-12-10T12:57:01.531+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-6710442510174356128",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s260-e100/apache-server.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -713,33 +740,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:b49b0e0e128c415ac1e5be517c3df8d00f84c1911f143422e1e970e7e0e0d86e",
-   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "published_at": "2026-12-03T17:45:35Z",
-   "published_raw": "2026-12-03T23:15:35.495+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-2143557661954464709",
-   "authors": [
-    {
-     "name": "Ravie Lakshmanan",
-     "uri": "http://www.blogger.com/profile/09767675513435997467",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s260-e100/threatsday-dec.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -868,6 +868,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s260-e100/cisa.png",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:b49b0e0e128c415ac1e5be517c3df8d00f84c1911f143422e1e970e7e0e0d86e",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "published_at": "2026-12-03T17:45:35Z",
+   "published_raw": "2026-12-03T23:15:35.495+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-2143557661954464709",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s260-e100/threatsday-dec.jpg",
      "kind": "thumbnail",
      "medium": ""
     }

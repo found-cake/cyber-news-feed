@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-10T07:00:25Z",
+ "updated_at": "2026-12-10T08:00:24Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T07:00:25Z",
+  "last_success_at": "2026-12-10T08:00:24Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:de734e687d6c0fdc5e073547cf9375e1674ad906f9fdb7124818198a3c4e5bec",
+   "url": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability",
+   "title": "F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability",
+   "published_at": "2026-12-10T07:15:37Z",
+   "published_raw": "Thu, 10 Dec 2026 07:15:37 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability"
+   ],
+   "description": "<p>F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Virtual Desktop Infrastructure (VDI) profile is configured. F5 disclosed the flaw on December 9, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/\">F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=181241",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/F5-Confirms-Active-Exploitation-of-Critical-BIG-IP-APM-Remote-Code-Execution-Vulnerability.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "181241",
+     "content_encoded": "<p class=\"wp-block-paragraph\" id=\"h-\">F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Virtual Desktop Infrastructure (VDI) profile is configured.</p>\n\n\n\n<p class=\"wp-block-paragraph\" id=\"h-\">F5 disclosed the flaw on December 9, 2026, and released engineering hotfixes for affected versions.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In its <a href=\"https://my.f5.com/manage/s/article/K000163963\">security advisory K000163963</a>, F5 said it had seen evidence on compromised devices but did not say how many systems were affected or who was behind the attacks. The company credited Magnus Stubman of Mandiant with reporting the issue.</p>\n\n\n\n<h2 id=\"h-f5-big-ip-versions-affected\" class=\"wp-block-heading\"><strong>F5 BIG-IP Versions Affected</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The flaw affects the Traffic Management Microkernel (TMM), the BIG-IP component that processes network traffic. F5 says the vulnerability is limited to the data plane, which handles traffic, and does not directly expose the control plane, which handles device management.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145717\">public CVE record</a> gives the flaw a critical score of 9.8 under CVSS v3.1 and 9.3 under CVSS v4.0.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 lists BIG-IP APM 21.1.0, releases 17.5.0 through 17.5.1, and releases 17.1.0 through 17.1.3 as vulnerable when the VDI profile is configured. Other BIG-IP modules, BIG-IQ, F5OS, and NGINX are not affected by this flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 did not evaluate software that had reached End of Technical Support, so an older release missing from the advisory should not be assumed safe.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is separate from the <a href=\"https://cybersecuritynews.com/f5-big-ip-oauth-server-0-day-flaw/\" target=\"_blank\" rel=\"noreferrer noopener\">BIG-IP APM OAuth flaw exploited in September</a> and the <a href=\"https://cybersecuritynews.com/f5-big-ip-vulnerability-actively-exploited/\" target=\"_blank\" rel=\"noreferrer noopener\">BIG-IP APM flaw CISA flagged in March</a>. Administrators reviewing those earlier fixes should check their installed build against the December advisory.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 recommends installing the engineering hotfix that matches the installed build. The company lists one fix for 21.1.0 and two builds each for the 17.5 and 17.1 branches.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should check F5’s <a href=\"https://my.f5.com/manage/s/article/K000164487\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">hotfix selection guidance</a> before downloading a build from MyF5. If a patch cannot be installed right away, F5 advises contacting support for an iRule mitigation, a traffic-handling rule that can reduce exposure while teams prepare to update.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Patching closes the flaw but does not tell teams whether attackers already got in. F5 recommends comparing startup script hashes with trusted copies from the exact installed build and looking for unexpected changes to <code>wocplugin</code> and <code>wocplugin.startup.pre</code>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Teams should check whether those changes line up with nearby iControl log entries, Tcl errors, or TMM crashes. A blank user field can appear during normal operation, and a crash alone does not identify the request that caused it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 also advises checking records outside the appliance. DNS resolver logs can show whether suspicious domains were queried, while logs on the destination system can help confirm whether the BIG-IP device opened an outbound SSH session.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A hostname in a script or a command in shell history does not prove that a connection took place or that data was transferred.</p>\n\n\n\n<p class=\"wp-block-paragraph\">F5 warns that compromised systems may not all show the same signs and that attackers can remove traces. If the evidence leaves doubt, F5 recommends treating the device as compromised and following its <a href=\"https://my.f5.com/manage/s/article/K11438344\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">BIG-IP incident response guidance</a>, rather than closing the investigation once the hotfix is installed.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/\">F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:8bce1aa2eec8524b9cd9981947014d28a71b9353587cc35df4ddab24ad0fb964",
    "url": "https://cybersecuritynews.com/ibm-qradar-alternatives",
