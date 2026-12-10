@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-10T10:00:26Z",
+ "updated_at": "2026-12-10T11:00:29Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T10:00:26Z",
+  "last_success_at": "2026-12-10T11:00:29Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -1246,33 +1246,6 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s260-e100/rabbitmq.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:6a912a53035ac1605c4b7c06b7d56962e32cfe5fae775cbfc261626003bb50a8",
-   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "published_at": "2026-11-30T10:43:14Z",
-   "published_raw": "2026-11-30T16:13:14.692+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1729616439250209969",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s260-e100/rubygems.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
