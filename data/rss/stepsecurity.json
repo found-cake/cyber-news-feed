@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-10T21:00:32Z",
+ "updated_at": "2026-12-10T22:00:28Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-10T21:00:32Z",
+  "last_success_at": "2026-12-10T22:00:28Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:624d77177ffc924a542df9bff2ae0ff52d5641c1a601b3878697690d46b1739c",
+   "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+   "published_at": "2026-12-10T21:49:13Z",
+   "published_raw": "Thu, 10 Dec 2026 21:49:13 GMT",
+   "categories": [],
+   "description": "zotero-mcp-server 0.18.1, published to PyPI on December 10 through the project's own release workflow with valid provenance, runs a dropper on any zotero-mcp command that gives a remote server AppleScript execution on macOS and launches a sandbox-aware implant on Windows. 0.18.2, released hours later on top of the same code, still contains the dropper.",
+   "feed_id": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1b1ae4c73e6bd0ec84a801_6b1b19e0aeac8ce792a45ab1_zotero-mcp-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1b1ae4c73e6bd0ec84a801_6b1b19e0aeac8ce792a45ab1_zotero-mcp-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:a6ca8c518d7e176f3bc6f05d9517083ff840feeb36baf462508ca8777a758aa3",
    "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
