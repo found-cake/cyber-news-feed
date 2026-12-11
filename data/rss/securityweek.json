@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-11T09:00:25Z",
+ "updated_at": "2026-12-11T10:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-11T09:00:25Z",
+  "last_success_at": "2026-12-11T10:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:44b94882e1919cf92669ae377410f9ffcdd85cbdeb9ccae0b0124ae7222933ef",
+   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route",
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "published_at": "2026-12-11T09:33:14Z",
+   "published_raw": "Fri, 11 Dec 2026 09:33:14 +0000",
+   "categories": [
+    "Cloud Security",
+    "Vulnerabilities",
+    "Etherscape",
+    "Intel",
+    "VM",
+    "VM escape"
+   ],
+   "description": "<p>Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.</p>\n<p>The post <a href=\"https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/\">Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51390",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:1e814ba30fb8ed3e8f8ec1bdab0d23992256f60d1321b223b7a369c150f26f10",
    "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw",
@@ -19,6 +55,7 @@
    "categories": [
     "Vulnerabilities",
     "exploited",
+    "Featured",
     "IIS",
     "vulnerability",
     "Zero-Day"
@@ -2563,43 +2600,6 @@
    "authors": [
     {
      "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:814be0889e3f5fe704bb1c29fee4c68d6f496b04507c5f465835803951ce1cb6",
-   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera",
-   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-   "published_at": "2026-12-01T09:01:01Z",
-   "published_raw": "Tue, 01 Dec 2026 09:01:01 +0000",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "electric",
-    "energy",
-    "Featured",
-    "Japan",
-    "power"
-   ],
-   "description": "<p>Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information.</p>\n<p>The post <a href=\"https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/\">Hackers Exfiltrate Data From Japanese Power Giant JERA</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51124",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
      "uri": "",
      "email": ""
     }
