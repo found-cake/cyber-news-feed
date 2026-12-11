@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-11T20:00:25Z",
+ "updated_at": "2026-12-11T21:00:25Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-11T20:00:25Z",
+  "last_success_at": "2026-12-11T21:00:25Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:4a7d4242ceb4b10303de54ecc5e72ca7c4ea05134e74fbeecb22041e9d4b02d0",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "published_at": "2026-12-11T20:16:48Z",
+   "published_raw": "Fri, 11 Dec 2026 15:16:48 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:f27d402f627baea7f8d9dd8a3df08bb039dbd517ed2299f3791c61384088de28",
    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days",
@@ -2044,27 +2065,6 @@
    ],
    "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
    "feed_id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:ac11b4272146420205ec246bbbb9d2a1b49d1ae61c95927f99100224f479788a",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "published_at": "2026-12-01T20:35:25Z",
-   "published_raw": "Tue, 01 Dec 2026 15:35:25 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
    "authors": [
     {
      "name": "Bill Toulas",
