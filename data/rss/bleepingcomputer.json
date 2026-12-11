@@ -1,15 +1,78 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-11T17:00:25Z",
+ "updated_at": "2026-12-11T18:00:25Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-11T17:00:25Z",
+  "last_success_at": "2026-12-11T18:00:25Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "published_at": "2026-12-11T17:48:35Z",
+   "published_raw": "Fri, 11 Dec 2026 12:48:35 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "authors": [
+    {
+     "name": "Bill Toulas",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:0d851ef6775a994fe62996f5d4359bd9bae476a140a1053fe8d380fa42d47a73",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "published_at": "2026-12-11T17:30:58Z",
+   "published_raw": "Fri, 11 Dec 2026 12:30:58 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "authors": [
+    {
+     "name": "Ax Sharma",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:87ab1ad6eb468abc6d67b5392210a5ce9c5e572a3e6c949799155b0556943148",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "published_at": "2026-12-11T17:09:20Z",
+   "published_raw": "Fri, 11 Dec 2026 12:09:20 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:0c400b38e6a4ce700ea3f0132b93296f77933e40263744c40133f569c8ceb099",
    "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot",
@@ -2007,27 +2070,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:6e30bdcad82a4661b1e164347c3fa71a122510f8a3c8d11e9456eb7eca29558b",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "published_at": "2026-12-01T17:50:15Z",
-   "published_raw": "Tue, 01 Dec 2026 12:50:15 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "authors": [
-    {
-     "name": "Lawrence Abrams",
      "uri": "",
      "email": ""
     }
