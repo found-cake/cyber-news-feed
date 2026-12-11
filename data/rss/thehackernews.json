@@ -1,15 +1,42 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-11T13:00:28Z",
+ "updated_at": "2026-12-11T14:00:26Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-11T13:00:28Z",
+  "last_success_at": "2026-12-11T14:00:26Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:c88ce3ac6b979191e5cf27d05dc751d1d8177f2b214693abb47041a20180dbd2",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "published_at": "2026-12-11T13:37:18Z",
+   "published_raw": "2026-12-11T19:07:18.829+05:30",
+   "categories": [
+    "threat-intelligence"
+   ],
+   "description": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-3630732855749667138",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s260-e100/iis2bleed-hack.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:39733d752a9cdc230f0370336a5c87ed06deb584fd4d18082b67d4940fff2e42",
    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
@@ -692,7 +719,7 @@
    "published_at": "2026-12-08T06:10:57Z",
    "published_raw": "2026-12-08T11:40:57.663+05:30",
    "categories": [
-    "vulnerability"
+    "cyber-attack"
    ],
    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-210210812620754580",
