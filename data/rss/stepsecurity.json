@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-12T18:00:25Z",
+ "updated_at": "2026-12-12T19:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-12T18:00:25Z",
+  "last_success_at": "2026-12-12T19:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -244,126 +244,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b162f860a4c59fd96e8b47b_SCR-20261207-itvf.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:b9b2b3f846ddfc3f3e488ded216bfe5eb842e836b20ff77133bff97af87363a9",
-   "url": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
-   "title": "TrojanPony: What 500 Surviving Fake Skill Forks Show",
-   "published_at": "2026-12-02T18:59:36Z",
-   "published_raw": "Wed, 02 Dec 2026 18:59:36 GMT",
-   "categories": [],
-   "description": "All 500 known TrojanPony skill forks are still on GitHub. 307 of their owners were registered in 100 minutes, and their history holds 11 loader builds.",
-   "feed_id": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b106954c4fd59e1925d21fe_6b1069336902a43240f3ce10_trojanpony-cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b106954c4fd59e1925d21fe_6b1069336902a43240f3ce10_trojanpony-cover.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:8445fb8353a5e36d51d5a493bc356d7083ec2e544a5b1dfc6ce8ebd3edd6d702",
-   "url": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
-   "title": "From Developer Access to Production: The GitHub Attack Path",
-   "published_at": "2026-12-02T18:57:39Z",
-   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
-   "categories": [],
-   "description": "How stolen GitHub tokens expose Actions secrets and production access. Learn how credentials are compromised, check for impact, and respond.",
-   "feed_id": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0ef07caa5d87e46e949129_github-attack-path-cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b0ef07caa5d87e46e949129_github-attack-path-cover.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:5d3b81260cbcaa63cf0e1945664ea5951c1fdc95612f3e7c8a6526bbb448a094",
-   "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
-   "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
-   "published_at": "2026-12-02T18:57:39Z",
-   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
-   "categories": [],
-   "description": "PolinRider malware was force-pushed into AsyncAPI, CircuitVerse and Open Food Facts pull requests and ran in CircuitVerse's release CI. How it works, IOCs, and how to check your projects.",
-   "feed_id": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b075bead7959b6bbc9f7a33_6b075b4115eed26b7de0812f_polinrider-pull-requests-cover-v4.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b075bead7959b6bbc9f7a33_6b075b4115eed26b7de0812f_polinrider-pull-requests-cover-v4.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:6615e25125b13cfbabc23d2f0b53de57619c76ac2ba271b0fcf4e80d65c3818b",
-   "url": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
-   "title": "Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and Run Code",
-   "published_at": "2026-12-02T18:57:39Z",
-   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
-   "categories": [],
-   "description": "Drupal CVE-2026-132165 (Fail2Install) is an unauthenticated installer flaw that can reinstall a live site and run code. We reproduced the re-entry, confirmed the fix, and show how to detect and block it.",
-   "feed_id": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b07530789620bf228fe3061_6b0752df79f77b9df149f6f3_cve-2026-132165-cover-house-v3.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b07530789620bf228fe3061_6b0752df79f77b9df149f6f3_cve-2026-132165-cover-house-v3.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:88ff9b28fff4711c78adf99da083657d3cb82db839b817f6c09366fb64e437f6",
-   "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
-   "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
-   "published_at": "2026-12-02T18:57:39Z",
-   "published_raw": "Wed, 02 Dec 2026 18:57:39 GMT",
-   "categories": [],
-   "description": "A coordinated botnet of compromised GitHub accounts launched a widespread attack, opening seemingly harmless pull requests before pushing a malicious shell script directly to default branches. The script, dubbed \"wfx\", executed through GitHub Actions to steal secrets before the attackers quickly reverted their changes, leaving minimal traces.",
-   "feed_id": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6af566c804a4ab1184d3df63_image%20(4).png",
      "kind": "content",
      "medium": "image"
     }
