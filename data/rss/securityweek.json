@@ -1,15 +1,49 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-14T13:00:52Z",
+ "updated_at": "2026-12-14T14:00:50Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-14T13:00:52Z",
+  "last_success_at": "2026-12-14T14:00:50Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:37ff118d63211b1741a6f6dc501db04e8f0cdcb1a552dc614f1d649a1d63da21",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "published_at": "2026-12-14T13:30:05Z",
+   "published_raw": "Mon, 14 Dec 2026 13:30:05 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Vite"
+   ],
+   "description": "<p>Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/\">Critical Vite Vulnerability Exploited Before CVE Publication</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51462",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:3912a753b8785f75a79053000dfe3a4bf462b0de64e4bc2d7dab81db58fab766",
    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
@@ -86,7 +120,8 @@
    "categories": [
     "Data Breaches",
     "data breach",
-    "Deloitte"
+    "Deloitte",
+    "Featured"
    ],
    "description": "<p>In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.</p>\n<p>The post <a href=\"https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/\">Deloitte Notifies US Employees of Payroll Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51455",
@@ -1958,44 +1993,6 @@
    "authors": [
     {
      "name": "SecurityWeek News",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:9e8a39a7e533e79a04dcb30ca03953094747f8b574f929100104b3bf36b1b837",
-   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday",
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "published_at": "2026-12-04T13:18:36Z",
-   "published_raw": "Fri, 04 Dec 2026 13:18:36 +0000",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Protection",
-    "Management & Strategy",
-    "AI",
-    "encryption",
-    "Featured",
-    "Feedback Friday",
-    "Quantum"
-   ],
-   "description": "<p>Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.</p>\n<p>The post <a href=\"https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/\">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51216",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
      "uri": "",
      "email": ""
     }
