@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-15T16:00:53Z",
+ "updated_at": "2026-12-15T17:00:52Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-15T16:00:53Z",
+  "last_success_at": "2026-12-15T17:00:52Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -14,8 +14,8 @@
    "id": "sha256:f2c5ae59145f6ca5a5cf79f7bdffb18578bc5010fca0dae90b4d8c3f697997b3",
    "url": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
    "title": "bex-co/bex Compromised: CI Secrets Exfiltrated Through Public GitHub Actions Logs",
-   "published_at": "2026-12-15T15:09:36Z",
-   "published_raw": "Tue, 15 Dec 2026 15:09:36 GMT",
+   "published_at": "2026-12-15T16:15:45Z",
+   "published_raw": "Tue, 15 Dec 2026 16:15:45 GMT",
    "categories": [],
    "description": "On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public GitHub Actions logs. We break down the three stages of the attack, the redactor bypass that made it work, and what to look for in your own CI.",
    "feed_id": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
