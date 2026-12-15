@@ -1,15 +1,57 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-15T15:01:00Z",
+ "updated_at": "2026-12-15T16:00:53Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-15T15:01:00Z",
+  "last_success_at": "2026-12-15T16:00:53Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:655bfc70b96795ee7f74ed92999ea76f45cb2cd809a8f6031714e74bdb13e353",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "published_at": "2026-12-15T16:00:30Z",
+   "published_raw": "Tue, 15 Dec 2026 11:00:30 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:652490d0d416bfddc5ed999e6bcdf54629295c1782920519846e8e7ae07a5628",
+   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "published_at": "2026-12-15T15:01:11Z",
+   "published_raw": "Tue, 15 Dec 2026 10:01:11 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "authors": [
+    {
+     "name": "Sponsored by Token Security",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:a4608ad6e7fb6fc06f95d610d66d2d878e7520dce7d41b91389521820af3ea1b",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks",
@@ -1618,27 +1660,6 @@
    ],
    "description": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
    "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "authors": [
-    {
-     "name": "Lawrence Abrams",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:ef06b73befcbc69ee124a7bab875b9fd8b12654d44d7da67b0c597854101ad20",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "published_at": "2026-12-05T15:05:15Z",
-   "published_raw": "Sat, 05 Dec 2026 10:05:15 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
    "authors": [
     {
      "name": "Lawrence Abrams",
