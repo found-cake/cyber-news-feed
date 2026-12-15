@@ -1,15 +1,87 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-15T03:00:53Z",
+ "updated_at": "2026-12-15T04:00:50Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-15T03:00:53Z",
+  "last_success_at": "2026-12-15T04:00:50Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:69b342848c5d257b7cde3b7999a81d83720faf78ccdd355f6092d307196d6972",
+   "url": "https://cybersecuritynews.com/microsoft-365-softseal-flaw",
+   "title": "Microsoft 365 SoftSeal Flaw Lets Hackers Spoof 101 Brands and Bypass Email Authentication",
+   "published_at": "2026-12-15T03:33:24Z",
+   "published_raw": "Tue, 15 Dec 2026 03:33:24 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>A phishing campaign that began in October 2026 used Microsoft 365 to impersonate 101 brands, including GitHub, Cisco, Accenture, and Hilton. The messages did not rely on misspelled domains or misleading display names. They appeared to come from the brands’ real email addresses and passed checks designed to stop that kind of forgery. In one [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-softseal-flaw/\">Microsoft 365 SoftSeal Flaw Lets Hackers Spoof 101 Brands and Bypass Email Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=183514",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-365-SoftSeal-Flaw.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "183514",
+     "content_encoded": "<p class=\"wp-block-paragraph\">A phishing campaign that began in October 2026 used Microsoft 365 to impersonate 101 brands, including GitHub, Cisco, Accenture, and Hilton.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The messages did not rely on misspelled domains or misleading display names. They appeared to come from the brands’ real email addresses and passed checks designed to stop that kind of forgery. In one case, a fake GitHub account suspension notice reached a Gmail inbox showing <code>noreply@github.com</code> as the sender.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large\"><img decoding=\"async\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHWZCtEKG-CdLUbBbTjBl0T9luJB6LyQz5-KAquoMPUS7yPb3eBfcJAYtOSR0n4osCU_dtNAP4mtWbhgTd4-wkCslW1vTdXnr_84DiS2UDwwTPohImAJntNtZHduoiMCKMN6UwluUINTaaV-noHuu-thqnXh6IIWtENZWi0RguQvsptPyvZTcGgg8893mY/w640-h400/Microsoft%20365%20SoftSeal%20Flaw2.webp\" alt=\"\"/><figcaption class=\"wp-element-caption\">Fake Suspension Email Using SoftSeal Flaw (Source: Guard.io)</figcaption></figure>\n</div>\n\n\n<p class=\"wp-block-paragraph\">Guardio Labs’ SoftSeal investigation identified more than 50,000 messages in about two months. More than 40,000 appeared in the final 30 days alone, impersonating 76 brands.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Guardio estimated that the campaign may have reached more than 10 million users worldwide. That estimate reflects an extrapolation from the company’s monitoring, not a confirmed count of recipients or people who acted on the emails.</p>\n\n\n\n<h2 id=\"h-microsoft-365-softseal-flaw\" class=\"wp-block-heading\"><strong>Microsoft 365 SoftSeal Flaw</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The GitHub notice illustrates what made SoftSeal different. In a separate campaign involving <a href=\"https://cybersecuritynews.com/hackers-abuse-github-issue-notifications/\" target=\"_blank\" rel=\"noreferrer noopener\">abuse of GitHub issue notifications</a>, attackers got GitHub’s own systems to deliver phishing content.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the SoftSeal case, GitHub never sent the email. The message originated in an attacker-controlled Microsoft 365 tenant, a separate cloud account, and reached Gmail through Microsoft’s shared outbound mail servers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The issue involved Exchange Online’s inbound connectors and Enhanced Filtering. These features help Microsoft handle mail routed through systems such as third-party security gateways.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Under certain configurations, Exchange accepted misleading information about where a message came from and recorded an authentication pass. Microsoft then signed that result using Authenticated Received Chain (ARC), a standard that lets mail services preserve earlier authentication results. The signature was valid, but the result it preserved was wrong.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Gmail also ran its own checks. Sender Policy Framework (SPF) verifies that a sending server is authorized for the domain used in the message’s return address.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the GitHub sample, Microsoft’s outbound server was authorized under GitHub’s SPF policy, and the return address still used GitHub’s domain.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Because that domain matched the one displayed in the From field, the message also passed Domain-based Message Authentication, Reporting and Conformance (DMARC). Gmail did not need to rely on Microsoft’s ARC seal alone.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Guardio estimated</a> that roughly one in six of the world’s top 10,000 domains was potentially exposed because it authorized Microsoft’s shared outbound infrastructure in SPF.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxtDfEIh4tE_X1FWateb24AxIdWEYbnxEiozoOIqRWNt6LFz5kiHTsUj6ZW0Pt0pthiudhiSvyBIPn0NnLa9g_IjCdWV8qq5P5vVJUwmm3Dd_LUnNrq6NN8LSfgK8ehS00Yezx7l4CaZaX4AVmCLzQOr8UpU0SAbNzOnx0zSD2QUH29DYEYP_seH3whqC-/s1600/Microsoft%20365%20SoftSeal%20Flaw3.webp\" alt=\"\"/><figcaption class=\"wp-element-caption\">SoftSeal Flaw Attack Chain (Source: Guard.io)</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">That is a measure of potential exposure, not a count of domains observed in the campaign. It also explains why an authentication pass did not prove that the organization named in the From field had sent the email.</p>\n\n\n\n<h2 id=\"h-microsoft-deploys-a-service-side-fix\" class=\"wp-block-heading\"><strong>Microsoft Deploys a Service-side Fix</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Guardio says it submitted its full report on November 9, Microsoft confirmed the issue on December 5, and a fix followed on December 6. The campaign went quiet in Guardio’s monitoring that day.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/ADV260002\">security advisory ADV260002</a>, dated December 10, Microsoft said it deployed a worldwide Defender for Office 365 rule that causes messages matching the pattern to fail authentication at the receiving mail system. Microsoft also said it took action against the tenants involved and was testing a longer-term safeguard in monitoring mode.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft reported no evidence of unauthorized access to customer tenants, mailboxes or data. Because the messages originated outside the impersonated organizations, they would not appear in those organizations’ own Microsoft 365 outbound logs. Microsoft said customers do not need to change their connector settings or disable Enhanced Filtering to receive the protection.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For teams investigating suspicious messages, the tenant listed in the <code>X-OriginatorOrg</code> header is one place to look. In the GitHub sample, it pointed to an account unrelated to GitHub.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An unfamiliar tenant is not proof of spoofing on its own, so analysts should compare the full headers with known legitimate messages and check <a href=\"https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure\">DMARC aggregate reports</a> for unexpected sending sources. Those reports come from receiving systems and can reveal activity that a brand’s outbound logs miss.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft recommends signing outbound mail with DomainKeys Identified Mail (DKIM) for each sending domain and subdomain, including messages sent through third-party services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Cyber Security News guide to <a href=\"https://cybersecuritynews.com/how-to-configure-email-security-with-dmarc-spf-and-dkim/\">configuring SPF, DKIM and DMARC</a> explains how to verify legitimate mail sources before moving DMARC to <code>quarantine</code> or <code>reject</code>. Those controls remain useful, but a stricter DMARC policy alone would not have blocked a message that already passed through aligned SPF.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For recipients, the safer response to an unexpected suspension notice is to open the service directly and check the account there.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-softseal-flaw/\">Microsoft 365 SoftSeal Flaw Lets Hackers Spoof 101 Brands and Bypass Email Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:d562af16f6efd568683054eccd874b984af09ef5fbc8fe8f88c6e024bf9a7e82",
+   "url": "https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates",
+   "title": "Microsoft Warns Some Windows 11 Systems Fail to Install Updates With Error 0x800f081f",
+   "published_at": "2026-12-15T03:08:45Z",
+   "published_raw": "Tue, 15 Dec 2026 03:08:45 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Tech News",
+    "Windows"
+   ],
+   "description": "<p>Microsoft has confirmed that some Windows 11 PCs fail to install the December 2026 security update, even after it downloads successfully. The installation can reach 99% before stopping with error 0x800f081f. Microsoft added the issue to its KB5135566 release notes on December 14 and says it is still investigating. The company has not published a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/\">Microsoft Warns Some Windows 11 Systems Fail to Install Updates With Error 0x800f081f</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=183367",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Warns-Some-Windows-11-System-Fail-to-Install-Updates-With-Error-0x800f081f.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "183367",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Microsoft has confirmed that some Windows 11 PCs fail to install the December 2026 security update, even after it downloads successfully. The installation can reach 99% before stopping with error 0x800f081f.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft added the issue to its <a href=\"https://cybersecuritynews.com/windows-bitlocker-security-flaw/\" target=\"_blank\" rel=\"noreferrer noopener\">KB5135566</a> release notes on December 14 and says it is still investigating. The company has not published a fix or workaround for the installation failure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft has not confirmed the cause. The company says the error may occur on devices that already installed a Windows update released on or after October 28, 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://cybersecuritynews.com/microsoft-fixes-remote-desktop-connection-failures/\" target=\"_blank\" rel=\"noreferrer noopener\">KB5127936</a>, an October 28 preview for Windows 11 versions 25H2 and 26H2, is one example. That does not mean every PC with the preview will fail or that the preview is the only update linked to the problem.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The December 8 security update covers all editions of Windows 11 versions 25H2 and 26H2, plus Enterprise and Education editions of 24H2. It brings those versions to builds 26200.10248, 26300.10248, and 26100.10248, respectively.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If the installation fails, a completed download or a progress bar at 99% does not mean the security fixes are in place. Check Settings &gt; Windows Update &gt; Update history to see whether Windows recorded a successful installation. For managed devices, IT teams should check which PCs completed the update rather than count downloads as successful installs.</p>\n\n\n\n<h2 id=\"h-windows-11-update-error-0x800f081f\" class=\"wp-block-heading\"><strong>Windows 11 Update Error 0x800f081f</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News previously covered a separate <a href=\"https://cybersecuritynews.com/microsoft-windows-11-update\" rel=\"noopener\" target=\"_blank\">Windows 11 installation failure with error 0x800f0922</a> and a <a href=\"https://cybersecuritynews.com/windows-11-emergency-update/\" rel=\"noopener\" target=\"_blank\">Windows 11 update installation loop</a>. Those cases involved different error codes and fixes. Microsoft has not linked either to the December failure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft’s December 11 update, KB5143899, fixes a separate bug that <a href=\"https://cybersecuritynews.com/bluetooth-headphones-vulnerabilities/\" rel=\"noreferrer noopener\" target=\"_blank\">broke hands-free Bluetooth calls </a>after installation of the December security update. A phone could still pair with the PC, but Microsoft Phone Link might show a connection error in the Calls tab or hide the dial pad.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Messaging and notifications were expected to work normally, and Bluetooth speakers and headphones were not affected. The <a href=\"https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update#:~:text=Known%20issues%20in%20this%20update\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">December 11 release notes still list error 0x800f081f</a>, so the Bluetooth fix does not confirm a fix for the installation failure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft is also investigating an issue with Autodesk Desktop Connector. When a cloud file is replaced with a larger version, Desktop Connector may report a successful sync even though parts of the downloaded file are unreadable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Revit and other apps may then report that the file is corrupt or fail to open it. For teams sharing design files, a successful sync message is not enough to verify that the downloaded copy works.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Enterprise customers can request a temporary workaround for the Autodesk issue through Microsoft Support for Business. In Engage Center, select <a href=\"https://cybersecuritynews.com/microsoft-store-apps/\" rel=\"noreferrer noopener\" target=\"_blank\">Windows SDK for Windows 11</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">System Services Development and Cloud Filter API, and request the workaround from internal KB5138279. That workaround applies to the file sync problem, not the Windows Update error.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-systems-fail-to-install-updates/\">Microsoft Warns Some Windows 11 Systems Fail to Install Updates With Error 0x800f081f</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:e49802247419efde34f3a7895a4bffd7e2c8161cb06e3f15e6c4e62ace6a8d9f",
    "url": "https://cybersecuritynews.com/nepal-government-email",
