@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-15T13:00:50Z",
+ "updated_at": "2026-12-15T14:00:52Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-15T13:00:50Z",
+  "last_success_at": "2026-12-15T14:00:52Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:c519db502579c9df9616e3cf19d45519f325c677f08b0ff05caeccaf0e24fac8",
+   "url": "https://cybersecuritynews.com/microsoft-warns-windows-updates",
+   "title": "Microsoft Warns that Windows Updates May Prevent PCs from Starting and Has Issued an Emergency Update",
+   "published_at": "2026-12-15T13:59:48Z",
+   "published_raw": "Tue, 15 Dec 2026 13:59:48 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Microsoft",
+    "Tech News",
+    "Windows"
+   ],
+   "description": "<p>Microsoft released an emergency Windows hotpatch on December 14, 2026, after some enterprise devices failed to start following the December hotpatch updates. Affected systems displayed error 0xC0000428 after a restart. Microsoft observed the failure on a limited number of devices in its own environment. It said it had received no reports from outside the company [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-warns-windows-updates/\">Microsoft Warns that Windows Updates May Prevent PCs from Starting and Has Issued an Emergency Update</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=183937",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Warns-Windows-Updates-Could-Leave-Enterprise-PCs-Unable-to-Start-Issues-Emergency-Update.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "183937",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Microsoft released an <a href=\"https://cybersecuritynews.com/windows-11-updates-break-push-button-reset/\" rel=\"noreferrer noopener\" target=\"_blank\">emergency Windows hotpatch</a> on December 14, 2026, after some enterprise devices failed to start following the December hotpatch updates. Affected systems displayed error 0xC0000428 after a restart.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft observed the failure on a limited number of devices in its own environment. It said it had received no reports from outside the company when it announced the fix.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The fix is a cumulative, non-security update for eligible devices enrolled in hotpatching. Windows Update installs it automatically, and the fix takes effect without a restart.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://learn.microsoft.com/en-us/windows/release-health/windows-message-center#5132\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Microsoft released it out of band</a>, meaning it did not wait for the next scheduled monthly update. The emergency release addresses a startup bug, not a newly disclosed security flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft traced the problem to a signature check during startup. When an affected device restarts, Windows cannot verify the digital signatures of certain drivers changed by the hotpatch. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A digital signature lets Windows verify that a driver comes from a trusted source and hasn&#8217;t been altered. When that check fails for a driver that loads during startup, Windows can stop before the sign-in screen appears. On Windows 11, Microsoft lists<a href=\"https://cybersecuritynews.com/windows-bitlocker-security-flaw/\" rel=\"noreferrer noopener\" target=\"_blank\"> KB5135659</a>, KB5143587, and KB5143900 among the hotfixes that can trigger the issue.</p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-microsoft-warns-windows-updates\"><strong>Microsoft Warns Windows Updates</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The first arrived with the <a href=\"https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/\" rel=\"noopener\" target=\"_blank\">December 2026 Patch Tuesday rollout</a>, and the other two followed on December 10 and 11. The bug is separate from the <a href=\"https://cybersecuritynews.com/windows-11-pcs-keep-restarting/\" rel=\"noopener\" target=\"_blank\">Windows 11 boot loop linked to an older driver</a> that Microsoft confirmed earlier in December.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft&#8217;s Windows 11 release notes list KB5144098 for hotpatch-enrolled devices running versions 26H2, 25H2, and 24H2. The update brings those versions to builds 26300.10191, 26200.10191, and 26100.10191, respectively.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft&#8217;s <a href=\"https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/\" rel=\"noreferrer noopener\" target=\"_blank\">Windows Server 2025 release notes</a> list KB5143994, which brings eligible servers to build 26100.33923. These emergency packages target only hotfixes, not devices that receive standard Windows updates.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The two packages also have different requirements. Windows 11 devices need baseline update KB5127648. Windows Server 2025 devices need baseline KB5126646 and servicing stack version 26100.33634 or later. A baseline is the earlier update that later hotfixes build on. The servicing stack is the Windows component that installs updates.</p>\n\n\n\n<p class=\"wp-block-paragraph\">IT teams can confirm which Windows 11 devices are enrolled by opening Settings, then Windows Update, Advanced options, and Configured update policies. Look for &#8220;Enable hotpatching when available.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">In Microsoft Intune, admins can check which devices are covered by a Windows quality update policy that allows hotpatching. To verify the rollout, Microsoft recommends checking the installed KB and OS build against the release notes rather than relying only on a management dashboard, which may take longer to reflect the change.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Windows 11 release notes also list separate known issues that the startup fix does not address. Some applications, including Outlook and other Office apps, may fail to install, open, or run when they load the 32-bit Windows Installer component.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some files synced through Autodesk Desktop Connector may also become unreadable. Help desks should track those symptoms separately from the startup error and consult the release notes for the relevant workaround. For this rollout, the key check is whether eligible devices have received the correct emergency KB, not whether users have restarted them.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-warns-windows-updates/\">Microsoft Warns that Windows Updates May Prevent PCs from Starting and Has Issued an Emergency Update</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:4c0b2ee6f15d71e57ad2c6c7cbd621645e46c5cc19661c95ba31070970ee57b7",
+   "url": "https://cybersecuritynews.com/metlife-data-breach",
+   "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+   "published_at": "2026-12-15T13:27:56Z",
+   "published_raw": "Tue, 15 Dec 2026 13:27:56 +0000",
+   "categories": [
+    "Cyber Security News"
+   ],
+   "description": "<p>MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day. MetLife said the portals are now operating normally, but it has not disclosed what information was exposed or [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/metlife-data-breach/\">Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=183938",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Metlife-Data-Breach.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "183938",
+     "content_encoded": "<p class=\"wp-block-paragraph\">MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day. </p>\n\n\n\n<p class=\"wp-block-paragraph\">MetLife said the portals are now operating normally, but it has not disclosed what information was exposed or how many people may be affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In its December 15 <a href=\"https://www.stocktitan.net/sec-filings/MET/8-k-metlife-inc-reports-material-event-1f4d40a9ff9b.html\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Form 8-K disclosure</a>, MetLife said it brought in outside forensic experts, notified law enforcement and put additional security measures in place. The company did not describe those measures. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It said the incident did not prevent it from meeting its obligations to customers and did not disrupt operations on other systems. The investigation remains open.</p>\n\n\n\n<h2 id=\"h-metlife-confirms-data-breach\" class=\"wp-block-heading\"><strong>MetLife Confirms Data Breach</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">MetLife described the information involved only as “certain data” within its U.S. Group Benefits portals. The filing does not say whether that includes login credentials, claims records, Social Security numbers or other personal information. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It also does not identify which portals were affected by name or say whether the exposure reached employees, dependents or employer administrators. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The reference to U.S. Group Benefits identifies the part of MetLife’s business involved, not everyone whose records were affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">November 18 is the date MetLife identified the security event, not necessarily the date it began. Similarly, the period of less than a day describes how long certain systems were offline, not how long the data was exposed. </p>\n\n\n\n<p class=\"wp-block-paragraph\">MetLife has not said how the incident began, whether anyone copied the data or who was responsible. The filing does not identify ransomware, a software vulnerability or a third-party provider as a factor.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The insurer said it was not aware of any fraud or attempted misuse tied to the incident. That is a statement about what MetLife knew when it filed, not a finding that the exposed information cannot be misused. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The company also said it did not expect a material impact on its financial condition or operating results. That assessment concerns the business and does not establish the level of risk to individual customers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">MetLife’s announcement follows a separate incident at retirement services provider Athene. <a href=\"https://www.reuters.com/legal/litigation/metlife-reveals-data-breach-cyber-hacks-surge-2026-12-15\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Reuters reported</a> that the Athene breach involved the theft of personal information relating to a “substantial” number of people. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Athene detected unauthorized activity on December 9 and took some systems offline. The disclosures differ in a key respect: MetLife confirmed exposure but did not say that anyone took the data. Neither disclosure establishes a link between the two incidents.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Earlier insurance breaches show how the public account can change as investigators learn more. In July 2025, Cyber Security News’ <a href=\"https://cybersecuritynews.com/allianz-life-insurance-data-breach/\" target=\"_blank\" rel=\"noopener\">initial coverage of the Allianz Life breach</a> reported that the incident involved a third-party cloud system and affected most of the insurer’s 1.4 million customers. </p>\n\n\n\n<p class=\"wp-block-paragraph\">That figure described the customer base, not a final count of affected people. By October, a <a href=\"https://cybersecuritynews.com/allianz-life-data-breach-report/\" target=\"_blank\" rel=\"noopener\">follow-up on the Allianz Life investigation</a> put the affected population at about 1.5 million, including customers, financial professionals and some employees. MetLife has not published an equivalent count.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Reuters also noted that AI tools can help attackers operate faster and at greater scale, but MetLife’s filing did not identify AI as a factor in this breach.</p>\n\n\n\n<p class=\"wp-block-paragraph\">MetLife said it will notify affected customers and regulators as appropriate and in line with applicable law. It did not give a timetable or announce credit monitoring in the filing. </p>\n\n\n\n<p class=\"wp-block-paragraph\">For customers who receive a notice, the most useful detail will be which information was involved. An exposed password calls for a different response than an exposed identity document or insurance record. The public disclosure does not yet provide that level of detail.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers should also be wary of emails or texts that use the breach as a reason to request account details. In its <a href=\"https://www.metlife.com/landing/notice/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">phishing guidance</a>, MetLife says it does not ask customers to verify personal or account information by email or text. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The insurer advises forwarding suspicious emails to <code>phish@metlife.com</code> without clicking any links, then deleting the message. Anyone who entered login information on a suspicious site should change it immediately. </p>\n\n\n\n<p class=\"wp-block-paragraph\">To check an account or verify a notice, open the portal directly rather than following a link in an unexpected message. Until MetLife identifies the records involved, a working portal should not be taken as evidence that a customer’s information was unaffected.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/metlife-data-breach/\">Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:f03224754fc2f482a1913845fb52a3007a5c8d82d93cee565aaa48a09ef3e1fc",
    "url": "https://cybersecuritynews.com/hostile-harbor-phishing-kit",
