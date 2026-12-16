@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-16T16:00:54Z",
+ "updated_at": "2026-12-16T17:00:54Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-16T16:00:54Z",
+  "last_success_at": "2026-12-16T17:00:54Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:a873c0b3ad1cf94885c84c21fed336485b3a5ec2bbff231470943a61b590a41e",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "published_at": "2026-12-16T16:46:07Z",
+   "published_raw": "Wed, 16 Dec 2026 11:46:07 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:3940484c32f59d8c4d3ae9c059047c670f01715739594f6da2328f3c2d543784",
    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks",
