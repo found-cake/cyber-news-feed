@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-16T11:00:54Z",
+ "updated_at": "2026-12-16T12:00:55Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-16T11:00:54Z",
+  "last_success_at": "2026-12-16T12:00:55Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -193,6 +193,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s260-e100/nemesiis.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "published_at": "2026-12-16T11:24:34Z",
+   "published_raw": "2026-12-16T16:54:34.889+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7057040511119764936",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s260-e100/gitlab-exiftool.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -794,33 +821,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "published_at": "2026-12-10T06:25:53Z",
-   "published_raw": "2026-12-10T11:55:53.101+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-8322885961337499268",
-   "authors": [
-    {
-     "name": "Ravie Lakshmanan",
-     "uri": "http://www.blogger.com/profile/09767675513435997467",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s260-e100/f5-malware.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:b0cc228482dbf0935c83fd1084fabbfd5272dccf695cc9ecdc5899f44f3aeb8c",
    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -868,6 +868,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s260-e100/cisa-ex.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "published_at": "2026-12-10T06:25:53Z",
+   "published_raw": "2026-12-10T11:55:53.101+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-8322885961337499268",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s260-e100/f5-malware.jpg",
      "kind": "thumbnail",
      "medium": ""
     }

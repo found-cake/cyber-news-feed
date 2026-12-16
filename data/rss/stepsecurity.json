@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-16T11:00:54Z",
+ "updated_at": "2026-12-16T12:00:55Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-16T11:00:54Z",
+  "last_success_at": "2026-12-16T12:00:55Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:ea93aaf03e1f657ea86db9ca7cb119c4f52f1308bb902d0f28c527bf501410c1",
+   "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+   "title": "Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts",
+   "published_at": "2026-12-16T11:58:47Z",
+   "published_raw": "Wed, 16 Dec 2026 11:58:47 GMT",
+   "categories": [],
+   "description": "27 workflows pushed to nine Redis repos on Dec 14, 26 of them secret-dumping. Two added a job in an unprotected environment that signs packages.redis.io.",
+   "feed_id": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b226fc33241558bce146e3a_6b226dfad3302c956804a132_redis-ci-compromise-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b226fc33241558bce146e3a_6b226dfad3302c956804a132_redis-ci-compromise-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:9675344b7912e737554a5ebe7584b1a4791350f34e50cbf4339c02d70321ed20",
    "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
