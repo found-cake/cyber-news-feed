@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-17T14:00:29Z",
+ "updated_at": "2026-12-17T15:00:28Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-17T14:00:29Z",
+  "last_success_at": "2026-12-17T15:00:28Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:e07af92c89139f2d21ca00c1b1bb19cb6196b01ee5ac4f9993063867b55771e4",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "published_at": "2026-12-17T14:27:54Z",
+   "published_raw": "Thu, 17 Dec 2026 09:27:54 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:c82b33bd18ebd7afb386ea729f08bedd7dd876c239c0bd55ae300d4f7662dae9",
    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design",
@@ -1828,48 +1849,6 @@
    ],
    "description": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
    "feed_id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:d31e58d9e5e77c553fbf62098e41189b8aacb09e69603ed27d1aa19b33de1d89",
-   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem",
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "published_at": "2026-12-07T15:00:10Z",
-   "published_raw": "Mon, 07 Dec 2026 10:00:10 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "authors": [
-    {
-     "name": "Sponsored by Flare",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:29bcb991fd5390316c24e2394be7ff04032e4a96357a3dec753a3a2a40f0fac8",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "published_at": "2026-12-07T14:51:42Z",
-   "published_raw": "Mon, 07 Dec 2026 09:51:42 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
    "authors": [
     {
      "name": "Bill Toulas",
