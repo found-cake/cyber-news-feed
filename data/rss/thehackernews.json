@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-17T15:00:28Z",
+ "updated_at": "2026-12-17T16:00:28Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-17T15:00:28Z",
+  "last_success_at": "2026-12-17T16:00:28Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -337,13 +337,13 @@
   {
    "id": "sha256:c833047ec9875b4745e03df7054c06c6e22bd71e3932bc77a7220594dc3ed3f0",
    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "title": "PHP Patches Four Potential RCE Flaws, Including Incomplete Fix for Exploited Vulnerability",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
    "published_at": "2026-12-17T14:55:00Z",
    "published_raw": "2026-12-17T20:25:00.185+05:30",
    "categories": [
     "vulnerability"
    ],
-   "description": "The PHP Foundation has released security updates to address multiple security flaws in PHP, including four that could be exploited to potentially achieve remote code execution on affected installations.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-129481 (CVSS score: 9.2) - A user-after-free vulnerability that could allow an attacker who can cause an application's session cleanup to",
+   "description": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-2388892949540690699",
    "authors": [
     {
@@ -354,7 +354,7 @@
    ],
    "media": [
     {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s260-e100/php-rce.jpg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s260-e100/php-rces.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -370,7 +370,7 @@
    "categories": [
     "vulnerability"
    ],
-   "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1609679286521257051",
    "authors": [
     {
