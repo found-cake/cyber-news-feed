@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-17T10:00:28Z",
+ "updated_at": "2026-12-17T11:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-17T10:00:28Z",
+  "last_success_at": "2026-12-17T11:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:dbf7f4c714a32de1a2791130d970c9671893225ce3447949b03e57d2fac2a313",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "published_at": "2026-12-17T10:54:33Z",
+   "published_raw": "Thu, 17 Dec 2026 10:54:33 +0000",
+   "categories": [
+    "Data Breaches",
+    "Abbott",
+    "data breach",
+    "Featured"
+   ],
+   "description": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51560",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:9e517b07eb4dfe4c57d6fa5132e8bbeb3861c255417abba22f88d52dccc79671",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "published_at": "2026-12-17T10:37:49Z",
+   "published_raw": "Thu, 17 Dec 2026 10:37:49 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "Cisco",
+    "exploited",
+    "Featured",
+    "firewall",
+    "vulnerability"
+   ],
+   "description": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51558",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:4b45c41104454da986617e0234f9fb661ffb43e711e84969349ed97560e35665",
    "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation",
@@ -2624,42 +2694,6 @@
    ],
    "description": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51251",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:64cfa5aa6f5a1a3e9b68066f9d61e5b02afd1556b0d8713b72260c04a0170f2d",
-   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "published_at": "2026-12-07T10:49:47Z",
-   "published_raw": "Mon, 07 Dec 2026 10:49:47 +0000",
-   "categories": [
-    "Vulnerabilities",
-    "CISA KEV",
-    "exploited",
-    "Ping Identity",
-    "PingIDM",
-    "vulnerability"
-   ],
-   "description": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51249",
    "authors": [
     {
      "name": "Ionut Arghire",
