@@ -1,15 +1,78 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-17T00:00:29Z",
+ "updated_at": "2026-12-17T01:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-17T00:00:29Z",
+  "last_success_at": "2026-12-17T01:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:073db7c23927fb64cc2a3fc6e0f7d5367b54ae4a49bd47c4f2013de9d5e24c72",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+   "published_at": "2026-12-17T09:47:37Z",
+   "published_raw": "2026-12-17 09:47:37",
+   "categories": [
+    "이슈"
+   ],
+   "description": "기존 사이버 첩보 활동에 악용됐던 VMware Tools의 인증 우회 취약점이 랜섬웨어 공격에도 사용된 것으로 확인됐다. 가상화 인프라를 운영하는 기업과 기관의 각별한 주의가 요구된다.미국 사이버보안·인프라보안국(CISA)은 12월 15일(현지시간) 실제 악용 취약점 목록(KEV)에 등재된 VMware Tools의 인증 우회 취약점 CVE-2023-20867(CVSS 3.9)을 랜섬웨어 캠페인에 악용된 취약점으로 분류했다.해당 취약점은 2023년 6월 13일 제조사의 보안 권고를 통해 처음 공개됐다. 공개된 지 3년 이상 지난 취약",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:6f129a62669f3c283511dd44180b879e7a2d85547ea442aba31742d90947d145",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+   "published_at": "2026-12-17T09:40:31Z",
+   "published_raw": "2026-12-17 09:40:31",
+   "categories": [
+    "이슈"
+   ],
+   "description": "리눅스 커널에서 일반 사용자 권한으로 시스템에 접근한 공격자가 최고 관리자(root) 권한까지 획득할 수 있는 보안 취약점이 공개됐다. 다수의 사용자가 하나의 서버를 공유하는 클라우드와 호스팅, 개발 환경에서 특히 주의해야 할 취약점이다.‘더티 랩(Dirty Wrap)’으로 명명된 이 취약점은 CVE-2026-145930으로 식별됐으며 심각도는 CVSS 7.8점이다.취약점은 리눅스 커널에서 암호화 통신을 처리하는 kTLS(Kernel Transport Layer Security) 모듈에서 발견됐다. 일반 사용자가 읽기 권한만 가진",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:5bb0da914cef2315570b7bf1ffe014ec21eafd895ab886f4ae9a27c8502d6d1a",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+   "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+   "published_at": "2026-12-17T09:28:32Z",
+   "published_raw": "2026-12-17 09:28:32",
+   "categories": [
+    "이슈"
+   ],
+   "description": "미국 사이버보안·인프라보안국(CISA)이 12월 15일 브로드컴(Broadcom)의 VMware vCenter 서버에서 발견된 인증 우회 취약점(CVE-2026-123903)을 실제 악용 취약점 목록(KEV)에 올렸다. 브로드컴이 11월 24일 보안 권고와 수정판을 공개한 지 닷새 만인 11월 29일, 인터넷에 노출된 미패치 장비에서 공격이 관측됐다.취약점은 vCenter의 통합인증(SSO)에 쓰이는 사용자 계정과 권한 정보를 관리하는 VMware 디렉터리 서비스에서 발견됐다. 이 서비스에 네트워크로 접근할 수 있는 공격자는 계정이",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:7446f1f9dc4b75d9c1ba0c8ebab90eb4013126cbea20a2a57f058a2eec6fe0bd",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
