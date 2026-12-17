@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-17T11:00:27Z",
+ "updated_at": "2026-12-17T12:00:29Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-17T11:00:27Z",
+  "last_success_at": "2026-12-17T12:00:29Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:6297f2e702615d4c12a1b0d70e72a805ffa6229f2c99b532dc64d3b330292c4f",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "published_at": "2026-12-17T11:53:15Z",
+   "published_raw": "Thu, 17 Dec 2026 11:53:15 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "IIS",
+    "IIS2Bleed",
+    "Microsoft",
+    "vulnerability"
+   ],
+   "description": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/\">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51563",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:dbf7f4c714a32de1a2791130d970c9671893225ce3447949b03e57d2fac2a313",
    "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
@@ -2659,41 +2695,6 @@
    ],
    "description": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/\">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51253",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:8770b1c73bb2cff9e8f9b1299df3516425e14b2cf9b03f3f6c4a09e8bea9254d",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "published_at": "2026-12-07T11:03:36Z",
-   "published_raw": "Mon, 07 Dec 2026 11:03:36 +0000",
-   "categories": [
-    "Vulnerabilities",
-    "Azure",
-    "CISA KEV",
-    "exploited",
-    "Microsoft"
-   ],
-   "description": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51251",
    "authors": [
     {
      "name": "Ionut Arghire",
