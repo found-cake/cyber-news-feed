@@ -1,15 +1,83 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-18T14:00:32Z",
+ "updated_at": "2026-12-18T15:00:37Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-18T14:00:32Z",
+  "last_success_at": "2026-12-18T15:00:37Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:9c749735f2e51e6835b2c8992587029aed91a464fb0ac4d1126278d402c98c73",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "published_at": "2026-12-18T14:36:17Z",
+   "published_raw": "Fri, 18 Dec 2026 14:36:17 +0000",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "In Other News"
+   ],
+   "description": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51589",
+   "authors": [
+    {
+     "name": "SecurityWeek News",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:51be87b8bad915dc7c05a5792d94630bf29e7450be632587690c5ade2ff6ab5c",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "published_at": "2026-12-18T14:31:09Z",
+   "published_raw": "Fri, 18 Dec 2026 14:31:09 +0000",
+   "categories": [
+    "Data Breaches",
+    "Incident Response",
+    "1Password",
+    "data breach",
+    "Featured"
+   ],
+   "description": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>\n<p>The post <a href=\"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/\">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51587",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:7640e09d34fae14581c79b8f09613ec5d966418cc8a3a61ada039181d45071e1",
    "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
@@ -17,8 +85,10 @@
    "published_at": "2026-12-18T12:53:57Z",
    "published_raw": "Fri, 18 Dec 2026 12:53:57 +0000",
    "categories": [
+    "Cloud Security",
     "Incident Response",
     "Azure",
+    "Featured",
     "Microsoft",
     "outage"
    ],
