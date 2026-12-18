@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-18T06:00:27Z",
+ "updated_at": "2026-12-18T07:00:31Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-18T06:00:27Z",
+  "last_success_at": "2026-12-18T07:00:31Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -328,6 +328,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s260-e100/nemesiis.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:5a1980c1988ffc52f923f84c9e692617bafae65cb7c96845d761a914334359dc",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "published_at": "2026-12-18T06:00:54Z",
+   "published_raw": "2026-12-18T11:30:54.608+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-8033838536390235622",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s260-e100/cp.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -875,33 +902,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "published_at": "2026-12-12T10:10:06Z",
-   "published_raw": "2026-12-12T15:40:06.527+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1128489453031945316",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s260-e100/artex-iis.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2",
    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
@@ -956,26 +956,26 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:cfb9986f3870a09678b7ff64c92bc3d153cc9e040c2d3bf3556d98783d05928b",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "published_at": "2026-12-08T06:10:57Z",
-   "published_raw": "2026-12-08T11:40:57.663+05:30",
+   "id": "sha256:483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "published_at": "2026-12-12T10:10:06Z",
+   "published_raw": "2026-12-12T15:40:06.527+05:30",
    "categories": [
-    "cyber-attack"
+    "vulnerability"
    ],
-   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-210210812620754580",
+   "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1128489453031945316",
    "authors": [
     {
-     "name": "Ravie Lakshmanan",
-     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
      "email": "noreply@blogger.com"
     }
    ],
    "media": [
     {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s260-e100/cisa-ex.jpg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s260-e100/artex-iis.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
