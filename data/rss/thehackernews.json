@@ -1,15 +1,69 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-18T17:00:33Z",
+ "updated_at": "2026-12-18T18:00:35Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-18T17:00:33Z",
+  "last_success_at": "2026-12-18T18:00:35Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:0841f86686a722e741f38e34f38e03dcd9624f3794554bae8bffa368799513ae",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "published_at": "2026-12-18T17:45:31Z",
+   "published_raw": "2026-12-18T23:15:31.782+05:30",
+   "categories": [
+    "threat-intelligence"
+   ],
+   "description": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-8809050163195311840",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s260-e100/click.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:6842dc17ec396b108aed08124fdd4b723f1762f994b6cdba8c9ebfaffa280ff8",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "published_at": "2026-12-18T17:44:35Z",
+   "published_raw": "2026-12-18T23:14:35.598+05:30",
+   "categories": [
+    "threat-intelligence"
+   ],
+   "description": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-2410060524209445918",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s260-e100/colab.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:f2b31041d236f9a1f1e6f63cf71c91d6b79a69dee2be88cc78b9a50a5cadb493",
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
