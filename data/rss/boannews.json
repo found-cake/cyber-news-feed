@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "boannews",
- "updated_at": "2026-12-18T16:00:35Z",
+ "updated_at": "2026-12-18T17:00:33Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-18T15:00:37Z",
-  "last_error_at": "2026-12-18T16:00:35Z",
-  "last_error": "fetch https://www.boannews.com/rss/allArticle.xml: do request: Get \"https://www.boannews.com/rss/allArticle.xml\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+  "ok": true,
+  "last_success_at": "2026-12-18T17:00:33Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:d74f8c4a1ca49078f27e2e16c6e66fcd5f84fe02d2b30636ee0e60a8e54b9ba5",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148110",
+   "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+   "published_at": "2026-12-19T00:46:13Z",
+   "published_raw": "2026-12-19 00:46:13",
+   "categories": [
+    "사건·사고",
+    "긴급경보"
+   ],
+   "description": "동성제약에서 고객 개인정보가 유출됐다. 사내 랜섬웨어 감염 사고를 조사하는 과정에서 드러났다. 동성제약은 보유한 고객 개인정보가 유출된 사실을 확인했다고 18일 피해자들에게 공지했다. 이 회사는 14일 사내 파일서버의 랜섬웨어 감염 사실을 확인했다. 이후 조사를 위해 로그를 분석하는 과정에서 약 8개월 전인 4월 21일경 외부에서 권한 없이 파일서버에 접속해 고객 개인정보가 포함된 파일을 내려받은 사실을 파악했다는 설명이다. 현재 정확한 침입 경로와 추가 피해 여부를 조사하고 있다.이번 사고로 이름과 전화번호, 안심번호, 이메일,",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "한세희 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:24e95305d09ba6cf3e11f00e1c37c699be3994ea7e6c331b821222a72c4056f7",
    "url": "https://www.boannews.com/news/articleView.html?idxno=148108",
@@ -4621,50 +4643,6 @@
    "authors": [
     {
      "name": "정지원 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:a86cf63838acc6153bbd0efcdf415aed81e1f8dd10ce9fa41606286edfbd8048",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147857",
-   "title": "패스워드 매니저 고객정보 유출로 '서버' 리스크 부각... 한국 주도 국제표준 X.qspm 주목",
-   "published_at": "2026-12-08T16:13:24Z",
-   "published_raw": "2026-12-08 16:13:24",
-   "categories": [
-    "비즈니스",
-    "보도자료"
-   ],
-   "description": "글로벌 패스워드 매니저인 원패스워드(1Password)의 고객정보 유출 사고를 계기로, 사용자 정보를 보관하는 중앙 서버 자체가 공격 대상이 된다는 점이 다시 확인되면서 한국이 주도하는 '서버리스 패스워드 매니저' 국제표준에 관심이 모이고 있다.원패스워드 사고, 비밀번호가 아닌 ‘서버의 회원 정보’가 털렸다원패스워드는 11월 19일 직원의 회사 GitHub 계정이 탈취된 정황을 조사하기 시작했으며 공격자가 이 계정으로 소스코드에 접근하고 백엔드 서비스에 악성코드를 배포해 고객 관리 데이터를 내려받았다고 밝혔다. 유출 항목은 고객 이",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "원병철 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:3ad30e0e270cc7b495713b4281325d083734ec71014d52d9a04765741a7434e4",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147856",
-   "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
-   "published_at": "2026-12-08T16:06:00Z",
-   "published_raw": "2026-12-08 16:06:00",
-   "categories": [
-    "사건·사고",
-    "긴급경보"
-   ],
-   "description": "간편결제 서비스 ‘페이코’를 운영하는 NHN페이코에서 해킹 공격으로 인해 570만건 이상의 개인정보가 유출되는 대규모 사고가 발생했다. NHN페이코는 5일 외부인의 비인가 접근을 통한 악성코드 설치로 개인정보 유출 사실을 확인했다고 8일 밝혔다. 사고 경위를 보면, 11월 29일 오전 5시25분 NHN페이코가 이용하는 전산 인프라 서비스에 외부 해커가 공격을 시도했다. 이후 보안 취약점을 악용해 관리자 권한을 탈취, 서버 관리 영역에 악성 프로그램을 설치했다. 이 과정에서 지난 5일 NHN페이코 서버에 저장된 개인정보가 외부로 유출",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "김기찬 기자",
      "uri": "",
      "email": ""
     }
