@@ -1,15 +1,87 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-18T03:00:45Z",
+ "updated_at": "2026-12-18T04:00:26Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-18T02:00:32Z",
-  "last_error_at": "2026-12-18T03:00:45Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-18T04:00:26Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:755228fb25550bc7162125c3f90d03792d7324ad25139c5cd37ffb7875afd724",
+   "url": "https://cybersecuritynews.com/vmware-kubernetes-flaw",
+   "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+   "published_at": "2026-12-18T03:54:25Z",
+   "published_raw": "Fri, 18 Dec 2026 03:54:25 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages. Tracked as CVE-2026-126533, the issue has a maximum CVSS severity score of 9.9 out of 10. Broadcom’s December 17 advisory, VMSA-2026-0013, lists workarounds while patches are [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/vmware-kubernetes-flaw/\">Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=185023",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/VMware-Kubernetes-Flaw.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "185023",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tracked as CVE-2026-126533, the issue has a maximum CVSS severity score of 9.9 out of 10. Broadcom’s December 17 advisory, <a href=\"https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">VMSA-2026-0013</a>, lists workarounds while patches are pending. It does not report active exploitation.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The vulnerability affects <code>kube-controller-manager</code> and <code>k8s.io/client-go</code>. It involves server-side request forgery (SSRF), which occurs when a server is tricked into making a request it should not make.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Broadcom says an attacker who can create or modify Kubernetes objects in an affected cluster could gain access to the privileged service account used by the garbage collector, the component that removes resources Kubernetes no longer needs.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That account can reach every namespace, or logical group of resources, in the affected cluster and in any Kubernetes clusters it manages. Those permissions could expose <a href=\"https://kubernetes.io/docs/concepts/security/secrets-good-practices/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Kubernetes Secrets</a>, which can store passwords, access tokens, and SSH keys.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A separate <a href=\"https://cybersecuritynews.com/ingress-nginx-vulnerability/\" target=\"_blank\" rel=\"noreferrer noopener\">Ingress-NGINX vulnerability</a> previously showed how compromising a Kubernetes component with broad permissions can expose credentials beyond a user’s normal reach.</p>\n\n\n\n<h2 id=\"h-affected-vmware-versions-and-workarounds\" class=\"wp-block-heading\"><strong>Affected VMware Versions and Workarounds</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Broadcom rates the affected vSphere Supervisor and VMware Data Services Manager releases Critical. The Supervisor entries cover 9.1.x in VMware Cloud Foundation and VMware vSphere Foundation, standalone 8.x, and 5.x in VMware Cloud Foundation.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Data Services Manager entries cover 9.x.x in both Foundation products, standalone 2.x, and 5.x in VMware Cloud Foundation. Broadcom rates vSphere Kubernetes releases 1.33.x through 1.37.x as important, with a score of 8.8.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Unlike the separate <a href=\"https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/\" target=\"_blank\" rel=\"noreferrer noopener\">VMware vCenter authentication bypass</a>, this vulnerability requires existing permissions. Administrators should apply the workaround for their deployment rather than wait for patches.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Broadcom lists KB467719 for vSphere Supervisor, KB467771 for VMware Data Services Manager, and KB467718 for vSphere Kubernetes releases.</p>\n\n\n\n<p class=\"wp-block-paragraph\">VMware Cloud Foundation Automation customers should check whether setup enabled a Supervisor, even if they did not deploy one themselves.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Broadcom advises customers running Supervisor Kubernetes 1.32 or 1.33 to upgrade to at least 1.34 so they can install the upcoming patches, or apply the workaround in KB467719. Upgrading to 1.34 alone does not fix the vulnerability.</p>\n\n\n\n<p class=\"wp-block-paragraph\">While patches are pending, security teams should document which Kubernetes clusters each affected Supervisor manages and review who can create or modify objects in those environments.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If they suspect a compromise, that inventory can help them identify which clusters to investigate instead of stopping at the cluster where they first noticed suspicious activity.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/vmware-kubernetes-flaw/\">Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:122e30973a7eca6216dc5d48eff4fe31d6a7a8aae8a01f495f80f2c896e3129a",
+   "url": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability",
+   "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+   "published_at": "2026-12-18T03:00:53Z",
+   "published_raw": "Fri, 18 Dec 2026 03:00:53 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>The Node.js project has disclosed a critical memory corruption vulnerability in JSON.parse() that can let an unauthenticated attacker crash a server or, under certain conditions, run code remotely. Tracked as CVE-2026-143945, the vulnerability affects every Node.js 26 release through 26.15.0. The official Node.js advisory urges teams running the 26.x line to upgrade to 26.15.1 or [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/\">Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=185013",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Node.js-memory-corruption-vulnerability.webp",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "185013",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The Node.js project has disclosed a critical memory corruption vulnerability in <code>JSON.parse()</code> that can let an unauthenticated attacker crash a server or, under certain conditions, run code remotely.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tracked as CVE-2026-143945, the vulnerability affects every Node.js 26 release through 26.15.0. The <a href=\"https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">official Node.js advisory</a> urges teams running the 26.x line to upgrade to 26.15.1 or later.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The fix shipped on December 12 in a regular release. Maintainers said they confirmed the full security impact only after preparing that release and issued a separate notice so teams would not postpone the update.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The disclosure follows the <a href=\"https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/\" target=\"_blank\" rel=\"noreferrer noopener\">December 9 Node.js security update</a>, which addressed 17 other vulnerabilities. That earlier update brought the 26.x line to 26.15.0, which is still vulnerable to the JSON parser issue.</p>\n\n\n\n<h2 id=\"h-node-js-memory-corruption-flaw\" class=\"wp-block-heading\"><strong>Node.js Memory Corruption Flaw</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\"><code>JSON.parse()</code> turns JSON text into values an application can use. The vulnerability is in V8 14.6, the JavaScript engine bundled with Node.js 26. When the parser rejects certain malformed input, it throws a <code>SyntaxError</code> as expected but leaves the process running with corrupted memory.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Catching that exception does not undo the corruption. Applications that let a framework parse incoming JSON requests can be affected even if their own code never calls <code>JSON.parse()</code> directly.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Node.js security team reproduced remote code execution on an official 26.15.0 build running a small HTTP application. The demonstration depended on the application and the exact build, so it does not show that every vulnerable server can be made to run attacker code.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The reported exploit did not work with nginx in front of the test application, but the project warns that servers behind nginx can still crash. A reverse proxy is not a substitute for the update.</p>\n\n\n\n<h2 id=\"h-which-node-js-versions-need-an-update\" class=\"wp-block-heading\"><strong>Which Node.js Versions Need an Update?</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The V8 team fixed the issue first, and Node.js brought that fix into 26.15.1. Node.js 27 alpha releases through 27.0.0-alpha.0.3.0 are also affected, with a fix in 27.0.0-alpha.0.4.0.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Unlike the <a href=\"https://cybersecuritynews.com/node-js-fixes-16-security-vulnerabilities/\" target=\"_blank\" rel=\"noreferrer noopener\">November Node.js security update</a>, which covered three release lines, this advisory does not require action on Node.js 24 or 22. Both use older V8 versions that lack the affected code.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Run <code>node --version</code> in each deployed environment, not just on a developer machine or build server. If it reports a 26.x version earlier than 26.15.1, follow the <a href=\"https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability#recommended-action\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">project’s upgrade guidance</a> and update immediately.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Rebuild and redeploy containers that bundle an older Node.js version, restart all affected services, and verify the version inside the running deployment. Installing a patched binary does not protect a process that is still running the old one.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/\">Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:0b6c250ac6d5e6323e03304cd4dd4f9da4f62af99b956696e0e57ff583f97352",
    "url": "https://cybersecuritynews.com/16-coding-extensions",
@@ -7167,40 +7239,6 @@
      "guid_is_permalink": "false",
      "post_id": "180176",
      "content_encoded": "<p class=\"wp-block-paragraph\">Nearly 212,000 Microsoft Exchange webmail sites are reachable from the internet, as Microsoft confirmed active attacks exploiting a critical zero-day in Outlook on the web.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The vulnerability, tracked as <a href=\"https://cybersecuritynews.com/exchange-server-0-day-exploited/\" target=\"_blank\" rel=\"noreferrer noopener\">CVE-2026-145693</a>, can let attackers read or send email through a victim’s browser session. Microsoft disclosed the issue on December 6, 2026, and issued emergency guidance, but had not released a security update as of December 7.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://censys.com/advisory/cve-2026-145693/\">Censys advisory</a> counted 211,794 Outlook Web Access (OWA) web properties. That figure counts web endpoints by hostname and port, not unique servers, organizations, or compromised mailboxes.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It also does not show which sites have Microsoft’s emergency protection in place. The scan measures how widely Exchange webmail is exposed, not how many systems attackers have breached.</p>\n\n\n\n<p class=\"wp-block-paragraph\">About 193,000 web properties reported a build number. Of those, roughly 72 percent reported releases other than Exchange Server Subscription Edition (SE), while about 54,000 reported SE builds.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7UX5w4uJWNKKoXWyxy6ruOgt-0_PHW9nbLfrqUgRKChrkN2rRxLFzurUho6GtzUqgNqIHPS7DG520DmK1kFOe2pFXBOucOzK6uxR8kcym5La7M84L4hqXAdn59ZcSjKkxoAYtMpQRwojq43zMWy83U8Pbo69WZxFMrwK5I0nY8W3N-wuKo1ybwnt36J_l/s1600/Microsoft%20Exchange%20zero-day%20Exploited1.webp\" alt=\"\"/><figcaption class=\"wp-element-caption\">Instances Exposed Online (Source: Censys)</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Even if every site that did not report a build ran SE, older releases would still account for about two-thirds of the total. The reported builds identify the Exchange release but do not establish its patch level.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft lists on-premises Exchange Server SE as affected at every update level available at disclosure. Exchange Online is not affected. The company says unsupported releases, including Exchange Server 2016 and 2019, should be considered permanently vulnerable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As Cyber Security News reported in its <a href=\"https://cybersecuritynews.com/october-updates-break-exchange-server/\">coverage of the October Exchange updates</a>, October 2026 marked the last scheduled paid security release for those versions. Microsoft is not offering them a new mitigation or patch for this issue.</p>\n\n\n\n<h2 id=\"h-exchange-zero-day-actively-exploited\" class=\"wp-block-heading\"><strong>Exchange zero-day Actively Exploited</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693\">Microsoft security advisory</a> rates the vulnerability 9.3 out of 10 and classifies it as spoofing caused by cross-site scripting. As detailed in our <a href=\"https://cybersecuritynews.com/exchange-server-0-day-exploited/\">earlier coverage of the active Exchange attacks</a>, a specially crafted email can cause JavaScript to run in the recipient’s webmail session if they open it in OWA and certain interaction conditions are met.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft describes the attacker as unauthenticated but has not disclosed those conditions or said whether the message can come from outside the organization.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588\">Exchange team’s emergency guidance</a> reuses the mitigation for May’s separate vulnerability, CVE-2026-42897. Servers that still have that protection enabled are already mitigated. On SE servers running a June 2026 build or later, Microsoft recommends using the Exchange Emergency Mitigation Service and checking the result with Exchange Health Checker.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The protection does not cover Internet Explorer or Microsoft Edge running in Internet Explorer mode. Microsoft has promised an SE security update but has not given a release date.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For organizations running Exchange 2016 or 2019, the priority is to move to a supported release or Exchange Online rather than wait for a patch.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the meantime, teams on unsupported releases or unmitigated SE servers should review mailbox activity for users who may have opened untrusted messages in OWA, paying particular attention to email sent without the user’s knowledge.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/\">212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
-    }
-   }
-  },
-  {
-   "id": "sha256:ed877d209c2ead2872346060a66544cd5221f8284971ba85819a7fd3523d7255",
-   "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand",
-   "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
-   "published_at": "2026-12-08T02:37:24Z",
-   "published_raw": "Tue, 08 Dec 2026 02:37:24 +0000",
-   "categories": [
-    "Cyber Security",
-    "Cyber Security News"
-   ],
-   "description": "<p>Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero. The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/\">Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-   "feed_id": "https://cybersecuritynews.com/?p=180166",
-   "authors": [
-    {
-     "name": "Guru Baran",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [
-    {
-     "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Nestle-Faces-80-Million-Ransom-Demand.webp",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {
-    "cybersecuritynews": {
-     "guid_is_permalink": "false",
-     "post_id": "180166",
-     "content_encoded": "<p class=\"wp-block-paragraph\">Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data was stolen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A Nestlé spokesperson <a href=\"https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">told AFP</a> that the company had brought in outside cybersecurity specialists and found no impact on operations. The ransom demand came from Emperador’s leak-site post, not from Nestlé’s statement. Cyber Security News previously reported a separate, unverified <a href=\"https://cybersecuritynews.com/emperador-ransomware-group-claim/\" target=\"_blank\" rel=\"noreferrer noopener\">Emperador data theft claim against Budweiser maker AB InBev</a>.</p>\n\n\n\n<h2 id=\"h-nestle-breach-claim\" class=\"wp-block-heading\"><strong>Nestlé Breach Claim</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Emperador claims it holds 51 GB of data across 360,000 files, including 987,909 records it describes as employee files, 138,421 ID photos and 24.4 million payment-related log messages.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The group also claims to have customer information, SAP job data, and secrets linked to NestPay. Its leak-site listing displays 17 GB, while the description claims 51 GB. Neither figure has been independently verified.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Cyberattaque.org’s analysis of four sample files</a> identified 500 distinct Microsoft accounts across two directory exports. Of those, 305, or 61%, appeared to be external guest accounts.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The files used fields consistent with Microsoft Entra ID, formerly Azure Active Directory, which companies use to manage accounts and access to applications. Some entries contained names, job titles, email addresses, and phone numbers. A partner’s presence in the directory does not mean its own systems were breached.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nestlé reported 271,000 employees worldwide in its <a href=\"https://www.nestle.com/media/mediaeventscalendar/allevents/2025-annual-report\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">2025 annual reporting</a>. The gap between that figure and the group’s claim does not establish how many people may be affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A directory can include guest accounts and other entries that do not represent current employees, and the sample does not show how the full dataset breaks down.</p>\n\n\n\n<h2 id=\"h-payment-logs-do-not-establish-card-exposure\" class=\"wp-block-heading\"><strong>Payment Logs do not Establish Card Exposure</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The sample archive also contained one ID-style photo and a partial log file. Cyberattaque.org recovered 1,206 complete entries from roughly four seconds of activity on October 8.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The entries referenced NestPay and payment processor Adyen and contained transaction details and partial card information. The outlet found no full card numbers or usable card security codes in the sample. The timestamps show when the entries were logged, not when anyone obtained them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The case is best described for now as an alleged data theft and extortion attempt. As Cyber Security News explains in its coverage of <a href=\"https://cybersecuritynews.com/data-extortion-ransomware-without-encryption/\">data extortion without encryption</a>, a threat to publish files does not establish that attackers locked systems with ransomware.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nestlé says operations are continuing as normal, but that does not rule out data theft. The company has not publicly established what data, if any, was copied, how it was obtained, or who may have been affected.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/\">Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
     }
    }
   }
