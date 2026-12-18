@@ -1,15 +1,86 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-18T09:00:31Z",
+ "updated_at": "2026-12-18T10:00:43Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-18T09:00:31Z",
+  "last_success_at": "2026-12-18T10:00:43Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:fa70bdf55ef2a28be5ac036a546102de2ac1491ed647663020844e7cf94faab5",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "published_at": "2026-12-18T09:12:30Z",
+   "published_raw": "Fri, 18 Dec 2026 09:12:30 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "Barracuda",
+    "exploited",
+    "Featured",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51576",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:3ff130feac3d3404e463c683303866151449d8321dd989aa290d7279cf1d042e",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "published_at": "2026-12-18T09:06:31Z",
+   "published_raw": "Fri, 18 Dec 2026 09:06:31 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "SonicWall",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51574",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:35237f4a5274fef0b2d33380c48479b74c8922d59a407705c1e5402c4bf29b63",
    "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities",
