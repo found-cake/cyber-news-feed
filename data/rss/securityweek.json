@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-18T11:00:27Z",
+ "updated_at": "2026-12-18T12:00:45Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-18T11:00:27Z",
+  "last_success_at": "2026-12-18T12:00:45Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:3a7f4d1ef95737aeee146232b6e4025436e041ae0661cb4e941cebba47af2976",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "published_at": "2026-12-18T11:41:57Z",
+   "published_raw": "Fri, 18 Dec 2026 11:41:57 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Ping Identity",
+    "PingAM",
+    "vulnerability"
+   ],
+   "description": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51581",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:d5f175c4d2b685818bf7f7ac7104e71b9fcf577d45af01e79fac042176b75772",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "published_at": "2026-12-18T11:04:15Z",
+   "published_raw": "Fri, 18 Dec 2026 11:04:15 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "Drupal",
+    "exploited",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p>\n<p>The post <a href=\"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/\">Second Anthropic-Found Drupal Flaw Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51579",
+   "authors": [
+    {
+     "name": "Eduard Kovacs",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:fa70bdf55ef2a28be5ac036a546102de2ac1491ed647663020844e7cf94faab5",
    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
@@ -2527,71 +2597,6 @@
    ],
    "description": "<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>\n<p>The post <a href=\"https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/\">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51296",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:26efd0ed6c1488bf01aa0b6c57d28e6759e62fe22f547c7a6ad856a461974ecf",
-   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
-   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-   "published_at": "2026-12-08T12:00:00Z",
-   "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
-   "categories": [
-    "Incident Response"
-   ],
-   "description": "<p>Transnet Port Terminals said a key operating system was taken offline after the attack.</p>\n<p>The post <a href=\"https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/\">South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51307",
-   "authors": [
-    {
-     "name": "Associated Press",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:ef0da5171b845d03a8e85d2d06e5386300b8853bc5163568b384b3d3fc72b0e8",
-   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026",
-   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-   "published_at": "2026-12-08T11:53:13Z",
-   "published_raw": "Tue, 08 Dec 2026 11:53:13 +0000",
-   "categories": [
-    "Funding/M&A",
-    "M&A Tracker",
-    "Acquisitions",
-    "M&A"
-   ],
-   "description": "<p>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.</p>\n<p>The post <a href=\"https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/\">Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51277",
    "authors": [
     {
      "name": "Eduard Kovacs",
