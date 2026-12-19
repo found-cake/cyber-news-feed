@@ -1,15 +1,58 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-19T15:00:34Z",
+ "updated_at": "2026-12-19T16:00:35Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-19T15:00:34Z",
+  "last_success_at": "2026-12-19T16:00:35Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:d1b877ff6878537091279e7d925d1e7e8b87d5000fbcf7ff9110016462bc8128",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "published_at": "2026-12-19T15:26:32Z",
+   "published_raw": "Sat, 19 Dec 2026 10:26:32 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "authors": [
+    {
+     "name": "Ax Sharma",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:f052391d4d42d6975e68e905c933685632bbcb315c878f1a64bae6aa6ecee897",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "published_at": "2026-12-19T15:17:34Z",
+   "published_raw": "Sat, 19 Dec 2026 10:17:34 -0500",
+   "categories": [
+    "security",
+    "Gaming"
+   ],
+   "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "authors": [
+    {
+     "name": "Bill Toulas",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:fcd8bf9322510167f8672c9752f9b72c505fdc9d15bad6921994ffc12a99289a",
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
@@ -1639,48 +1682,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:78b86ccb54315936668249b3b5c83ff55df8c7c063dd1fb7a7813e5f73ef5d89",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "published_at": "2026-12-09T15:52:58Z",
-   "published_raw": "Wed, 09 Dec 2026 10:52:58 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "authors": [
-    {
-     "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:b03cedcbb71633449922706dc6b81024938fa19e85a752ef867c83ab158485da",
-   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security",
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "published_at": "2026-12-09T15:01:11Z",
-   "published_raw": "Wed, 09 Dec 2026 10:01:11 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "authors": [
-    {
-     "name": "Sponsored by Specops Software",
      "uri": "",
      "email": ""
     }
