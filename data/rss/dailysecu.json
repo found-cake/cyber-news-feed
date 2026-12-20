@@ -1,15 +1,120 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-20T05:00:29Z",
+ "updated_at": "2026-12-20T06:00:37Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-20T05:00:29Z",
+  "last_success_at": "2026-12-20T06:00:37Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:b8eb23e4f99a6c7ae1c4e26064d2051b93e020c39a050178df92f35770d4a431",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+   "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+   "published_at": "2026-12-20T14:54:20Z",
+   "published_raw": "2026-12-20 14:54:20",
+   "categories": [
+    "이슈"
+   ],
+   "description": "기업이 여러 인공지능(AI) 서비스를 연결할 때 사용하는 라이트LLM(LiteLLM) 프록시에서 취약점 5건이 공개됐다. 이 가운데 2건은 국제 취약점 평가 기준(CVSS)에서 각각 9.9점과 9.8점을 받은 치명적 결함이다. 라이트LLM 프로젝트는 12월 18일 보안 권고를 발표했고, 보안업체 OX시큐리티는 19일 영향 범위와 대응 방법을 공개했다. 실제 공격이나 피해 사례는 확인되지 않았다.라이트LLM은 기업의 애플리케이션과 AI 서비스 사이에서 요청을 전달하는 소프트웨어다. 기업은 오픈AI나 앤트로픽에 접속할 때 쓰는 API",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:f2241eb9edcd718638a033c3f5edc09294e65f5ab2ade8f681fd9f46ac93243f",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+   "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+   "published_at": "2026-12-20T14:40:07Z",
+   "published_raw": "2026-12-20 14:40:07",
+   "categories": [
+    "이슈"
+   ],
+   "description": "스마트홈 업체 고비(Govee)의 계정 인증 결함으로 다른 이용자의 집에 설치된 조명을 원격으로 제어할 수 있었던 사실이 확인됐다. 보안 연구자 새미 아즈두팔(Sammy Azdoufal)은 다른 계정에 연결된 조명에 원격으로 문구를 표시하는 시연을 통해 결함의 영향을 확인했다.문제는 스마트폰 앱에서 보낸 명령을 각 가정의 기기로 전달하는 클라우드 서비스에서 발생했다. 첫 번째 결함(CVE-2026-127225)은 고비 홈 안드로이드 앱 7.6.21 이하와 관련된 문제로, 클라우드가 다른 사람의 접속을 계정 소유자의 정상 로그인으로",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:9b1f4bbbec9e9cc88b70394c083d672a4b5f65399b7933c7da0af3df16e6e37f",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+   "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+   "published_at": "2026-12-20T14:22:58Z",
+   "published_raw": "2026-12-20 14:22:58",
+   "categories": [
+    "이슈"
+   ],
+   "description": "일본 전국 서점 네트워크와 연계된 온라인 도서 판매 플랫폼 이혼(e-hon)이 외부 해킹 공격을 받아 약 300만명의 회원정보가 유출됐을 가능성이 있는 것으로 확인됐다.e-hon 운영사인 일본 대형 출판물 유통기업 도한(TOHAN)은 12월 18일 공식 공지를 통해 외부인의 무단 접근으로 회원정보가 추출된 흔적을 확인했다고 밝혔다.지난 12월 14일 발생한 이번 침해사고로 유출 가능성이 있는 개인정보는 회원 이름, 주소, 전화번호, 생년월일, 성별, 이메일, 로그인 비밀번호 등이다.현재까지 파악된 잠재적 피해 대상은 약 300만명으",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:aae8e03660724744a362078014231457a5178561429663e9a90b22feb7e1da5f",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+   "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+   "published_at": "2026-12-20T14:16:37Z",
+   "published_raw": "2026-12-20 14:16:37",
+   "categories": [
+    "이슈"
+   ],
+   "description": "일본 도쿄전력홀딩스(TEPCO)가 업무를 위탁한 법률사무소의 해킹 사고로 핵물질 방호 관련 독립검증위원회의 설문조사 대상자 개인정보가 유출됐다.도쿄전력은 12월 18일 공식 공지를 통해 업무 위탁업체인 나가시마·오노·츠네마츠 법률사무소의 일부 시스템이 외부 공격을 받아 자사 직원과 퇴직자 등의 개인정보가 유출됐다고 밝혔다.유출된 정보는 도쿄전력이 2021년 6월 설치한 ‘핵물질 방호에 관한 독립검증위원회’가 같은 해 7월부터 8월까지 진행한 설문조사 대상자의 이름과 이메일이다. 설문 응답 내용의 유출은 확인되지 않았으며 전체 피해",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:37fd8bb0e547bd5129736d78e941967486797497d80e8c97c5561a6130f1584c",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+   "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+   "published_at": "2026-12-20T14:10:38Z",
+   "published_raw": "2026-12-20 14:10:38",
+   "categories": [
+    "이슈"
+   ],
+   "description": "일본 대형 가전제품 유통기업 노지마(Nojima)가 해킹 공격을 받아 최대 1,848만건의 고객정보와 직원 398명의 개인정보가 유출됐다.노지마는 12월 18일 공식 공지를 통해 지난 16일 내부 데이터 분석 시스템에 대한 외부인의 비인가 접근을 탐지하고 즉시 접속을 차단했으며, 17일 조사 과정에서 개인정보 유출 사실을 확인했다고 밝혔다.유출된 고객정보는 노지마 모바일 회원의 ▲이메일 ▲생년월일 ▲성별 ▲우편번호 및 일부 주소 ▲포인트카드 번호 등이다. 고객의 이름과 전화번호, 상세 주소, 신용카드 정보, 로그인 비밀번호는 유출",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:32d955f6183e357557167c54ea42385904c946c7ceb7013f04e600b39d2ba2d9",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
