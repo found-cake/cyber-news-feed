@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-20T06:00:37Z",
+ "updated_at": "2026-12-20T07:00:30Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-20T06:00:37Z",
+  "last_success_at": "2026-12-20T07:00:30Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:15450dd27c6c94584b7f8d1ad476eb60e0127536a6f89d6e8c071bfbb0400790",
+   "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+   "title": "Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds",
+   "published_at": "2026-12-20T06:46:23Z",
+   "published_raw": "Sun, 20 Dec 2026 06:46:23 GMT",
+   "categories": [],
+   "description": "One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds.",
+   "feed_id": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2768d0bc157218baf7f426_6b2767f95ebade4e33581514_massimotest2028-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2768d0bc157218baf7f426_6b2767f95ebade4e33581514_massimotest2028-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:ea93aaf03e1f657ea86db9ca7cb119c4f52f1308bb902d0f28c527bf501410c1",
    "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
@@ -148,30 +172,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b19eb2183911c2f15dcc428_6b19ea3203b8f56902e8a4ed_fivetran-ci-attack-cover-v2.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:2495d2987f02571c10a6c9ba41776a474758e43b854cc1fb951a8f433b6e65e5",
-   "url": "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
-   "title": "HCP Terraform Unauthorized Access: Find and Block HashiCorp Cloud Usage in CI/CD and on Developer Machines",
-   "published_at": "2026-12-10T06:15:26Z",
-   "published_raw": "Thu, 10 Dec 2026 06:15:26 GMT",
-   "categories": [],
-   "description": "HashiCorp suspended HCP Terraform after unauthorized access. Find the CI/CD workflows and developer machines that use HashiCorp Cloud, and block that usage.",
-   "feed_id": "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1a1aa6ffa6ed883f05c207_cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b1a1aa6ffa6ed883f05c207_cover.png",
      "kind": "content",
      "medium": "image"
     }
