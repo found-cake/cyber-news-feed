@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-20T10:00:32Z",
+ "updated_at": "2026-12-20T11:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-20T10:00:32Z",
+  "last_success_at": "2026-12-20T11:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:89edf21446b2052bb605a20c4f6c0471e48f0ca933ae1698f2d6d0c11f5cb8dd",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "published_at": "2026-12-20T11:00:00Z",
+   "published_raw": "Sun, 20 Dec 2026 11:00:00 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Mitel",
+    "vulnerability"
+   ],
+   "description": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a href=\"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51600",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:bd6002d7340a091a4ac21bff70bc471c2fcfece8b1cdab664a1fea30e74a3ed0",
    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
@@ -2190,74 +2225,6 @@
    ],
    "description": "<p>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.</p>\n<p>The post <a href=\"https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/\">Fortinet Warns of Exploited FortiManager Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51365",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:cb7f7201ec26e3c62b85a1b957bf7e885c2c85388f5a2b7a4d31b3779f7c0087",
-   "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control",
-   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "published_at": "2026-12-10T11:00:00Z",
-   "published_raw": "Thu, 10 Dec 2026 11:00:00 +0000",
-   "categories": [
-    "Artificial Intelligence",
-    "Identity & Access",
-    "AI",
-    "identity"
-   ],
-   "description": "<p>Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. </p>\n<p>The post <a href=\"https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/\">2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51353",
-   "authors": [
-    {
-     "name": "Torsten George",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:e18896258d5986db849b42ed3695286a3ecdacdbb41bf3b7f0be850436a996e2",
-   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "published_at": "2026-12-10T10:47:11Z",
-   "published_raw": "Thu, 10 Dec 2026 10:47:11 +0000",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "F5",
-    "vulnerability"
-   ],
-   "description": "<p>The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/\">F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51359",
    "authors": [
     {
      "name": "Ionut Arghire",
