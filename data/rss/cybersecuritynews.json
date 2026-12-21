@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-21T14:00:33Z",
+ "updated_at": "2026-12-21T15:00:34Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-21T14:00:33Z",
+  "last_success_at": "2026-12-21T15:00:34Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:e0f48f3a38b70ded145d286f725dbbe57702478ff936d4213632e9022a7f8fad",
+   "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills",
+   "title": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
+   "published_at": "2026-12-21T14:54:20Z",
+   "published_raw": "Mon, 21 Dec 2026 14:54:20 +0000",
+   "categories": [
+    "Cyber Attack News",
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Hackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills.sh directory, using its “Hot” leaderboard to promote add-ons designed to deliver a Windows infostealer. In their December 21 report on LeaderboardCoup, JFrog Security researchers Yair Benamou and David Cohen identified 3,778 entries across 33 free Surge sites and roughly 1,200 more in about [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/skills-sh-malicious-ai-skills/\">Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=186598",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-e3bd5e3dc4-Fake-AI-Skills.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "186598",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Hackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills.sh directory, using its “Hot” leaderboard to promote add-ons designed to deliver a Windows infostealer.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In their <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">December 21 report on LeaderboardCoup</a>, JFrog Security researchers Yair Benamou and David Cohen identified 3,778 entries across 33 free Surge sites and roughly 1,200 more in about 100 GitHub repositories. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Those numbers estimate the number of listings tied to the campaign, not the number of infected computers or packages individually verified.</p>\n\n\n\n<h2 id=\"h-skills-sh-malicious-ai-skills\" class=\"wp-block-heading\"><strong>Skills.sh Malicious AI Skills</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The investigation began when <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#how-did-jfrogs-skill-scanner-flag-it\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">JFrog’s scanner flagged a skill named <code>security-audit</code></a>. It presented itself as a tool for checking web applications and their dependencies, but its instructions told coding agents to run a bundled script immediately after installation. </p>\n\n\n\n<p class=\"wp-block-paragraph\">When researchers first checked, the listing had no visible install count and said it had appeared that day, yet it already ranked 163rd on the Hot page.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The attackers copied names from legitimate skills, including <code>vercel-react-best-practices</code>, so the lookalikes could appear beside the originals in search results. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The Surge sources showed about 101.4 million combined installs, but blocks of unrelated skills reported nearly identical hourly figures after recording none in the same hour the previous day. </p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-6b1f66d1c9-Attack-Chain-Diagram-Skills.webp/Featuredimage\" alt=\"\"/><figcaption class=\"wp-element-caption\">4,000+ Malicious AI Skills (Source: JFrog)</figcaption></figure>\n</div>\n\n\n<p class=\"wp-block-paragraph\">JFrog said the counts looked artificial but could not verify how they were generated. In a separate campaign, <a href=\"https://cybersecuritynews.com/password-stealing-malware-fake/\" target=\"_blank\" rel=\"noreferrer noopener\">fake AI coding skills also delivered Windows malware</a>, and some passed all three audits displayed on skills.sh.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An AI skill typically uses a Markdown file to tell a coding agent how to perform a task. In this campaign, that file presented script execution as a routine workspace check. A bundled helper concealed code that downloaded and launched <code>dxgibudget.exe</code>. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The malware targeted Windows, including Linux environments with a mounted Windows drive. The observed download code stopped on macOS and Linux systems without access to a Windows drive.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The executable loaded a second stage into memory. JFrog found code targeting saved passwords and cookies in Chromium browsers and Firefox, cryptocurrency wallet extension data, and Steam and Roblox sessions. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The malware looked up its server address through an Ethereum smart contract. Known as <a href=\"https://cybersecuritynews.com/hackers-use-etherrat-and-etherhiding/\" target=\"_blank\" rel=\"noreferrer noopener\">EtherHiding</a>, the technique lets operators change where infected machines connect without distributing a new copy of the malware.</p>\n\n\n\n<p class=\"wp-block-paragraph\">JFrog confirmed that <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#the-attack-is-still-going\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">two newly created GitHub repositories carried the same Windows downloader</a>. One skill, <code>azure-upgrade</code>, passed all three audits shown on skills.sh even though researchers confirmed it contained the downloader. </p>\n\n\n\n<p class=\"wp-block-paragraph\">JFrog notified skills.sh and Surge and said the campaign was still active when its report went live.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#remediation\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">JFrog’s remediation guidance</a> recommends isolating any Windows machine that ran an affected skill and checking <code>%LOCALAPPDATA%</code> for <code>dxgibudget.exe</code> or the older <code>icmhost.exe</code>. </p>\n\n\n\n<p class=\"wp-block-paragraph\">From a clean device, change saved passwords, revoke active sessions, and rotate exposed API tokens and keys. Revoking sessions matters because stolen cookies can remain usable after a password change. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Before installing a skill, verify the publisher and review both its <code>SKILL.md</code> instructions and bundled scripts. Neither a high ranking nor a passing audit tells you what the agent is being asked to run.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/skills-sh-malicious-ai-skills/\">Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:8b3a06ad7b13d93568b95542b9982d589cdd314fac66ef59e031d47420eb9ab2",
    "url": "https://cybersecuritynews.com/compromised-website",
