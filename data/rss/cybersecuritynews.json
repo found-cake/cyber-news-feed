@@ -1,15 +1,49 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-21T17:00:33Z",
+ "updated_at": "2026-12-21T18:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-21T17:00:33Z",
+  "last_success_at": "2026-12-21T18:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:ea731dd7b4ecd833eaf0278752e5e01ea4e2c4d6a8ff1f8fc6f26b91f09a8163",
+   "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service",
+   "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+   "published_at": "2026-12-21T17:06:00Z",
+   "published_raw": "Mon, 21 Dec 2026 17:06:00 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day. The public updates did not provide a restoration time or say whether anyone accessed customer data. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/\">Ivanti Suspends Cloud IT Service Management After Security Incident</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=186752",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-5a1c1e8fb0-Ivanti-Suspends-Cloud-IT-Service.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "186752",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The public updates did not provide a restoration time or say whether anyone accessed customer data. Ivanti directed customers to a separate incident notice that requires them to sign in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://status.ivanticloud.com/incidents/7s1snlgcr914\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">main Ivanti incident report</a> lists 13 cloud environments under IT Service Management and IT Asset Management, including WAZ, NVZ, NVW, and Ch-NVZ. That list describes the scope of the reported service disruption. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It does not show that all 13 environments experienced suspicious activity or that every customer in those environments was affected in the same way.</p>\n\n\n\n<h2 id=\"h-ivanti-cloud-security-incident\" class=\"wp-block-heading\"><strong>Ivanti Cloud Security Incident</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">In an <a href=\"https://status.ivanticloud.com/incidents/25bwc1m88sl6\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">earlier service disruption notice</a>, Ivanti said it had temporarily disabled access to its WAZ cloud environment as a precaution. At that stage, the company said it believed suspicious activity was limited to WAZ. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It also attributed overnight disruptions elsewhere to work on restoring WAZ service and strengthening security across its cloud environments. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The later suspension notice did not say whether investigators had found suspicious activity outside WAZ. Ivanti marked the earlier notice resolved at 03:26 UTC, four minutes after opening the main incident report. That status change did not mean the service was back online.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The company said it was combining its communications into one thread and directed readers to the main outage report, where it continued to describe the service as suspended.</p>\n\n\n\n<p class=\"wp-block-paragraph\">IT teams use <a href=\"https://www.ivanti.com/products/itsm\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Ivanti IT Service Management</a> to track support tickets, handle employee requests, and coordinate work across the help desk. Its asset management tools help teams keep records of equipment and software. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Depending on how an organization uses the platform, losing access can slow routine support and make it harder to assign urgent tickets or check which devices are involved in a separate incident.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The shutdown follows Ivanti’s December disclosure of <a href=\"https://cybersecuritynews.com/ivanti-itsm-security-flaws/\" target=\"_blank\" rel=\"noreferrer noopener\">four ITSM vulnerabilities</a>, including CVE-2026-126124, which received a severity score of 10 out of 10. Cyber Security News also covered a <a href=\"https://cybersecuritynews.com/ivanti-itsm-vulnerability-admin-privilege/\" target=\"_blank\" rel=\"noreferrer noopener\">separate ITSM privilege escalation vulnerability</a> in June. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Neither disclosure establishes what happened on December 21. Ivanti’s public outage notices did not identify an entry point or link the incident to either vulnerability.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers should use Ivanti’s <a href=\"https://forums.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">sign-in-required incident notice</a> for vendor guidance and check the public status page for restoration updates. </p>\n\n\n\n<p class=\"wp-block-paragraph\">If the help desk portal is unavailable, IT teams can direct employees to an approved backup channel and keep one record of urgent requests, their owners, and actions taken. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Once access returns, teams can compare that record with existing tickets before adding new entries or restarting automated workflows.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The immediate problem for customers is keeping support work moving. The security question is separate: an environment can be offline as a precaution without having been compromised. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The public notices confirm the suspension and describe the earlier concern in WAZ, but they do not establish which customers, if any, experienced unauthorized access. Until Ivanti provides more detail, the outage list should be treated as a guide to service availability, not as evidence of a breach.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/\">Ivanti Suspends Cloud IT Service Management After Security Incident</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:ea3cf222c02bdbf8a636534a70034bed416b7f0f8eb6e8ec9d21e827ca3a4eb7",
    "url": "https://cybersecuritynews.com/ikea-customer-data-breach",
