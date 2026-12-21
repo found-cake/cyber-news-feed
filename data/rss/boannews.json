@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "boannews",
- "updated_at": "2026-12-21T09:00:32Z",
+ "updated_at": "2026-12-21T10:00:35Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-21T09:00:32Z",
+  "last_success_at": "2026-12-21T10:00:35Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -55,28 +55,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:0ac4f1f7a700449ea53536fd471c75227e69f0c80b193885a19dccba883bd302",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=148136",
-   "title": "한전 해킹한 해커, 한수원 내부 데이터 탈취 주장",
-   "published_at": "2026-12-21T17:36:59Z",
-   "published_raw": "2026-12-21 17:36:59",
-   "categories": [
-    "사건·사고",
-    "긴급경보"
-   ],
-   "description": "한국전력에서 152만명의 개인정보 유출 사고를 일으킨 해커가 한국수력원자력(한수원) 침해 이튿날 한수원 관련 데이터를 탈취했다고 주장하는 게시글을 다크웹에 올렸다. 불법 해킹 포럼 ‘다크포럼스’(Darkforums)에서 활동하는 ‘Noiem’이라는 닉네임의 사용자는 19일 한국 수자원공사 내부 데이터를 탈취했다고 주장했다. 그는 게시글에서 △위험성 평가표 △과업지시서 △설계도면 △채권자계좌입금거래약정서 △법인임원현황서 등 한수원 내부 서류 파일로 추정되는 파일명을 직접 언급하며 20만여개 파일을 탈취했다고 주장했다. 확장자 기준으로",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "김기찬 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:902542602a872a89e44505fabbad99a121029c5f1a11416143765b7024c94967",
    "url": "https://www.boannews.com/news/articleView.html?idxno=148147",
    "title": "에버스핀, 대학 이어 병원·제약사 웹 보안 무상 PoC 지원",
@@ -91,6 +69,28 @@
    "authors": [
     {
      "name": "조재호 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:0ac4f1f7a700449ea53536fd471c75227e69f0c80b193885a19dccba883bd302",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148136",
+   "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장",
+   "published_at": "2026-12-21T17:36:00Z",
+   "published_raw": "2026-12-21 17:36:00",
+   "categories": [
+    "사건·사고",
+    "긴급경보"
+   ],
+   "description": "한국전력에서 152만명의 개인정보 유출 사고를 일으킨 해커가 수자원공사 침해 이후 한국수자원공사 관련 데이터를 탈취했다고 주장하는 게시글을 다크웹에 올렸다. 불법 해킹 포럼 ‘다크포럼스’(Darkforums)에서 활동하는 ‘Noiem’이라는 닉네임의 사용자는 19일 한국수자원공사 내부 데이터를 탈취했다고 주장했다. 그는 게시글에서 △위험성 평가표 △과업지시서 △설계도면 △채권자계좌입금거래약정서 △법인임원현황서 등 내부 서류 파일로 추정되는 파일명을 직접 언급하며 20만여개 파일을 탈취했다고 주장했다. 확장자 기준으로 △xml 파일",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "김기찬 기자",
      "uri": "",
      "email": ""
     }
@@ -4274,50 +4274,6 @@
    "authors": [
     {
      "name": "정지원 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:b1610d7c9548b142139c684d791b93c071555aa15453b1a85f8ff7d9f29204c6",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
-   "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
-   "published_at": "2026-12-11T09:53:07Z",
-   "published_raw": "2026-12-11 09:53:07",
-   "categories": [
-    "사건·사고",
-    "국제"
-   ],
-   "description": "북한 해킹 조직 ‘김수키(Kimsuky)’가 일본 기관을 노려 원격 제어 프로그램을 악용했다. 일본 컴퓨터긴급대응팀 조정센터(JPCERT/CC)는 10월 일본 기관을 노린 김수키의 공격을 관측하고 분석한 결과를 최근 공개했다.공격은 스피어피싱 이메일에서 시작됐다. 공격자는 발신자 정보를 위조한 이메일에 클라우드 저장 서비스의 압축 파일 링크를 넣었다. 압축 파일과 그 안의 바로가기(LNK) 파일엔 미중 정상회담이 들어간 일본어 파일명이 붙어 있었다. 공격자는 바로가기 파일에 PDF 아이콘을 달아 문서처럼 보이게 했다.감염은 여러 단",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "정지원 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:f043dbaec8aa56e4e495b9a66e7c853d7c190c88899f24ac5dd4b52a96e12019",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=147931",
-   "title": "여의시스템, ‘K-DEX 2026’서 국방 AI 컴퓨팅·네트워크 솔루션 공개",
-   "published_at": "2026-12-11T09:49:36Z",
-   "published_raw": "2026-12-11 09:49:36",
-   "categories": [
-    "비즈니스",
-    "보도자료"
-   ],
-   "description": "여의시스템(대표 성명기·성제현)이 8-11일 경기 고양 킨텍스 제2전시장에서 열린 ‘대한민국 국제 지상군 방산전시회’(K-DEX 2026)에 참가해 국방 분야에 특화된 AI 컴퓨팅 및 네트워크 솔루션을 선보였다.여의시스템은 ‘국방 현장을 연결하는 AI 하드웨어’를 주제로 엣지 AI 컴퓨터부터 관제 서버와 스토리지, 보안 기능을 갖춘 네트워크 스위치까지 국방 AI 인프라 구축에 필요한 장비를 전시했다.대표 제품으로는 현장에서 AI 연산을 수행할 수 있는 NPU·GPU 기반 ‘신코즈’(Cincoze) 러기드 컴퓨터 제품군을 소개했다.",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "강초희 기자",
      "uri": "",
      "email": ""
     }
