@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-22T17:00:45Z",
+ "updated_at": "2026-12-22T18:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-22T17:00:45Z",
+  "last_success_at": "2026-12-22T18:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -490,6 +490,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s260-e100/mitel-script.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:103d800d193f97bdf1c13cc3648a00fb3da04135b01c013aa6061eb81a0732f8",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "published_at": "2026-12-22T17:42:41Z",
+   "published_raw": "2026-12-22T23:12:41.146+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-3191072452196991352",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s260-e100/www.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -1037,33 +1064,6 @@
    "source_metadata": {}
   },
   {
-   "id": "sha256:9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "published_at": "2026-12-16T19:26:51Z",
-   "published_raw": "2026-12-17T00:56:51.091+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7202638520708451717",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s260-e100/dirty-linux.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
    "id": "sha256:54b25a0b61cc7207c5033a35ff6e22a6bc3832c434029f86e6a1249b886036bb",
    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
@@ -1138,6 +1138,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s260-e100/vmaware-onlyoffice.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "published_at": "2026-12-16T19:26:51Z",
+   "published_raw": "2026-12-17T00:56:51.091+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7202638520708451717",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s260-e100/dirty-linux.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
