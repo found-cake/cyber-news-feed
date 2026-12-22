@@ -1,15 +1,48 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-22T01:00:32Z",
+ "updated_at": "2026-12-22T02:00:34Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-22T01:00:32Z",
+  "last_success_at": "2026-12-22T02:00:34Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:43a270506adfe7201e2a62419fbd6ebef35d0b552d12c043ecde3e5a37cb36f1",
+   "url": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages",
+   "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+   "published_at": "2026-12-22T01:31:25Z",
+   "published_raw": "Tue, 22 Dec 2026 01:31:25 +0000",
+   "categories": [
+    "Press Release"
+   ],
+   "description": "<p>Ramat Gan, Israel, December 21st, 2026, CyberNewswire Likely the same operator behind the UserWay widget incident, Reflectiz assesses Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands. Attackers added a single 196-byte line to a shared JavaScript file. On cart [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/\">Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=186641",
+   "authors": [
+    {
+     "name": "Cybernewswire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-d211e0068d-payment-security-1600x900.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "186641",
+     "content_encoded": "<p class=\"wp-block-paragraph\"><strong>Ramat Gan, Israel, December 21st, 2026, CyberNewswire</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Likely the same operator behind the</strong> <a href=\"https://www.reflectiz.com/blog/userway-widget-compromised-webrtc-skimmer/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\"><strong>UserWay widget incident</strong></a><strong>, Reflectiz assesses</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Attackers added a single 196-byte line to a shared JavaScript file. On cart pages, that line loads a payment card skimmer.</p>\n\n\n\n<h2 id=\"h-key-findings\" class=\"wp-block-heading\"><strong>Key findings</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Attackers added a single line to app.js, a file served from the vendor&#8217;s CloudFront, and about 290 store ordering pages are affected. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The line only runs on /cart pages, where it loads a skimmer from cuxjib[.]com, and a second-stage payload then runs at runtime via eval. As of the morning of December 20 (UTC), the file was still compromised.</p>\n\n\n\n<h2 id=\"h-timeline\" class=\"wp-block-heading\"><strong>Timeline</strong></h2>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Dec 7:</strong> File infected; injection ran on all pages</li>\n\n\n\n<li><strong>Dec 11:</strong> ArrowPOS replaced it with a clean build</li>\n\n\n\n<li><strong>Dec 16:</strong> Injection returned, limited to cart pages</li>\n\n\n\n<li><strong>Dec 20:</strong> Still live, which suggests the attacker retains write access</li>\n</ul>\n\n\n\n<h2 id=\"h-factors-that-allowed-the-attack-to-go-undetected\" class=\"wp-block-heading\"><strong>Factors That Allowed the Attack to Go Undetected</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Others trust the file because of where it is hosted. The script comes from the vendor&#8217;s own domain, so allowlists and Content Security Policy (CSP) treat it as safe. Crawlers that load only the home page never reach the cart. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz monitors what vendor code does in the browser and flags behavior changes regardless of file origin.</p>\n\n\n\n<h2 id=\"h-link-to-the-userway-incident\" class=\"wp-block-heading\"><strong>Link to the UserWay incident</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz assesses this is the same operator as the <a href=\"https://www.reflectiz.com/blog/userway-widget-compromised-webrtc-skimmer/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">UserWay widget incident</a> reported on Dec 17. The skimmer code is near-identical, the two share internal code markers, and the command-and-control domain northbridgeads.com appears in the UserWay indicators. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz notes that shared code alone does not prove attribution, since kits get reused. </p>\n\n\n\n<p class=\"wp-block-paragraph\">UserWay reaches about 300,000 sites; ArrowPOS reaches about 290 ordering pages. Reflectiz has also documented <a href=\"https://www.reflectiz.com/blog/webrtc-skimmer-github-jsdelivr/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">WebRTC card skimmers</a> disguised as common libraries and served from jsDelivr.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz is also tracking a live skimmer on two US retail sites, which it assesses is the same attacker. The entry point is InsiderData360, a small marketing-analytics vendor that both sites load through Google Tag Manager. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The same compromised script runs on at least 50 other sites, including eight small US community banks and credit unions. </p>\n\n\n\n<p class=\"wp-block-paragraph\">They are not on the attacker&#8217;s target list yet, so there is no evidence of data theft there, but the attacker can add them at any time.</p>\n\n\n\n<h2 id=\"h-confirmed-findings-assessments-and-unresolved-details\" class=\"wp-block-heading\"><strong>Confirmed Findings, Assessments, and Unresolved Details</strong></h2>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Confirmed:</strong> The injected line sits in the bundle and loads the skimmer on cart pages</li>\n\n\n\n<li><strong>Assessed:</strong> Same operator as UserWay</li>\n\n\n\n<li><strong>Not established:</strong> Whether card data was stolen, what the second stage collects, and how the attacker gained write access</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;Vendor-hosted scripts can change overnight, and a trusted domain says nothing about what the code does.&#8221; &#8211; <strong>Ysrael Gurt, CTO and Co-Founder, Reflectiz</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>What to do</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>ArrowPOS site owners:</strong> Block the published IOCs at DNS and egress. Search the served app.js for &#8220;cuxjib.&#8221; Watch cart-page traffic for requests to cuxjib.com or WebRTC connections. Treat pages as exposed (all pages Dec 7 to 11, cart pages from Dec 16) and notify your payment processor and QSA.</li>\n\n\n\n<li><strong>Customers who ordered since Dec 7:</strong> Check card statements and report unrecognized charges to your issuer.</li>\n\n\n\n<li><strong>Any site running third-party code:</strong> Treat vendor-hosted files as changeable and monitor behavior. PCI DSS requirements 6.4.3 and 11.6.1 cover script inventory and detection of unauthorized script changes on payment pages.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Allowlists show where a script comes from. Reflectiz shows what it does. <a href=\"https://www.reflectiz.com/security-free-trial/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Start a free security trial</a> to see what your vendors&#8217; scripts do on your payment pages.</p>\n\n\n\n<h2 id=\"h-about-reflectiz\" class=\"wp-block-heading\"><strong>About Reflectiz</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Reflectiz is the Agentic Offensive Security Platform for websites. It finds exploitable risk in your third-party scripts and web exposure, and proves PCI DSS 6.4.3 and 11.6.1 compliance. Learn more at <a href=\"https://www.reflectiz.com/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">https://www.reflectiz.com</a>.</p>\n\n\n\n<h3 id=\"h-media-contact\" class=\"wp-block-heading\"><strong>Media contact:</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">Einav Noy Haber</p>\n\n\n\n<p class=\"wp-block-paragraph\">VP Marketing, Reflectiz</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"mailto:Einav.n@reflectiz.com\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Einav.n@reflectiz.com</a></p>\n\n\n\n<h2 id=\"h-contact\" class=\"wp-block-heading\"><strong>Contact</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Social Media Manager</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Oran Frenkel</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Reflectiz LTD</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>oran.f@reflectiz.com</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n<p>The post <a href=\"https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/\">Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:ea731dd7b4ecd833eaf0278752e5e01ea4e2c4d6a8ff1f8fc6f26b91f09a8163",
    "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service",
