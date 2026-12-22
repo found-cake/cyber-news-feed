@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-22T15:00:58Z",
+ "updated_at": "2026-12-22T16:00:34Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-22T14:00:34Z",
-  "last_error_at": "2026-12-22T15:00:58Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-22T16:00:34Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:6bedc3f36eb4a29046dca9ce6e8e94b2dcdebdb5a7e70b36cb68085d242078ab",
+   "url": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update",
+   "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+   "published_at": "2026-12-22T14:13:05Z",
+   "published_raw": "Tue, 22 Dec 2026 14:13:05 +0000",
+   "categories": [
+    "Apple",
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerabilities"
+   ],
+   "description": "<p>India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day. If your iPhone [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/\">Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187143",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-68b09c150b-Indian-Govt-Warns-iPhone-Users-to-Update-Your-Devices-Now-Following-Multiple-Vulnerabilities-Disclosure-.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187143",
+     "content_encoded": "<p class=\"wp-block-paragraph\">India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over <a href=\"https://cybersecuritynews.com/apple-security-update-273-vulnerabilities/\" rel=\"noreferrer noopener\" target=\"_blank\">multiple security flaws in Apple products</a>, including iPhones and iPads.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apple released iOS 27.3.1 on the same day. If your iPhone offers that update, install it rather than stopping at iOS 27.3, the version named in the government advisory.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The CERT-In advisory,<a href=\"https://www.cert-in.org.in/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\"> tracked as CIAD-2026-0067</a>, lists iOS and iPadOS builds older than 27.3 and 26.7.4 across the software branches it covers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The warning also applies to affected versions of macOS, watchOS, tvOS, visionOS, Safari, and Xcode. Not every flaw affects every Apple device, so the version you need depends on your model and the software it runs.</p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-cert-in-warns-apple-users\"><strong>CERT-In Warns Apple Users</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">CERT-In says some flaws could be triggered when a device processes a malicious request, when someone opens a harmful file, or when someone visits a specially made webpage.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The effects vary by flaw. Some bugs could give an app or attacker more access than intended. Others could expose private information, damage data in memory, or crash software. The advisory does not say that all the flaws have been used in attacks.</p>\n\n\n\n<figure class=\"wp-block-table is-style-stripes\"><table class=\"has-fixed-layout\"><tbody><tr><th>CVE ID</th><th>Affected Component</th><th>Vulnerability </th><th>Confirmed Fixes</th></tr><tr><td><strong>CVE-2026-112579</strong></td><td>CUPS printing system</td><td>Input validation flaw </td><td>iOS 27.3, iPadOS 27.3, macOS Sequoia 15.8.4</td></tr><tr><td><strong>CVE-2026-132383</strong></td><td>Xcode</td><td>Unauthorized code execution</td><td>Xcode 27.3</td></tr><tr><td><strong>CVE-2026-132473</strong></td><td>OpenSSH on macOS</td><td>Path-handling flaw </td><td>macOS Golden Gate 27.3</td></tr><tr><td><strong>CVE-2026-132556</strong></td><td>CUPS on macOS</td><td>Buffer overflow </td><td>macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4</td></tr></tbody></table></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News previously covered the <a href=\"https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/\" rel=\"noopener\" target=\"_blank\">security flaws fixed in iOS 27.3</a>, including bugs that could let apps read sensitive data or gain system-level access. In a separate release, Apple issued iOS 27.3.1 to fix three more flaws.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Our <a href=\"https://cybersecuritynews.com/iphone-zero-day/\" rel=\"noopener\" target=\"_blank\">report on the iPhone zero-day</a> explains why that release matters. Apple said one of those flaws may have been used in targeted attacks against specific people running versions of iOS earlier than 27.3. That report concerns a specific flaw, not the full set of issues in the CERT-In warning.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Check the Apple security releases page if you are unsure which version your device should receive. Apple lists iOS 27.3.1 for iPhone 11 and later, while the iPhone XS, XS Max, and XR received iOS 18.7.13.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some older iPads received iPadOS 26.7.5. If your device doesn&#8217;t offer iOS 27.3.1, that doesn&#8217;t necessarily mean it has stopped receiving security fixes. Install the latest update Apple offers for your model.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Before installing, back up your device to iCloud or a computer, plug it in, and connect to Wi-Fi. Open Settings, tap General, then select Software Update. This screen shows your current version and whether another is available.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you see an update, tap Download and Install and follow the prompts in Apple’s update guide. Once your device restarts, return to Software Update to confirm the new version is installed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">You can also turn on automatic updates from the same screen. If you already see an update waiting, install it now instead of waiting for the automatic update.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/\">Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:74d02eed0e23c4a9bc6a215ed3b7709a29320e336b9c3ba3af8500a8e2843a52",
    "url": "https://cybersecuritynews.com/fake-muse-apps",
