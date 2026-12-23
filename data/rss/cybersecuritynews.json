@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-23T17:00:32Z",
+ "updated_at": "2026-12-23T18:00:34Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-23T17:00:32Z",
+  "last_success_at": "2026-12-23T18:00:34Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:7dba63112e12a2d582bbd42043a7f3d3711b63097610946871d8eb3ab1f06b0f",
+   "url": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities",
+   "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+   "published_at": "2026-12-23T17:22:49Z",
+   "published_raw": "Wed, 23 Dec 2026 17:22:49 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. The first day’s notices covered networking, file systems, security modules, and device drivers. The second day’s supplied entries focused on memory [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/\">552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187791",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-ddfcd97074-552-Linux-Kernel-Vulnerabilities.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187791",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The first day’s notices covered networking, file systems, security modules, and device drivers. The second day’s supplied entries focused on memory management and OverlayFS. The December 22 archive was accessible for review. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The December 23 archive could not be independently retrieved, so its count and entries are based on the supplied listing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The distinction for administrators is that 552 counts disclosure notices, not patches released over those two days. The <a href=\"https://docs.kernel.org/process/cve.html\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Linux kernel’s CVE documentation</a> explains that the team normally assigns an identifier after a fix has reached a stable kernel tree. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A large batch therefore does not mean every issue was discovered that week, affects every Linux system, or has been exploited.</p>\n\n\n\n<h2 id=\"h-552-linux-kernel-vulnerabilities\" class=\"wp-block-heading\"><strong>552 Linux Kernel Vulnerabilities</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://lists.openwall.net/linux-cve-announce/2026/12/22/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">December 22 advisory archive</a> shows how widely the batch was spread. The networking notices included a correction to how UDP compares sockets that share a port and a change to how SMB Direct sets its connection queue. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A separate notice, CVE-2026-146274, describes a read beyond the expected memory boundary in the kernel’s SMB server during a check involving an expired session. These are separate issues, so teams should check which components their systems actually use.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Other notices dealt with what happens when the kernel closes a device or releases a resource. In CVE-2026-146252, background Bluetooth write work could continue while a serial port was closing. The fix keeps that work stopped until the port closes. </p>\n\n\n\n<p class=\"wp-block-paragraph\">CVE-2026-146243 addressed a different cleanup problem in Linux Security Module audit logging. When a departing process no longer has the information needed to resolve a file path, the corrected code records the path as unknown instead of trying to look it up. Both notices list Linux 6.18.69, 7.3.10, and 7.4 as fixed upstream versions.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The range is similar to an <a href=\"https://cybersecuritynews.com/linux-patches-400-kernel-vulnerabilities/\" target=\"_blank\" rel=\"noopener\">earlier large Linux kernel advisory release</a>, which also spanned drivers, networking, and file systems. The practical lesson is to read the notices by subsystem. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A Bluetooth driver fix and a kernel SMB server fix can arrive in the same batch without carrying the same risk for a given server.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Three of the four supplied December 23 notices concern <code>mremap</code>, which changes an existing memory mapping. CVE-2026-157694 covers rechecking page table entries while holding the relevant lock. </p>\n\n\n\n<p class=\"wp-block-paragraph\">CVE-2026-157695 and CVE-2026-157696 address how the kernel moves entries at an upper level of the page table, the structure it uses to track memory mappings. The titles point to related fixes, but do not establish that the three issues have identical effects or affect the same kernel builds.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The fourth supplied notice, CVE-2026-157697, calls for OverlayFS to check ownership before changing extended file attributes in the <code>system.*</code> namespace. OverlayFS combines file system layers into a single view. Cybersecurity News previously covered a <a href=\"https://cybersecuritynews.com/linux-kernel-improper-ownership-management-vulnerability/\" target=\"_blank\" rel=\"noopener\">separate OverlayFS ownership vulnerability</a>. </p>\n\n\n\n<p class=\"wp-block-paragraph\">That earlier case provides context for why ownership checks matter, but its exploitation history should not be attributed to this disclosure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Start with <code>uname -r</code> to identify the running kernel, then compare the build with your Linux distribution’s security advisory for the relevant CVE. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A vendor may backport a fix, meaning it applies the correction to an older kernel series without adopting the upstream version number. For appliances and managed hosts, check the product vendor’s update guidance rather than assuming an upstream release is directly installable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Prioritize systems that use the affected features. For example, check hosts running the kernel SMB server against the SMB notices, and review the OverlayFS entry for hosts that rely on layered file systems. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Install the supported kernel update, reboot into it, and run <code>uname -r</code> again to verify the fixed build is active. The kernel team recommends taking tested releases rather than applying individual commits in isolation.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/\">552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:09d9d8eedf92ba42cfe12f85c73db1fb3f29eda8c8ca030bbbd790784fa1bd68",
    "url": "https://cybersecuritynews.com/steal-data-from-iphones",
