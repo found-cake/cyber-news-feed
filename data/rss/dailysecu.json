@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-23T10:00:32Z",
+ "updated_at": "2026-12-23T11:00:30Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-23T10:00:32Z",
+  "last_success_at": "2026-12-23T11:00:30Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:e8a14c3156b4c8536aabd306892ce21cfc00086cbedcdacdc0bbcaee6ae0b691",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+   "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+   "published_at": "2026-12-23T19:56:26Z",
+   "published_raw": "2026-12-23 19:56:26",
+   "categories": [
+    "이슈"
+   ],
+   "description": "국내 지급결제 전문기업 한국신용카드결제(KOCES)가 해킹 공격을 받아 고객의 개인정보와 개인신용정보가 유출됐다. 암호화된 신용카드번호가 유출됐으며 카드번호를 복호화하는 함수가 실행된 사실도 확인됐다. 한국신용카드결제에 결제 관련 업무를 위탁한 의료기관의 환자 개인정보도 유출됐다.한국신용카드결제가 공개한 침해사고 안내에 따르면 지난 12월 12일 오전 11시 24분경 외부 공격자가 일부 가맹점의 결제·정산 업무에 사용되는 스마트RPA(SmartRPA) 시스템의 관리자 계정을 탈취해 비인가 접근했다.회사는 사고 발생 후 4일 7시간여",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:7ae8792a488c8a3d0159c03f6f63c12eb7dfb9eb8750d615bb66e9ffa2d60b71",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
@@ -3002,27 +3023,6 @@
     "이슈"
    ],
    "description": "인공지능 기업 보이저엑스가 운영하는 손글씨 글꼴 제작 서비스 온글잎(Ownglyph)의 개인정보 유출과 관련해 추가 피해 대상과 유출 항목이 확인됐다. 온글잎 홈페이지 이용자뿐 아니라 2023년 갤럭시 S23 출시 행사와 와디즈 펀딩을 통해 글꼴을 제작한 일부 이용자도 개인정보가 유출됐거나 유출됐을 가능성이 있는 것으로 파악됐다.보이저엑스는 지난 10일 최초 개인정보 유출 공지에 이어 12일 추가 안내문을 게시하고 새롭게 확인된 피해 사실을 공개했다.◆ 현금영수증 발급정보까지 유출 확인이번 사고로 유출됐거나 유출됐을 가능성이 있는",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "길민권 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:9cc46812ff0a33a5cb126cb20e23ca0066fd2ff912e68632de992a18e230347d",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
-   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
-   "published_at": "2026-12-13T10:44:05Z",
-   "published_raw": "2026-12-13 10:44:05",
-   "categories": [
-    "이슈"
-   ],
-   "description": "식품의약품안전처(식약처)가 공공데이터 개방 과정에서 개인정보 118건을 유출한 사실이 확인됐다. 해당 개인정보는 오픈API(Open API)를 통해 민간 플랫폼으로 전달돼 외부에 공개됐다.식약처는 개인정보 유출 안내문을 통해 지난 8일 식의약데이터포털에서 오픈API 방식으로 제공하는 의료제품 행정처분 정보의 처분사유에 개인정보가 포함돼 민간 플랫폼에 공개된 사실을 발견했다고 밝혔다.유출된 개인정보는 성명과 소속 등 총 118건이다.식약처는 사고 인지 직후 의료제품 행정처분 정보에서 위반내용 항목을 삭제하고 해당 민간 플랫폼에 공개된",
    "feed_id": "",
    "authors": [
     {
