@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-23T16:00:37Z",
+ "updated_at": "2026-12-23T17:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-23T16:00:37Z",
+  "last_success_at": "2026-12-23T17:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -490,6 +490,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s260-e100/mitel-script.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:a4d4fba3af4d839c90cab6d20b725cc51c2f6b1e097cedd5b5ad60f7be5a9263",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "published_at": "2026-12-23T16:09:00Z",
+   "published_raw": "2026-12-23T21:39:00.961+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-7363959903819321950",
+   "authors": [
+    {
+     "name": "Swati Khandelwal",
+     "uri": "http://www.blogger.com/profile/06009796704238391750",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s260-e100/mongodb.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
