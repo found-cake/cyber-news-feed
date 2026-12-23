@@ -1,15 +1,49 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-23T03:00:30Z",
+ "updated_at": "2026-12-23T04:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-23T03:00:30Z",
+  "last_success_at": "2026-12-23T04:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:0be19d52a8a9e5ebc00d335f4c96bfbf940a8bdde1aa71c3b48404bc7126c735",
+   "url": "https://cybersecuritynews.com/quickfetch-payment-card-attacks",
+   "title": "Hackers Target DigiCert, Gap, Lowe’s and Barnes & Noble in Widespread Payment Card Attacks",
+   "published_at": "2026-12-23T03:58:27Z",
+   "published_raw": "Wed, 23 Dec 2026 03:58:27 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Hackers linked to the QuickFetch payment card skimming campaign targeted DigiCert, Gap, Lowe’s and Barnes &#38; Noble in December 2026. In its December 22 report, e-commerce security firm Sansec said it found code designed to steal card details on DigiCert’s shopping cart, one day after attackers altered a vendor script used by Barnes &#38; Noble. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/quickfetch-payment-card-attacks/\">Hackers Target DigiCert, Gap, Lowe&#8217;s and Barnes &#038; Noble in Widespread Payment Card Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187384",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-6985d2e18b-QuickFetch-payment-card-attacks.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187384",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Hackers linked to the QuickFetch payment card skimming campaign targeted DigiCert, Gap, Lowe’s and Barnes &amp; Noble in December 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In its December 22 report, e-commerce security firm Sansec said it found code designed to steal card details on DigiCert’s shopping cart, one day after attackers altered a vendor script used by Barnes &amp; Noble.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The findings show where malicious code appeared, but they do not establish how many shoppers, if any, had their card data stolen.</p>\n\n\n\n<h2 id=\"h-quickfetch-reached-digicert-and-barnes-amp-noble\" class=\"wp-block-heading\"><strong>QuickFetch reached DigiCert and Barnes &amp; Noble</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">At DigiCert, the attackers inserted code into a customer-specific settings file hosted by OneLink, TransPerfect’s website translation service.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Sansec found the change in every language version of DigiCert’s file, but found no malicious changes in files for 77 other OneLink customers it checked. The reported finding concerns DigiCert’s shopping cart, not the systems the company uses to issue digital certificates.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-8b6fa0c19e-QuickFetch-payment-card-attacks1.webp/Featuredimage\" alt=\"\"/><figcaption class=\"wp-element-caption\">Webshops and Retailers Impacted (Source:Sansec)</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">The skimmer was designed to read the card number, expiration date, security code, name, address, phone number, and email when a shopper clicked to pay.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It used WebRTC, the browser technology behind video calls, to receive the skimming code and send the encrypted details back. Unlike some <a href=\"https://cybersecuritynews.com/magecart-hijack-estore-checkouts/\" target=\"_blank\" rel=\"noreferrer noopener\">Magecart checkout attacks that use fake payment forms</a>, the DigiCert skimmer was designed to read information from the site’s own checkout.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The Barnes &amp; Noble incident took a different route. On December 21, attackers modified two scripts hosted by privacy software provider Clarip. One ran on Barnes &amp; Noble, SparkNotes and Paper Source.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The other ran on Music &amp; Arts and Musician’s Friend. Sansec said both scripts were reported and cleaned up that day. Finding a modified script on those sites does not, by itself, confirm that it collected payment details.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-4eb85657ae-quickfetch-webrtc.webp/Featuredimage\" alt=\"\"/><figcaption class=\"wp-element-caption\">Digicert Attack (Source:Sansec)</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">On December 7 and 10, <a href=\"https://sansec.io/research/quickfetch-supply-chain-attacks\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Sansec found an extra line</a> in a JavaScript file on Gap’s checkout host. It loaded code targeting Gap, Old Navy, Banana Republic, Athleta, Gap Factory and Gap Canada.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The code was gone when researchers checked again on December 22. At Lowe’s, a file on the retailer’s own content delivery network was altered on December 15. The <a href=\"https://intel.askharis.com/global/ah-gl-2026-003/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">AskHaris threat intelligence report</a> noted that some network servers kept serving the modified copy into December 16, even after the original file was restored.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Sansec traced the campaign back to June 5, when it detected activity on a small British online store. Researchers linked 72 small stores to the early activity and later identified targets including Fandango and Spectrum.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The group shifted toward supply chain attacks in October. A recurring RSA public key, shared servers and batches of domain registrations helped Sansec connect the waves, although the evidence varied by target.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For merchants, the priority is to check what actually runs in a shopper’s browser, not just what sits on the company’s servers. The <a href=\"https://blog.pcisecuritystandards.org/new-information-supplement-payment-page-security-and-preventing-e-skimming\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">PCI Security Standards Council’s payment page guidance</a> calls for authorizing checkout scripts, checking their integrity and monitoring payment pages for unauthorized changes.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That review should include vendor settings as well as script files. For stores investigating a suspected compromise, the Lowe’s case offers a practical lesson: clear cached copies and verify checkout from a customer’s browser. As our <a href=\"https://cybersecuritynews.com/client-side-attacks-are-the-new-perimeter-defending-against-magecart-formjacking-and-dom-based-xss/\" target=\"_blank\" rel=\"noreferrer noopener\">coverage of browser-side attacks</a> explains, server-side monitoring alone can miss code running on the payment page.</p>\n\n\n\n<p class=\"has-text-align-center has-background wp-block-paragraph\" style=\"background:linear-gradient(180deg,rgb(238,238,238) 83%,rgb(169,184,195) 100%)\"><strong><strong><a href=\"https://any.run/threat-intelligence-lookup/?utm_source=csn&amp;utm_medium=link+placement&amp;utm_campaign=week+26-31&amp;utm_content=ti+lookup+sales&amp;utm_term=1026#contact-sales\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop&nbsp;Incidents</a></strong></strong></p>\n<p>The post <a href=\"https://cybersecuritynews.com/quickfetch-payment-card-attacks/\">Hackers Target DigiCert, Gap, Lowe&#8217;s and Barnes &#038; Noble in Widespread Payment Card Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:56677dffe05b96fffdfa78aaaa86f13cf932411bd5ddb07599a91b7b0c645854",
    "url": "https://cybersecuritynews.com/w3c-html-validator-breach",

@@ -1,15 +1,57 @@
 {
  "schema_version": 1,
  "source": "dailysecu",
- "updated_at": "2026-12-23T03:00:30Z",
+ "updated_at": "2026-12-23T04:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-23T03:00:30Z",
+  "last_success_at": "2026-12-23T04:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:892dbb2628f7f0a46c63d62ecc1eff9d00c578bbfbab731050ce3f72719c0b1d",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
+   "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
+   "published_at": "2026-12-23T12:57:23Z",
+   "published_raw": "2026-12-23 12:57:23",
+   "categories": [
+    "이슈"
+   ],
+   "description": "미국과 유럽의 방산·항공우주 공급사 130여 곳을 표적으로 삼은 공격자의 작업환경에서 인공지능(AI) 에이전트 운용 기록이 발견됐다.보안기업 헌트아이오(Hunt.io)는 12월 21일 공개한 보고서에서 사람이 공격 범위를 정하면 AI가 표적의 우선순위를 매기고, 시도 결과를 평가해 다음 작업을 선택한 흔적을 확인했다고 밝혔다.■ 표적 명단 130여 곳…침해가 확인된 기업 수는 미공개연구진은 외부에 노출된 공격자 작업환경 4곳을 분석했다. 이 중 한 곳에서 발견된 보고서에는 방산·항공우주 공급사 130여 곳 가운데 42곳을 시험했고",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "우진영 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:cafe60ebab6bf4dcb213012182c307ab3a4f5aeb61c77506ccc81dd3cd4a1202",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+   "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
+   "published_at": "2026-12-23T12:13:21Z",
+   "published_raw": "2026-12-23 12:13:21",
+   "categories": [
+    "이슈"
+   ],
+   "description": "웹 표준화 기구인 월드와이드웹컨소시엄(W3C)은 웹페이지의 HTML 문법을 검사하는 공개 서비스 ‘누 HTML 체커(Nu HTML Checker)’의 취약점을 통해 내부망 일부가 침해됐다고 12월 21일 밝혔다.공격자는 19~20일 검사 서버에서 명령을 실행하고 W3C 계정의 비밀번호 해시가 저장된 디렉터리를 복사했다. W3C는 20일 침입을 탐지해 당일 접근을 차단하고, 예방 조치로 전체 계정의 비밀번호를 초기화했다. 피해는 계정정보에 그치지 않았다. 회원·참여자 기록을 담은 내부 데이터베이스와 일부 직원·이사의 이메일, 비공개",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "길민권 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:5e9adaf1e999cdbccb998e28ad11ba30199cad6404b15a766d5c48d722d63f9e",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
@@ -2964,48 +3006,6 @@
    "authors": [
     {
      "name": "길민권 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:27d368252fb5ddba9e14e4ec3c12bfaf0ba78be85c74ce38aea2ec07ea8db089",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
-   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
-   "published_at": "2026-12-13T03:04:45Z",
-   "published_raw": "2026-12-13 03:04:45",
-   "categories": [
-    "이슈"
-   ],
-   "description": "깃허브(GitHub)가 지난 5월 발생한 침해사고를 조사한 결과, 공격자가 복사한 회사 내부 저장소가 약 4,300개로 확인됐다. 지난 5월 공개한 초기 추산치 약 3,800개보다 500개가량 늘었다. 깃허브는 12월 10일 최종 조사 결과를 공개하고 영향이 확인된 기업 고객에게 개별 통지했다.최초 침해는 5월 18일 발생했다. 깃허브 직원이 사용하는 개발 환경에서 비주얼 스튜디오 코드(Visual Studio Code)용 확장 프로그램 ‘Nx Console’의 악성 버전 18.95.0을 통해 인증 토큰이 탈취됐다. 공격자는 이 토",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "우진영 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:02ffced041ae98f13535c9d8a5db4cf4ce7fc03192159895130eaf902faf8c85",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
-   "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
-   "published_at": "2026-12-13T03:01:07Z",
-   "published_raw": "2026-12-13 03:01:07",
-   "categories": [
-    "이슈"
-   ],
-   "description": "유럽 저비용항공사 라이언에어(Ryanair)의 결제 위탁업체에서 승객 약 50만 명의 개인정보가 노출됐다. 라이언에어는 12월 11일 결제 처리업체 에이펙스(APEXX)가 침해를 받아 승객의 이름과 연락처, 항공편 예약번호가 영향을 받았다고 밝혔다.라이언에어가 고객에게 보낸 통지문에 따르면 외부인이 에이펙스 데이터베이스에 접근한 시점은 12월 3일 전후다. 항공사는 자사 정보시스템에서는 침해가 발생하지 않았으며, 이번에 노출된 자료에 결제정보와 여권 정보는 포함되지 않았다고 설명했다.항공사는 에이펙스를 통한 결제 처리를 중지하고 피",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "우진영 기자",
      "uri": "",
      "email": ""
     }
