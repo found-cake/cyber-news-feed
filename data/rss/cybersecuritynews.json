@@ -1,15 +1,122 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-24T03:00:33Z",
+ "updated_at": "2026-12-24T04:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-24T03:00:33Z",
+  "last_success_at": "2026-12-24T04:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:25de101faa5e25e68481f7cd29f25ad6f774bb04ddda9d4725a3942bd34f641f",
+   "url": "https://cybersecuritynews.com/fujifilm-cloud-breach",
+   "title": "Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets",
+   "published_at": "2026-12-24T03:53:36Z",
+   "published_raw": "Thu, 24 Dec 2026 03:53:36 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Data Breach"
+   ],
+   "description": "<p>FUJIFILM Business Innovation confirmed that a third party gained unauthorized access to the systems that handle authentication for its cloud services. In a December 23, 2026, update, the company said 15,761 authentication tokens and 684 client secrets may have been exposed. Fujifilm had not confirmed that any information was taken, made public, or misused. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fujifilm-cloud-breach/\">Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187742",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-48651cc309-Fujifilm-Cloud-Breach-May-Have-Exposed-15_761-Authentication-Tokens-and-684-Secrets.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187742",
+     "content_encoded": "<p class=\"wp-block-paragraph\">FUJIFILM Business Innovation confirmed that a third party<a href=\"https://cybersecuritynews.com/fujifilm-printers-vulnerability/\" rel=\"noreferrer noopener\" target=\"_blank\"> gained unauthorized access to the systems</a> that handle authentication for its cloud services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In a December 23, 2026, update, the company said 15,761 authentication tokens and 684 client secrets may have been exposed. Fujifilm had not confirmed that any information was taken, made public, or misused.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The company began suspending or restricting affected services at about 1:00 a.m. Japan Standard Time (JST) on December 18. Its initial notice described an unauthorized attempt to access the authentication system.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The December 23 update confirmed that a third party had gained access but did not say how the intruder got in or how many customer organizations were affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Alongside the tokens and secrets, Fujifilm identified 354 identity federation settings and 15 customer email addresses that may have been exposed. Identity federation settings let customers sign in to a service through an outside identity provider.</p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-fujifilm-cloud-breach\"><strong>Fujifilm Cloud Breach</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The figures count individual records, not customers. The company did not report personal account passwords among the information it identified as potentially exposed. A client secret works like a password for an application.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An <a href=\"https://cybersecuritynews.com/legitimate-looking-codex-remote-ui/\" rel=\"noreferrer noopener\" target=\"_blank\">authentication token</a> lets an application access a connected service without asking a person to sign in each time. If a valid token falls into the wrong hands, the risk depends on what the connected application can see or do.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That is why changing an employee’s password is not a substitute for revoking an affected application token. The <a href=\"https://cybersecuritynews.com/salesloft-drift-data-breaches/\" rel=\"noopener\" target=\"_blank\">Salesloft Drift breach</a> showed how stolen integration tokens could put data in connected Salesforce accounts at risk.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In a separate <a href=\"https://cybersecuritynews.com/salesforce-gainsight-breach/\" rel=\"noopener\" target=\"_blank\">incident involving Gainsight apps</a>, Salesforce revoked tokens tied to the affected apps. Neither incident establishes how the Fujifilm intrusion happened or whether anyone used its credentials.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Fujifilm’s initial notice listed the Machines in the Field Practical Status Monitoring System (MFPSS), Apeos Connect, and several Revoria printing products as potentially affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\">These included Revoria XMF PressReady, PressReady Lite, and Revoria Color Management. During the suspension, Working Folder users could not view or download stored files.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In its<a href=\"https://www.fujifilm.com/uk/en/news/Regarding-Unauthorized-Access-to-FUJIFILM-Business-Innovation-Corp-Cloud-Services\" rel=\"noreferrer noopener nofollow\" target=\"_blank\"> December 23 update, Fujifilm said </a>it expected DocuWorks Subscription, FUJIFILM IWpro, and Working Folder to return at around 9:00 p.m. JST that day. Electronic invoice issuance was expected to resume on December 24. Those were planned restoration times, not confirmation that the services were back online.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Fujifilm said it would ask affected customer administrators to revoke or replace the relevant client secrets and authentication tokens as a precaution. The company will update the identity federation settings itself.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers with questions about affected services or which credentials need replacing should contact their local Fujifilm customer or partner representative.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For IT teams, restoring a service and securing its connections are separate jobs. Once a replacement credential is in place, administrators should verify that the intended integration works and that the old credential no longer grants access. A restored service does not, by itself, tell customers whether a potentially exposed token has been revoked.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fujifilm-cloud-breach/\">Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:7b0c8fc10ee81af334a25bd7eef3804a3ec34c0305b9294846b3d56b00b20323",
+   "url": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts",
+   "title": "Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days",
+   "published_at": "2026-12-24T03:49:20Z",
+   "published_raw": "Thu, 24 Dec 2026 03:49:20 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "IIS",
+    "Microsoft",
+    "Vulnerability",
+    "cyber attack"
+   ],
+   "description": "<p>The Shadowserver Foundation recorded 406,697 attempts to exploit NemesIIS (CVE-2026-142748), a critical Microsoft ASP.NET flaw targeting vulnerable Internet Information Services (IIS) servers over 12 days ending December 20, 2026. Shadowserver’s honeypots, which are internet-facing sensors that record suspicious requests, counted attempts rather than successful breaches. Microsoft rates NemesIIS 9.8 out of 10 and released security [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-iis-exploit-attempts/\">Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187768",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-ba8fadfaea-Hackers-Target-Microsoft-IIS-Servers-With-Over-400_000-Exploit-Attempts-in-12-Days-_1_.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187768",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The Shadowserver Foundation recorded 406,697 attempts to <a href=\"https://cybersecuritynews.com/microsoft-iis-flaw/\" target=\"_blank\" rel=\"noreferrer noopener\">exploit NemesIIS (CVE-2026-142748)</a>, a critical Microsoft ASP.NET flaw targeting vulnerable Internet Information Services (IIS) servers over 12 days ending December 20, 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Shadowserver’s honeypots, which are internet-facing sensors that record suspicious requests, counted attempts rather than successful breaches.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft rates NemesIIS 9.8 out of 10 and released security updates on December 8. The flaw lies in how classic ASP.NET on .NET Framework turns web pages into runnable code. An attacker can run code with the web application’s permissions without signing in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Searchlight Cyber confirmed that a default IIS setup with classic ASP.NET enabled could be affected even without a custom application. Microsoft says .NET Core and .NET 5 or later are not affected. <a href=\"https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/\" rel=\"noreferrer noopener\" target=\"_blank\">CISA added NemesIIS </a>to its Known Exploited Vulnerabilities catalog on December 9.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-102c6f18b9-Microsoft-IIS-Exploit-Attempts1-_1_.webp/Featuredimage\" alt=\"mass exploitation in 7days (source : shadowserver )\"/><figcaption class=\"wp-element-caption\">mass exploitation in 7days (source : Shadowserver )</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">On December 15, Microsoft reported a worm that could spread from one vulnerable IIS server to another without human help. Cybersecurity News separately covered <a href=\"https://cybersecuritynews.com/nemesiis-exploit/\" rel=\"noopener\" target=\"_blank\">web shell intrusions linked to ARTEX</a> and <a href=\"https://cybersecuritynews.com/sorry-ransomware\" rel=\"noopener\" target=\"_blank\">a ransomware attack that used NemesIIS</a>.</p>\n\n\n\n<h2 id=\"h-microsoft-iis-exploit-attempts\" class=\"wp-block-heading\"><strong>Microsoft IIS Exploit Attempts</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Daily attempts rose from fewer than 9,000 on December 9 to more than 40,000 on December 10, peaking at 52,776 on December 11. Traffic fell to 12,597 attempts on December 18 before rising to 20,684 on December 20.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The number of source IP addresses peaked on a different day, reaching 16,611 on December 13. After December 14, fewer addresses sent more requests per address.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-f55a4a2b2d-Microsoft-IIS-Exploit-Attempts1-_3_-_1_.webp/Featuredimage\" alt=\"Honeypot Traffic Analysis (source : shadowserver )\"/><figcaption class=\"wp-element-caption\">Honeypot Traffic Analysis (source : Shadowserver )</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Of the 48,467 source IP addresses Shadowserver saw, 84.5% sent only one attempt. At the other end, just 59 addresses sent more than 1,000 attempts each and accounted for 52.9% of all traffic.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Blocking those heavy senders could cut much of the observed traffic, but it would not stop one-off probes. Requests came from addresses in 179 countries, with nearly half of the traffic traced to the United States, the Netherlands, and Germany.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Shadowserver identified</a> 687,541 publicly reachable Microsoft ASP.NET devices on December 20, down 11% from December 11. A separate scan report listed 198,190 IP addresses with the ASP.NET tag.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-b96d584f5f-Microsoft-IIS-Exploit-Attempts1-_4_-_1_.webp/Featuredimage\" alt=\"Daily exploitation attempts over 12 days (source : shadowserver )\"/><figcaption class=\"wp-element-caption\">Daily exploitation attempts over 12 days (source : Shadowserver )</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Neither figure counts servers confirmed vulnerable to NemesIIS. IIS exposure was already falling before<a href=\"https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/\" rel=\"noreferrer noopener\" target=\"_blank\"> Microsoft released the fix</a>, so the drop does not show how many organizations patched.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should prioritize internet-facing systems, install the applicable .NET Framework update from the Microsoft security advisory, and restart affected machines.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Check third-party applications for vendor updates as well. Microsoft lists no fix for Windows Server 2012 or 2012 R2 in the advisory. Restrict access to systems that cannot be patched, turn off vulnerable components where possible, and plan to replace unsupported servers.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" src=\"https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-b266350df0-Microsoft-IIS-Exploit-Attempts1-_5_-_1_.webp/Featuredimage\" alt=\"Exploitation attempts originated from sources identified as AI tools (source : shadowserver )\"/><figcaption class=\"wp-element-caption\">Exploitation attempts originated from sources identified as AI tools (source : Shadowserver )</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Shadowserver recommends treating affected servers that were public and unpatched at any point from December 9 as potentially compromised.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Preserve IIS logs and check for unexpected files, web shells that let attackers back in, and unusual programs started by the IIS worker process (w3wp.exe). Rotate ASP.NET machine keys and other secrets as part of the response. The update closes the entry point, but it cannot remove a backdoor an attacker already installed.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-iis-exploit-attempts/\">Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:d2199428dfe9b4be1c1b4e5009afd811142250ef71074066d13a3e8549105a6d",
+   "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears",
+   "title": "Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back",
+   "published_at": "2026-12-24T03:45:33Z",
+   "published_raw": "Thu, 24 Dec 2026 03:45:33 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Xerox Holdings shares briefly traded at about $1.30 on December 22, roughly 136% above their December 16 close, as investors bet that fears of AI-assisted cyberattacks could revive demand for printed records. That figure captures an intraday price, not the closing gain or the session high. The stock reached $1.36 before closing at $1.25, up [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/\">Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=187945",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-2a687cc1bc-Xerox-shares-and-AI-cyberattack-fears.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "187945",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Xerox Holdings shares briefly traded at about $1.30 on December 22, roughly 136% above their December 16 close, as investors bet that fears of AI-assisted cyberattacks could revive demand for printed records.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That figure captures an intraday price, not the closing gain or the session high. The stock reached $1.36 before closing at $1.25, up about 127% across four trading sessions. Xerox has not disclosed a rise in orders tied to the shift.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The rally began on December 17, when Xerox climbed nearly 31% from its $0.55 close the previous day. Shares finished December 18 at $0.75, then jumped 42.7% to $1.07 on Monday, December 21.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tuesday’s trading was volatile, with the stock falling as low as $0.94 before finishing 16.8% higher. Reuters reported that retail investors bought a net $1 million of Xerox shares that day, their largest single-day net purchase in nearly three years, according to Vanda Research.</p>\n\n\n\n<h2 id=\"h-xerox-shares-and-ai-cyberattack-fears\" class=\"wp-block-heading\"><strong>Xerox Shares and AI Cyberattack Fears</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">A December 18 Wall Street Journal report offered one explanation for why the rally gathered pace. Some executives at large companies were asking staff to print essential information, including colleagues’ phone numbers, in case a cyberattack left them unable to use internal systems.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The stock had already started rising before the report appeared. The timing makes the story a plausible reason for some of the later buying, but it does not explain the entire move. Xerox declined to comment to Reuters on a possible revival in demand for paper records.</p>\n\n\n\n<p class=\"wp-block-paragraph\">AI can help attackers draft and adapt phishing messages, but a company does not need to face an AI-assisted attack for paper to be useful. As Cyber Security News reported in its coverage of <a href=\"https://cybersecuritynews.com/surge-in-ai-driven-phishing-attacks/\">AI-driven phishing trends</a>, criminals are already using AI in email campaigns.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The clearest case for paper is keeping essential work going during an outage. When a ransomware attack forced <a href=\"https://cybersecuritynews.com/ransomware-attack-on-childrens-hospital/\">Lurie Children’s Hospital</a> to take its network offline in 2024, staff switched to pen and paper because they could not access electronic medical records.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The hospital stayed open, but appointments and elective surgeries were disrupted, and prescription requests took longer. Paper gave staff a way to document care. It could not restore the speed or reach of the electronic system.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That distinction is why the U.S. Cybersecurity and Infrastructure Security Agency recommends keeping physical copies of key response documents alongside offline, encrypted backups. A printed contact list lets staff make calls without signing in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A printed response plan tells them who can make decisions when normal communications fail. Neither can rebuild a payroll database or restore a shared drive. For that, CISA advises organizations to keep critical backups offline and regularly test whether they can restore data from them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A useful paper plan also needs an owner. Someone has to update phone numbers, replace expired copies, and make sure authorized staff can find the documents during an outage.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Printing everything would create another problem: more sensitive information to store, track, and dispose of. A better test is to run a drill without corporate email or shared drives and see whether the printed material is enough for staff to get through the first hours.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For Xerox, the unanswered question is whether printing a few essential documents translates into meaningful new business. A company can print emergency contact lists and response plans on equipment it already owns.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The rally shows that traders see a possible opening for Xerox, not that customers are buying more printers. For security teams, the test is more immediate: whether staff can find the right instructions when the network is down.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/\">Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:d48c1b62a33780e2e87ae1e4a21aa148ced82a35101cb1766505937a9f708ded",
    "url": "https://cybersecuritynews.com/casio-yotpo-data-breach",
