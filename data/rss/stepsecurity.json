@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-24T17:00:33Z",
+ "updated_at": "2026-12-24T18:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-24T17:00:33Z",
+  "last_success_at": "2026-12-24T18:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:ee246d95c44f7d513a6da7cde2f8ee87d6837ef41d6eb10c1532f613d6d9043c",
+   "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+   "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
+   "published_at": "2026-12-24T17:33:41Z",
+   "published_raw": "Thu, 24 Dec 2026 17:33:41 GMT",
+   "categories": [],
+   "description": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing. Who is exposed and what to do.",
+   "feed_id": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:91d3b78f95f90c24df5c0d804640fae9dd65c8d3644bfccff082ec7a8db09751",
    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
