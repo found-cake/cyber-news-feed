@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-24T10:00:34Z",
+ "updated_at": "2026-12-24T11:00:30Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-24T10:00:34Z",
+  "last_success_at": "2026-12-24T11:00:30Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:27fb75b6a0fa59d4b594a355da8f4d5c9d1ed90043d1b84e4ad3017e6dc0fd10",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "published_at": "2026-12-24T10:50:25Z",
+   "published_raw": "Thu, 24 Dec 2026 05:50:25 -0500",
+   "categories": [
+    "security",
+    "Microsoft"
+   ],
+   "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:0f1867380b67dc277321a3bf7533eb4b163c7485babd4f643b4dd45e5bd3ff03",
    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
@@ -1698,27 +1720,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:02681837f8b1459b9bc34061826f04aa5ffc42a8f1cfaf19621bae62f79e7be1",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "published_at": "2026-12-14T10:40:07Z",
-   "published_raw": "Mon, 14 Dec 2026 05:40:07 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan",
      "uri": "",
      "email": ""
     }
