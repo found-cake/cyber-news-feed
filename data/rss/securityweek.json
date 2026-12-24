@@ -1,15 +1,123 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-24T12:00:31Z",
+ "updated_at": "2026-12-24T13:00:31Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-24T12:00:31Z",
+  "last_success_at": "2026-12-24T13:00:31Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:02d1d1242688b5b2c5c1bc3dda44b6e268b8ecbfbd25fc55dd9977f1b118ab7d",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "published_at": "2026-12-24T12:34:14Z",
+   "published_raw": "Thu, 24 Dec 2026 12:34:14 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Quantum CatDV",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/\">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51715",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:786920cbb41cdb2eb2f325c2d4e2c86f08dfcf6ddfc70346d3f8aadf4d5766c9",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "published_at": "2026-12-24T12:25:47Z",
+   "published_raw": "Thu, 24 Dec 2026 12:25:47 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "CMS",
+    "exploited",
+    "Featured",
+    "Movable Type",
+    "vulnerability",
+    "Zero-Day"
+   ],
+   "description": "<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>\n<p>The post <a href=\"https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/\">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51713",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:ebf02190115de9dd3369ca26f695568611c09243b06365123b5be20de9e46f88",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "published_at": "2026-12-24T12:19:04Z",
+   "published_raw": "Thu, 24 Dec 2026 12:19:04 +0000",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Scylla",
+    "ScyllaDB"
+   ],
+   "description": "<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p>\n<p>The post <a href=\"https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/\">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51711",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:1e83e81b4385ddae066ec8a65e288af32f3d44cd1a30b4c6466e7630d2e65e20",
    "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal",
@@ -20,6 +128,7 @@
     "Funding/M&A",
     "M&A Tracker",
     "AI",
+    "Featured",
     "M&A",
     "Palo Alto Networks",
     "Terra Security"
@@ -2301,107 +2410,6 @@
    ],
    "description": "<p>Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/\">Critical Vite Vulnerability Exploited Before CVE Publication</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
    "feed_id": "https://www.securityweek.com/?p=51462",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:3912a753b8785f75a79053000dfe3a4bf462b0de64e4bc2d7dab81db58fab766",
-   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
-   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-   "published_at": "2026-12-14T12:53:15Z",
-   "published_raw": "Mon, 14 Dec 2026 12:53:15 +0000",
-   "categories": [
-    "Government",
-    "cyberattack",
-    "Social Security Administration"
-   ],
-   "description": "<p>The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. </p>\n<p>The post <a href=\"https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/\">Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51459",
-   "authors": [
-    {
-     "name": "Associated Press",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:858a0becc8bc4f1727b8a9796a2b0100a2d20ac0f29c420c6f30c65b59879ec0",
-   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people",
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "published_at": "2026-12-14T12:19:01Z",
-   "published_raw": "Mon, 14 Dec 2026 12:19:01 +0000",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "healthcare",
-    "MedCom"
-   ],
-   "description": "<p>Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.</p>\n<p>The post <a href=\"https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/\">MedCom Solutions Data Breach Affects 500,000 People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51457",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:0e672f1b89055e10263fe81e8a9bc6f8969019e8635af5d6caa13b49fa47f4b9",
-   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
-   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-   "published_at": "2026-12-14T12:06:52Z",
-   "published_raw": "Mon, 14 Dec 2026 12:06:52 +0000",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Deloitte",
-    "Featured"
-   ],
-   "description": "<p>In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.</p>\n<p>The post <a href=\"https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/\">Deloitte Notifies US Employees of Payroll Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51455",
    "authors": [
     {
      "name": "Ionut Arghire",
