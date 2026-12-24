@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-24T22:00:36Z",
+ "updated_at": "2026-12-24T23:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-24T22:00:36Z",
+  "last_success_at": "2026-12-24T23:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:bed8292387bef2012e91600ad91a6614df6b05e5cdcb13daaa57446043456cff",
+   "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+   "title": "AdalFlow PyPI Package Compromised in Supply Chain Attack Targeting Developer Credentials",
+   "published_at": "2026-12-24T22:09:52Z",
+   "published_raw": "Thu, 24 Dec 2026 22:09:52 GMT",
+   "categories": [],
+   "description": "StepSecurity has identified a malicious release of AdalFlow, a Python framework for building LLM applications. The compromised package contains a backdoor that downloads and executes malicious code, targeting AI API keys, cloud credentials, SSH keys, and other developer secrets.",
+   "feed_id": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d981582f8c7de2854b7f8_adalflow-threat-intel.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d981582f8c7de2854b7f8_adalflow-threat-intel.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:ee246d95c44f7d513a6da7cde2f8ee87d6837ef41d6eb10c1532f613d6d9043c",
    "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
