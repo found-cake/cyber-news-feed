@@ -1,15 +1,36 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-25T15:00:41Z",
+ "updated_at": "2026-12-25T16:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-25T15:00:41Z",
+  "last_success_at": "2026-12-25T16:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:70af9ebc88de0d38f3e88e19662b11942e36187f473775a6fe8d250bd62e2987",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "published_at": "2026-12-25T15:21:32Z",
+   "published_raw": "Fri, 25 Dec 2026 10:21:32 -0500",
+   "categories": [
+    "security"
+   ],
+   "description": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:a6fe285158f80e59833dc5737f3201957ecd602b22252ed4bc2a36590ed51c0a",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
@@ -1532,48 +1553,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:655bfc70b96795ee7f74ed92999ea76f45cb2cd809a8f6031714e74bdb13e353",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "published_at": "2026-12-15T16:00:30Z",
-   "published_raw": "Tue, 15 Dec 2026 11:00:30 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "authors": [
-    {
-     "name": "Lawrence Abrams",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:652490d0d416bfddc5ed999e6bcdf54629295c1782920519846e8e7ae07a5628",
-   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "published_at": "2026-12-15T15:01:11Z",
-   "published_raw": "Tue, 15 Dec 2026 10:01:11 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "authors": [
-    {
-     "name": "Sponsored by Token Security",
      "uri": "",
      "email": ""
     }
