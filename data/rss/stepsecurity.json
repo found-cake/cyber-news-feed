@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-25T00:00:33Z",
+ "updated_at": "2026-12-25T01:00:30Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-25T00:00:33Z",
+  "last_success_at": "2026-12-25T01:00:30Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -13,21 +13,21 @@
   {
    "id": "sha256:bed8292387bef2012e91600ad91a6614df6b05e5cdcb13daaa57446043456cff",
    "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
-   "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.12 Ship a Credential Stealer That Runs on Import",
-   "published_at": "2026-12-24T23:38:49Z",
-   "published_raw": "Thu, 24 Dec 2026 23:38:49 GMT",
+   "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+   "published_at": "2026-12-25T00:26:55Z",
+   "published_raw": "Fri, 25 Dec 2026 00:26:55 GMT",
    "categories": [],
-   "description": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish eight backdoored versions, 1.1.5 to 1.1.12. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.",
+   "description": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.",
    "feed_id": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
    "authors": [],
    "media": [
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2da4f2681bcae113c56ad2_adalflow-threat-intel%20(1).png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png",
      "kind": "thumbnail",
      "medium": ""
     },
     {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2da4f2681bcae113c56ad2_adalflow-threat-intel%20(1).png",
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png",
      "kind": "content",
      "medium": "image"
     }
