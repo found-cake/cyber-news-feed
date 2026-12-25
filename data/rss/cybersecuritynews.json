@@ -1,15 +1,49 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-25T02:00:40Z",
+ "updated_at": "2026-12-25T03:00:33Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-25T01:00:30Z",
-  "last_error_at": "2026-12-25T02:00:40Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-25T03:00:33Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:df5d3ae2f986e3ee2001a77958a5abc912a821ddfb08b4e5fae5cae8e2177e52",
+   "url": "https://cybersecuritynews.com/debian-anacron-backdoor",
+   "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
+   "published_at": "2026-12-25T02:41:25Z",
+   "published_raw": "Fri, 25 Dec 2026 02:41:25 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/debian-anacron-backdoor/\">Google Uncovers Year-Old Backdoor in Debian&#8217;s Anacron That Executes Hidden Payloads as Root</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188301",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-1c537d30ee-Debian-Anacron-backdoor.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188301",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian removed the backdoor in version 2.3-53.1 and released the corrected package to its unstable branch.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Charlie Schaezlein, writing on behalf of Google Security, said researchers found the backdoor during an audit of Debian packages. Google notified Debian’s security team on December 23, 2026, and disclosed the finding publicly the next day on the oss-security mailing list.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The code had been present for about a year, but the disclosure did not establish that anyone had used it against a real system.</p>\n\n\n\n<h2 id=\"h-year-old-backdoor-in-debian-s-anacron\" class=\"wp-block-heading\"><strong>Year-Old Backdoor in Debian&#8217;s Anacron</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The change appeared to add a way for Anacron to verify files using hashes, which act as digital fingerprints. The same person who submitted the change had filed the Debian issue it was meant to address.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google found that the new code</a> hid a SHA-256 fingerprint in what looked like sample output inside an error message. Another change kept the hidden job from appearing in certain diagnostic output.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The backdoor repurposed code used to email job output. When a local file matched the size and fingerprint hardcoded into Anacron, the scheduler treated its contents as a mail command and ran them with root privileges.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That distinction matters: the backdoor did not accept just any file or offer direct access over the network. The original payload remains unknown. Google suspects it was a small loader that could run additional code, but has not confirmed that.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The discovery recalls the <a href=\"https://cybersecuritynews.com/xz-utils-backdoor-affects-kali/\">XZ Utils backdoor that reached Kali Linux</a>. Both incidents show how malicious changes can reach Linux users through trusted package channels. The routes to execution differ, however.</p>\n\n\n\n<p class=\"wp-block-paragraph\">XZ targeted SSH authentication, while the Anacron backdoor generally requires local access and a file that matches the embedded fingerprint.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The backdoor is tracked as CVE-2026-159651. Debian testing carried the affected 2.3-53 build at disclosure, while the standard Debian 13 stable package fell outside the reported range.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ubuntu 26.10’s 2.3-50ubuntu1 package is also affected. Administrators should check which package is actually installed rather than relying on the distribution name alone, particularly on systems that use testing repositories or images built from them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">On Debian and Ubuntu, <code>dpkg -l anacron</code> shows the installed package version. If it is affected, install the corrected build from your distribution’s official repositories when available.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Debian users can follow the package tracker for the status of 2.3-53.1 in their release branch. Teams that maintain base images should check those too. Earlier reporting on <a href=\"https://cybersecuritynews.com/several-docker-images-contain-infamous-xz-backdoor/\">Docker images that retained the XZ backdoor</a> showed how old images can keep distributing compromised packages after a fix is available.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An affected package confirms exposure, not that someone obtained root access. If there are signs of suspicious activity, preserve relevant files and logs before cleanup and investigate what ran on the host.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A follow-up to the disclosure noted that the temporary file can change during execution or be deleted. Its absence is therefore not enough to rule out prior use.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/debian-anacron-backdoor/\">Google Uncovers Year-Old Backdoor in Debian&#8217;s Anacron That Executes Hidden Payloads as Root</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:5903ef867a4ce719497a37dee8d4b1de2e817639c1ae715c1322c62f7331a092",
    "url": "https://cybersecuritynews.com/csb-bank-cyber-incident",
