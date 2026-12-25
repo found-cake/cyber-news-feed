@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-25T16:00:32Z",
+ "updated_at": "2026-12-25T17:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-25T16:00:32Z",
+  "last_success_at": "2026-12-25T17:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+   "published_at": "2026-12-25T16:21:04Z",
+   "published_raw": "Fri, 25 Dec 2026 16:21:04 GMT",
+   "categories": [],
+   "description": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
+   "feed_id": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:bed8292387bef2012e91600ad91a6614df6b05e5cdcb13daaa57446043456cff",
    "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
@@ -172,30 +196,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b219fa99a39fee20615ded8_6b219f940bed542292a309b0_vite-cve-2026-140097-og-v2.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:f2c5ae59145f6ca5a5cf79f7bdffb18578bc5010fca0dae90b4d8c3f697997b3",
-   "url": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
-   "title": "bex-co/bex Compromised: CI Secrets Exfiltrated Through Public GitHub Actions Logs",
-   "published_at": "2026-12-15T16:15:45Z",
-   "published_raw": "Tue, 15 Dec 2026 16:15:45 GMT",
-   "categories": [],
-   "description": "On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public GitHub Actions logs. We break down the three stages of the attack, the redactor bypass that made it work, and what to look for in your own CI.",
-   "feed_id": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2150142ac48096d1219cfb_SCR-20261215-rlta.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2150142ac48096d1219cfb_SCR-20261215-rlta.png",
      "kind": "content",
      "medium": "image"
     }
