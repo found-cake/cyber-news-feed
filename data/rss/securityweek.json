@@ -1,15 +1,47 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-25T12:00:34Z",
+ "updated_at": "2026-12-25T13:00:32Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-25T12:00:34Z",
+  "last_success_at": "2026-12-25T13:00:32Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:d8d54d19e3c4c636eff67577aca8101207ae1ea1ed961b09e2c2fc3a7b5d7fab",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "published_at": "2026-12-25T12:33:46Z",
+   "published_raw": "Fri, 25 Dec 2026 12:33:46 +0000",
+   "categories": [
+    "Data Breaches",
+    "In Other News"
+   ],
+   "description": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51706",
+   "authors": [
+    {
+     "name": "SecurityWeek News",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:02d1d1242688b5b2c5c1bc3dda44b6e268b8ecbfbd25fc55dd9977f1b118ab7d",
    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
@@ -2094,80 +2126,6 @@
    "authors": [
     {
      "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:673968be7ec1487d556a5507e2c5ed559921d8e9533414ba22c065071010db43",
-   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "published_at": "2026-12-15T12:54:33Z",
-   "published_raw": "Tue, 15 Dec 2026 12:54:33 +0000",
-   "categories": [
-    "Malware & Threats",
-    "Supply Chain Security",
-    "Deutz",
-    "Featured",
-    "malware",
-    "supply chain attack"
-   ],
-   "description": "<p>Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.</p>\n<p>The post <a href=\"https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/\">Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51499",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:f856c57d580b5b84ccbfe913b8754088aeaec5c5284ccccc0df209c314b04938",
-   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "published_at": "2026-12-15T12:28:46Z",
-   "published_raw": "Tue, 15 Dec 2026 12:28:46 +0000",
-   "categories": [
-    "Mobile & Wireless",
-    "Vulnerabilities",
-    "Apple",
-    "exploited",
-    "iOS",
-    "macOS",
-    "patches",
-    "vulnerability"
-   ],
-   "description": "<p>Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses.</p>\n<p>The post <a href=\"https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/\">Vulnerability Exploited in Chrome Among 347 Fixed by Apple</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51497",
-   "authors": [
-    {
-     "name": "Eduard Kovacs",
      "uri": "",
      "email": ""
     }
