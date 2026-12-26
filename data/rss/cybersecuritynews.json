@@ -1,15 +1,52 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-26T03:00:32Z",
+ "updated_at": "2026-12-26T04:00:34Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-26T03:00:32Z",
+  "last_success_at": "2026-12-26T04:00:34Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:7eecd8d3da5d9e1b20ea1966b5f0f18cbabee762734013d77c2acdc68dd64a13",
+   "url": "https://cybersecuritynews.com/apple-tls-vulnerability",
+   "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+   "published_at": "2026-12-26T03:31:32Z",
+   "published_raw": "Sat, 26 Dec 2026 03:31:32 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerabilities",
+    "Vulnerability News",
+    "vulnerability"
+   ],
+   "description": "<p>Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination. Apple released the fix on December 21, 2026, in iOS 27.3.1 and iPadOS [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apple-tls-vulnerability/\">Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188346",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-36f04ca680-Apple-TLS-vulnerability.png/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188346",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apple released the fix on December 21, 2026, in <a href=\"https://support.apple.com/en-us/150281\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">iOS 27.3.1 and iPadOS 27.3.1</a> and <a href=\"https://support.apple.com/en-gb/150285\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">macOS Golden Gate 27.3.1</a>. Older supported devices received separate updates.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Public Wi-Fi is a concern because the person operating a hotspot can be in a position to interfere with traffic passing through it. But connecting to a shared network does not mean everyone nearby can read your traffic. Apple says an attacker needs a “privileged network position,” meaning they must be able to interfere with the connection. The risk is not limited to public hotspots.</p>\n\n\n\n<h2 id=\"h-apple-tls-vulnerability\" class=\"wp-block-heading\"><strong>Apple TLS Vulnerability</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Transport Layer Security, or TLS, protects HTTPS connections. It encrypts the data in transit and helps the device verify who is on the other end. As <a href=\"https://support.apple.com/guide/security/tls-security-sec100a75d12/web\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Apple’s TLS security guide</a> explains, certificates help establish that trust.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In this case, Apple improved certificate checks in BoringSSL, the software library involved. The issue was not that someone had cracked the encryption. It was that an affected connection could trust the wrong party.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-rich is-provider-x wp-block-embed-x\"><div class=\"wp-block-embed__wrapper\">\n<div class=\"embed-x\"><blockquote class=\"twitter-tweet\" data-width=\"550\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Imagine you just joined a public Wi-Fi with your iPhone…<br><br>Someone could be reading your traffic.<br>But is that all they can do?<br><br>If you&#39;re on anything below iOS 27.3.1, this affects you.<br><br>Final demo video of CVE-2026-114015 <a href=\"https://t.co/lQtpZDUncT\">pic.twitter.com/lQtpZDUncT</a></p>&mdash; Sion (@sionbuilds) <a href=\"https://x.com/sionbuilds/status/2136114707312635999?ref_src=twsrc%5Etfw\">December 24, 2026</a></blockquote><script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script></div>\n</div></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Apple’s advisory does not identify every app or type of traffic that could be affected. It also does not say the TLS vulnerability was used in real attacks. The same update fixed a separate MobileBackup vulnerability that Apple says may have been used in highly targeted attacks. As our <a href=\"https://cybersecuritynews.com/iphone-zero-day/\" target=\"_blank\" rel=\"noopener\">coverage of the iPhone MobileBackup zero-day</a> explains, that warning concerned CVE-2026-145459, not the BoringSSL issue.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The certificate problem also had an effect outside ordinary internet browsing. Researchers demonstrated that an unpatched iPhone could open a PDF sent through AirDrop without the recipient tapping to accept it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Our <a href=\"https://cybersecuritynews.com/zero-click-airdrop-attack\" target=\"_blank\" rel=\"noopener\">report on the AirDrop demonstration</a> explains what happened in the test. The result shows why certificate checks matter beyond web browsing, but it does not establish that the sender gained control of the phone.</p>\n\n\n\n<p class=\"wp-block-paragraph\">On an iPhone or iPad, open Settings → General → Software Update. On a Mac, open System Settings → General → Software Update. Install the latest update Apple offers for your model.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The iOS 27.3.1 release covers iPhone 11 and later, while the iPhone XS, XS Max, and XR received iOS 18.7.13. If your Mac does not offer Golden Gate 27.3.1, check <a href=\"https://support.apple.com/en-us/100100\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Apple’s security releases index</a> for the update that matches your installed macOS version.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Until you update, use a trusted connection or cellular data instead of an unfamiliar hotspot for banking or work sign-ins. That reduces exposure to an untrusted network, but it does not fix the certificate checks on the device.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you manage company devices, verify the installed version against Apple’s advisory for each model and software release. In particular, do not mark an iPhone running iOS 27.3 as patched just because it recently received an update.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The certificate fix for that release line arrived in 27.3.1. Likewise, do not assume an older iPhone is unprotected simply because it shows a different version number. What matters is whether the installed update lists CVE-2026-114015 as fixed.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apple-tls-vulnerability/\">Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:379f97606858a59b3ed8a1924077dcbe9b0aa84ed18959ffccad1f198de82e5f",
    "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing",
