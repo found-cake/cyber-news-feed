@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "bleepingcomputer",
- "updated_at": "2026-12-26T16:00:30Z",
+ "updated_at": "2026-12-26T17:00:42Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-26T16:00:30Z",
+  "last_success_at": "2026-12-26T17:00:42Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:4eab40438d6eb0bac93ad121257e671cb57d5944249a9ed82ffa0a67e1d195ba",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "published_at": "2026-12-26T16:49:38Z",
+   "published_raw": "Sat, 26 Dec 2026 11:49:38 -0500",
+   "categories": [
+    "security",
+    "Artificial Intelligence"
+   ],
+   "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "feed_id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "authors": [
+    {
+     "name": "Lawrence Abrams",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:7139de57a9bedc751e57a57dc7301042ab3523fd2bc6031cd6f553763685f378",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
@@ -1384,27 +1406,6 @@
    "authors": [
     {
      "name": "Bill Toulas",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:a873c0b3ad1cf94885c84c21fed336485b3a5ec2bbff231470943a61b590a41e",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "published_at": "2026-12-16T16:46:07Z",
-   "published_raw": "Wed, 16 Dec 2026 11:46:07 -0500",
-   "categories": [
-    "security"
-   ],
-   "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-   "feed_id": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "authors": [
-    {
-     "name": "Lawrence Abrams",
      "uri": "",
      "email": ""
     }
