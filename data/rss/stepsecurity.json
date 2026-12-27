@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-27T01:00:17Z",
+ "updated_at": "2026-12-27T02:00:18Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-27T01:00:17Z",
+  "last_success_at": "2026-12-27T02:00:18Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:5c9e8ca2e2b999c3052cbeda80e18815e6d02bb701cbe82813d774b5fe30d2c3",
+   "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+   "title": "Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys",
+   "published_at": "2026-12-27T01:22:41Z",
+   "published_raw": "Sun, 27 Dec 2026 01:22:41 GMT",
+   "categories": [],
+   "description": "Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.",
+   "feed_id": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b306217f1f39e05f7dfbe46_6b306178f1f39e05f7dfa6c0_open-mercato-ci-incident-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b306217f1f39e05f7dfbe46_6b306178f1f39e05f7dfa6c0_open-mercato-ci-incident-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce",
    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
