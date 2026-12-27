@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-27T02:00:18Z",
+ "updated_at": "2026-12-27T03:00:18Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-27T02:00:18Z",
+  "last_success_at": "2026-12-27T03:00:18Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:9363607c2cf9bd640284403e934c7df099c02cdaf270949985e6dac52065b2ae",
+   "url": "https://cybersecuritynews.com/kali-linux-2026-4-release",
+   "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+   "published_at": "2026-12-27T02:25:06Z",
+   "published_raw": "Sun, 27 Dec 2026 02:25:06 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Kali Linux"
+   ],
+   "description": "<p>The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel update, while Kali [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kali-linux-2026-4-release/\">Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188754",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-a98db2b45c-Kali-Linux-2026.4-Released.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188754",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.kali.org/blog/kali-linux-2026.4-release/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">official release announcement</a> also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel update, while Kali NetHunter gained support for round smartwatch screens across its apps.</p>\n\n\n\n<h2 id=\"h-kali-linux-2026-4-released\" class=\"wp-block-heading\"><strong>Kali Linux 2026.4 Released</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The year-end release is mainly a package refresh. Updated components include Node.js, OpenJDK packages, PHP 8.4, Rails, Nginx, xrdp, and libseccomp. The kernel upgrade follows October’s <a href=\"https://cybersecuritynews.com/kali-linux-2026-3-released/\" target=\"_blank\" rel=\"noreferrer noopener\">Kali Linux 2026.3 release</a>, which shipped with Linux 7.1.5. The 148 figure counts package updates, not individual vulnerabilities fixed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Kali follows a rolling release model, which means security fixes arrive between numbered releases rather than waiting for the next download image. For packages inherited from Debian, fixes enter Kali’s testing process after reaching Debian Testing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A package can spend time in that queue before it reaches <code>kali-rolling</code>, the repository most users update from. That distinction matters when checking whether a fix announced upstream is already available on a Kali system.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The five repository additions are CryptoLyzer, Koi, Rekono, ScrapPY, and zeditor. CryptoLyzer examines cryptographic protocol settings, while Koi manages multiple reverse-shell sessions. Rekono automates discovery of exposed assets, and ScrapPY builds wordlists from PDF documents.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The fifth addition, zeditor, is a collaborative code editor rather than a dedicated penetration testing utility. Kali lists all five as repository additions, which does not mean they are preinstalled on every image.</p>\n\n\n\n<p class=\"wp-block-paragraph\">GNOME 51 brings a redesigned applications menu that shows subcategories and gives them distinct icons. The desktop also gains smoother animations under heavy load and keyboard controls for selecting a precise screenshot area.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The file manager is more responsive in large directories, and the image viewer shows more metadata, such as camera and authorship details. GNOME Remote Desktop adds smart card redirection and Kerberos authentication, while GNOME’s network settings drop support for legacy WEP.</p>\n\n\n\n<h2 id=\"h-raspberry-pi-nethunter-and-upgrade-options\" class=\"wp-block-heading\"><strong>Raspberry Pi, NetHunter, and Upgrade Options</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Raspberry Pi builds move from Linux 6.12.34 to 6.12.119, not the 7.2.15 kernel used by the main Kali build. Kali also updated its Broadcom and Realtek Wi-Fi driver packages for the Pi. The team says it may consider the 6.18 branch next year, with driver compatibility a deciding factor.</p>\n\n\n\n<p class=\"wp-block-paragraph\">NetHunter builds on the wearable work covered in <a href=\"https://cybersecuritynews.com/kali-linux-2025-2/\" target=\"_blank\" rel=\"noreferrer noopener\">Kali Linux 2025.2</a>. All NetHunter apps now support round screens, and TicWatch Pro 3 series users can install and update apps through the NetHunter Store. The release also adds device-specific kernels for phones including the Google Pixel 4a 5G and Samsung Galaxy A13.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Existing users can follow Kali’s <a href=\"https://www.kali.org/docs/general-use/updating-kali/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">official upgrade instructions</a> without reinstalling. After updating, check <code>VERSION_ID</code> in <code>/etc/os-release</code> and run <code>uname -r</code> to confirm the running kernel. For fresh installs, standard release images go through Kali’s quality checks, while automated weekly builds do not receive the same testing.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>How to Update to Kali Linux 2026.4</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">If your existing Kali Linux installation already uses the <code>kali-rolling</code> repository, you can upgrade in place without downloading a new ISO. Open a terminal and run:</p>\n\n\n\n<pre class=\"wp-block-preformatted\">bash<code>sudo apt update &amp;&amp; sudo apt full-upgrade</code></pre>\n\n\n\n<p class=\"wp-block-paragraph\">Review the proposed changes before confirming, especially if APT lists packages for removal. If the upgrade installs a new kernel or requests a restart, save your work and reboot:</p>\n\n\n\n<pre class=\"wp-block-preformatted\">bash<code>sudo reboot</code></pre>\n\n\n\n<p class=\"wp-block-paragraph\">After restarting, check the installed release and the running kernel:</p>\n\n\n\n<pre class=\"wp-block-preformatted\">bash<code>grep '^VERSION_ID=' /etc/os-release\nuname -r</code></pre>\n\n\n\n<p class=\"wp-block-paragraph\">The release check should show <code>VERSION_ID=\"2026.4\"</code>. Kali’s release announcement shows <code>7.2.15+kali-amd64</code> as the example kernel on 64-bit x86. Your output may differ on Raspberry Pi or if the rolling repository has already delivered a newer kernel.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kali-linux-2026-4-release/\">Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:4f7bb811c76a2886a62b0ee0a5577fb85758bbd97f02e42783fff9f910c1f4da",
    "url": "https://cybersecuritynews.com/nexi-data-breach",
