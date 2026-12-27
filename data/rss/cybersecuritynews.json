@@ -1,15 +1,50 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-27T17:00:17Z",
+ "updated_at": "2026-12-27T18:00:23Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-27T17:00:17Z",
+  "last_success_at": "2026-12-27T18:00:23Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:48a33f8641e9710d839606ee9bd7b9134f5c5677dad779fec9855e746f43acef",
+   "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws",
+   "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+   "published_at": "2026-12-27T17:06:17Z",
+   "published_raw": "Sun, 27 Dec 2026 17:06:17 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerabilities"
+   ],
+   "description": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) Catalog on December 23, 2026. The CISA alert cites evidence that attackers have already used all four flaws. The entries carry a December 26 deadline for federal civilian agencies. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/\">CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188230",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-47300f8021-CISA-Warns-of-Four-Actively-Exploited-Flaws-in-Movable-Type-and-Quantum-CatDV-.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188230",
+     "content_encoded": "<p class=\"wp-block-paragraph\">The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its <a href=\"https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/\" rel=\"noreferrer noopener\" target=\"_blank\">Known Exploited Vulnerabilities (KEV) Catalog </a>on December 23, 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">CISA alert </a>cites evidence that attackers have already used all four flaws. The entries carry a December 26 deadline for federal civilian agencies. CISA also urges private organizations to prioritize fixes, especially for systems reachable from the internet.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The more severe Movable Type flaw, CVE-2026-125615, affects the installation wizard in Six Apart’s web publishing platform. It allows a remote attacker to run operating system commands on a vulnerable server without signing in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The CVE record rates the flaw 9.3 out of 10 under CVSS 4.0, a standard for measuring vulnerability severity. Six Apart released its first fixes on December 1.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The second flaw, CVE-2026-144980, lets someone without a login retrieve information that should stay hidden when the platform’s Data API returns lists of records. Six Apart said it had seen attacks exploiting the bug and released fixes on December 22.</p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-movable-type-and-quantum-catdv-vulnerabilities\"><strong>Movable Type and Quantum CatDV vulnerabilities</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should move to version 9.3.3, 9.0.13 or 8.8.9, depending on their release branch. Teams that cannot update immediately should follow Six Apart’s guidance to disable the Data API or restrict access to it and review access logs for suspicious requests.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Quantum confirmed a security incident at a customer running CatDV Server 10.8.0, as detailed in our <a href=\"https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/\" rel=\"noopener\" target=\"_blank\">earlier coverage of the CatDV zero-day attacks</a>. CatDV helps teams organize and manage media files.</p>\n\n\n\n<figure class=\"wp-block-table is-style-stripes\"><table class=\"has-fixed-layout\"><thead><tr><th>CVE ID</th><th>Affected product</th><th>Vulnerability</th></tr></thead><tbody><tr><td>CVE-2026-125615</td><td>Six Apart Movable Type</td><td>OS command injection</td></tr><tr><td>CVE-2026-144980</td><td>Six Apart Movable Type</td><td>Observable discrepancy in the Data API</td></tr><tr><td>CVE-2026-156441</td><td>Quantum CatDV Server</td><td>Missing authentication for a critical function</td></tr><tr><td>CVE-2026-156442</td><td>Quantum CatDV Server</td><td>SQL injection</td></tr></tbody></table></figure>\n\n\n\n<p class=\"wp-block-paragraph\">The first flaw, CVE-2026-156441, allows someone to create an account, including an administrator account, without signing in. The second, CVE-2026-156442, is an SQL injection flaw that lets a user with high privileges interfere with database commands.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Quantum’s investigation linked the two flaws to the same incident. Attackers gained access through unauthorized administrator accounts, and Quantum reported that they used the server’s reporting features to write files to the underlying system.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Both flaws affect versions before 10.8.1. Administrators should upgrade to 10.8.1 or later and review recent administrator account creation and unexpected files on the server. The update closes the flaws but doesn&#8217;t show whether anyone used them before the fix.</p>\n\n\n\n<p class=\"wp-block-paragraph\">CISA’s federal patching guidance calls for faster action when exploited flaws threaten publicly exposed systems and can give attackers full control.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As our <a href=\"https://cybersecuritynews.com/cisa-patch-vulnerabilities-3-days/\" rel=\"noopener\" target=\"_blank\">coverage of the federal patching rule</a> explains, the directive also requires agencies to look for evidence of earlier compromise in certain cases. The catalog flags both CatDV flaws and the Movable Type command injection flaw for those checks.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The federal directive does not bind private organizations, but the same findings can help teams decide what to fix first. Start with installations reachable from the internet, confirm the version running on each server, and preserve relevant logs while applying vendor updates. A catalog entry confirms that at least one attacker has used the flaw. It does not establish that any particular organization was breached.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/\">CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:ef2fa0ea1a15c92549c15fa2ddabd423b7b62b9bc32e22db5dfd21dfe5809f79",
    "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack",
