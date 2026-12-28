@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-28T21:00:18Z",
+ "updated_at": "2026-12-28T22:00:17Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-28T21:00:18Z",
+  "last_success_at": "2026-12-28T22:00:17Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:2d36a549f68a833ad6be52e78e5def938b57f06b22b7d00075afa829c3de2e59",
+   "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+   "title": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
+   "published_at": "2026-12-28T21:39:48Z",
+   "published_raw": "Mon, 28 Dec 2026 21:39:48 GMT",
+   "categories": [],
+   "description": "We recovered the Ansible Galaxy attacker's uploads, found they targeted Galaxy credentials and users' GitHub OAuth tokens, and verified 1,026 collection versions. How to check your exposure.",
+   "feed_id": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b32d44828cd6112ba2e0464_6b32d3d3788d43c34085d689_ansible-galaxy-incident-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b32d44828cd6112ba2e0464_6b32d3d3788d43c34085d689_ansible-galaxy-incident-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:fd2546d27a3ff25ae25e54ddcf4eec225e3b0181c4c05932397c5b14eb341c91",
    "url": "https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets",
