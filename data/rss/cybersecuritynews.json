@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-29T16:00:20Z",
+ "updated_at": "2026-12-29T17:00:16Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-29T16:00:20Z",
+  "last_success_at": "2026-12-29T17:00:16Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:4162c52f2127fe0628ac8c57752ff1e600158ea9458fc645a5258c020f987c67",
+   "url": "https://cybersecuritynews.com/google-gemini-hacked",
+   "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+   "published_at": "2026-12-29T16:36:27Z",
+   "published_raw": "Tue, 29 Dec 2026 16:36:27 +0000",
+   "categories": [
+    "Cyber Security News",
+    "Cyber Security News Live",
+    "Google",
+    "Uncategorized"
+   ],
+   "description": "<p>Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that customer, user, or training data was accessed. The breach took place on December 24 and 25, 2026. Google disclosed it [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-gemini-hacked/\">Google Gemini Hacked &#8211; Attackers Steal Data from Two Gemini 4 AI Models</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=189608",
+   "authors": [
+    {
+     "name": "Balaji N",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-077994304a-gemini-hacked.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "189608",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that customer, user, or training data was accessed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The breach took place on December 24 and 25, 2026. Google <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">disclosed it on December 29</a> in a post by Heather Adkins, VP of Security Engineering, and Chris Betz, CISO of Google Cloud. Parent company Alphabet reported it to the U.S. Securities and Exchange Commission the same day.</p>\n\n\n\n<h2 id=\"h-code-taken-from-gemini-4-hydrogen-and-carbon\" class=\"wp-block-heading\"><strong>Code taken from Gemini 4 Hydrogen and Carbon</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The stolen material is code from versions of Gemini 4 Hydrogen and <a href=\"https://cybersecuritynews.com/google-launches-gemini-4-carbon/\" target=\"_blank\" rel=\"noreferrer noopener\">Gemini 4 Carbon</a>, both already on public release. Carbon reached <a href=\"https://www.orcarouter.ai/blog/gemini-4-release-date\" target=\"_blank\" rel=\"noopener\">general availability on November 10</a>, with Hydrogen following two days later. Hydrogen was <a href=\"https://aiwiki.ai/wiki/gemini_4_hydrogen\" target=\"_blank\" rel=\"noopener\">adapted from Carbon</a>, so the two models are closely related.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Google says the compromised environment was a standalone system used for testing, and that the intruder no longer has access. Based on its findings so far:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>User data:</strong> no sign that customer, user or training data was reached.</li>\n\n\n\n<li><strong>Model integrity:</strong> no sign that the models were altered.</li>\n\n\n\n<li><strong>Insider role:</strong> no sign that an employee took part.</li>\n\n\n\n<li><strong>Other models:</strong> no indication that the intruder reached them, including unreleased next-generation systems.</li>\n\n\n\n<li><strong>Services:</strong> Google products are running as usual.</li>\n</ul>\n\n\n\n<h2 id=\"h-employee-credential-opened-the-door\" class=\"wp-block-heading\"><strong>Employee credential opened the door</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Google traces the intrusion to “a vulnerability involving an employee credential.” It has not explained what that means. The phrase could cover a stolen password, a leaked token or a weakness in how the credential was issued or checked.</p>\n\n\n\n<p class=\"wp-block-paragraph\">No CVE, indicators of compromise or attacker name have been published. Google says it is working with law enforcement to identify the person or group responsible.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Alphabet’s <a target=\"_blank\" rel=\"noopener\" href=\"https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm\">Form 8-K</a> lists the breach under Item 1.05, the section for material cybersecurity incidents. That placement matters. The SEC’s corporate finance chief <a target=\"_blank\" rel=\"noopener\" href=\"https://www.sec.gov/newsroom/whats-new/gerding-cybersecurity-incidents-05212024\">said in 2024</a> that Item 1.05 is meant for incidents a company has judged material, with other events reported elsewhere on the form.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;Google’s security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google has seen no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally. Google is working with law enforcement to investigate the incident and to identify the attacker.&#8221;</p>\n\n\n\n<h2 id=\"h-were-the-model-weights-stolen\" class=\"wp-block-heading\"><strong>Were the model weights stolen?</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Google has not said, and the answer largely decides how serious this breach is. Both the blog post and the SEC filing refer only to “code” and never mention weights.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The two are different assets. <a target=\"_blank\" rel=\"noopener\" href=\"https://saif.google/latest-insights/ai-development-primer\">Google’s own AI security primer</a> describes model code as the part that sets a model’s architecture. Weights are the numerical values learned in training that determine its output.</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>If only code was copied:</strong> a rival could learn how the models are built, but could not run them without the trained weights.</li>\n\n\n\n<li><strong>If weights were included:</strong> the thief could potentially run a private copy outside Google’s control. Google DeepMind has <a href=\"https://deepmind.google/blog/updating-the-frontier-safety-framework/\" target=\"_blank\" rel=\"noopener\">warned</a> that anyone holding a model’s weights can strip out most of its safeguards.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Code alone still has value to an attacker. Depending on what was taken, it could expose design choices, internal tooling or weaknesses to probe in the live services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The breach marks a shift from copying AI models through their public interfaces to breaking into the systems that host them. Reuters called it <a target=\"_blank\" rel=\"noopener\" href=\"https://www.rte.ie/news/business/2026/1229/1604263-code-of-2-gemini-ai-models-stolen-in-data-breach/\">one of the first disclosed thefts</a> of AI technology from a major Silicon Valley company.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In February, Google’s threat intelligence team reported a rise in <a target=\"_blank\" rel=\"noopener\" href=\"https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use\">distillation attacks</a>, in which someone queries a model at scale to train a copycat. At that point it had not seen advanced persistent threat groups attack frontier models directly.</p>\n\n\n\n<p class=\"wp-block-paragraph\">By September, the picture had darkened. Google’s researchers described <a target=\"_blank\" rel=\"noopener\" href=\"https://www.csoonline.com/article/4221307/threat-actors-are-coming-for-your-ai-assets-to-operationalize-their-use-of-ai.html\">extortion groups stealing AI models, prompts and source code</a> from victims, and distillation campaigns exceeding 100 million prompts.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Google has not said how much code was copied or whether model weights were part of it. It has also not explained how the credential was abused, or whether multi-factor authentication was in place. The company has not revealed how and when it detected the intrusion, or how long the attacker had access. It is also unclear whether the attacker has made any demand or tried to sell the code.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Google has not asked Gemini users or cloud customers to take any action. Its statement gives no reason to believe that accounts or API keys were exposed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is a developing story and will be updated as Google, Alphabet or law enforcement release more details.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-gemini-hacked/\">Google Gemini Hacked &#8211; Attackers Steal Data from Two Gemini 4 AI Models</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:000a246fc35fe2f6ee3e14de1cfc7acd18701d0a017358dcbcc94d1d0f8f51ea",
    "url": "https://cybersecuritynews.com/apache-activemq-flaw",
