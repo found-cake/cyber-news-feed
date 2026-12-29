@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-29T05:00:24Z",
+ "updated_at": "2026-12-29T06:00:17Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-29T05:00:24Z",
+  "last_success_at": "2026-12-29T06:00:17Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:5a2cdb197919bb2a01c9751f33573a6c4852056a0dc6c5791796bf8f4406cf5f",
+   "url": "https://cybersecuritynews.com/xmlseclibs-php-library-flaw",
+   "title": "Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents",
+   "published_at": "2026-12-29T05:21:02Z",
+   "published_raw": "Tue, 29 Dec 2026 05:21:02 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Php",
+    "Vulnerability"
+   ],
+   "description": "<p>A flaw in xmlseclibs, a PHP library with more than 101 million installs on Packagist, can cause affected applications to accept forged XML signatures as valid. Maintainer Rob Richards disclosed the issue on December 26 in GitHub advisory GHSA-mwcm-wf7h-hmgq. The advisory rates the flaw High, not Critical, and lists no CVE ID. Fixes are available [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xmlseclibs-php-library-flaw/\">Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188912",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-e846a5ed59-Critical-Flaw-in-PHP-Library-With-101-Million-Installs-Lets-Hackers-Forge-Signed-XML-Document.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188912",
+     "content_encoded": "<p class=\"wp-block-paragraph\">A flaw in xmlseclibs, a PHP library with more than 101 million installs on Packagist, can cause affected applications to accept <a href=\"https://cybersecuritynews.com/eight-nodebb-vulnerabilities/\" rel=\"noreferrer noopener\" target=\"_blank\">forged XML signatures </a>as valid.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Maintainer Rob Richards disclosed the issue on December 26 in <a href=\"https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">GitHub advisory GHSA-mwcm-wf7h-hmgq</a>. The advisory rates the flaw High, not Critical, and lists no CVE ID. Fixes are available in versions 3.2.1 and 5.0.3.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The install figure shows how widely the package has been distributed, not how many applications are vulnerable. Some projects install xmlseclibs directly, while others receive it through another dependency.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Whether a deployment is exposed depends on the library version, the signature algorithms the application accepts, and how it loads its verification key.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Applications verify XML signatures to confirm data came from a trusted source and wasn&#8217;t changed in transit. One method supported by the library, HMAC-SHA1, relies on a secret shared by the sender and receiver.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Affected releases did not always reject an empty verification key. As a result, an application could treat XML content supplied by an attacker as properly signed even when no valid secret was configured.</p>\n\n\n\n<h2 id=\"h-xmlseclibs-php-library-flaw\" class=\"wp-block-heading\"><strong>xmlseclibs PHP Library Flaw</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Versions 3.2.0 and earlier accepted both empty keys and keys that were never loaded. Versions 4.0.0 through 4.0.2 rejected missing keys but still accepted empty ones. On versions 5.0.0 through 5.0.2, exposure is narrower because the standard verifier turns off HMAC-SHA1 by default.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Applications that enable the older algorithm or use low-level verification code still need to review their setup. The maintainer says applications that always load a non-empty secret, certificate, or public key are not affected by this specific flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The distinction matters for SAML, a standard used for single sign-on. A signature check can help decide whether to trust a message about a user&#8217;s identity. However, the presence of xmlseclibs alone does not establish a login bypass.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News has covered separate cases involving <a href=\"https://cybersecuritynews.com/saml-bypass-authentication-on-github-enterprise-servers/\" rel=\"noopener\" target=\"_blank\">GitHub Enterprise Server SAML authentication</a> and a <a href=\"https://cybersecuritynews.com/ruby-saml-library-vulnerability/\" rel=\"noopener\" target=\"_blank\">Ruby SAML library flaw</a>. Both involved XML signature checks, but this empty-key bug caused neither.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Teams on the 3.x branch should move to 3.2.1, which rejects verification when the HMAC key is missing or empty. Users on 4.x or affected 5.x releases should move to 5.0.3, which <a href=\"https://cybersecuritynews.com/steal-hashicorp-release-keys/\" rel=\"noreferrer noopener\" target=\"_blank\">rejects empty HMAC keys</a> during signing and verification, even in legacy mode. The 4.x branch is no longer supported, and moving to 5.x requires PHP 8.3 or later.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Check the deployed composer.lock for robrichards/xmlseclibs, even if the package is not listed as a direct dependency. If another package prevents the upgrade, check whether a newer release of that package allows the patched version.</p>\n\n\n\n<p class=\"wp-block-paragraph\">While arranging the update, ensure verification stops when the expected key is absent or empty, and leave HMAC-SHA1 disabled on 5.x unless required. After rollout, confirm the patched version is running and test that valid documents still pass. At the same time, missing or empty keys cause verification to fail.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xmlseclibs-php-library-flaw/\">Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:fe4226b64e4de8e972ab279c17eb1990d81cf990def06c67ef7211d36b677976",
    "url": "https://cybersecuritynews.com/citrix-cloud-breach",
