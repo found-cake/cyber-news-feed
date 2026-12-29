@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-29T12:00:38Z",
+ "updated_at": "2026-12-29T13:00:20Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-29T11:00:17Z",
-  "last_error_at": "2026-12-29T12:00:38Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-29T13:00:20Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:000a246fc35fe2f6ee3e14de1cfc7acd18701d0a017358dcbcc94d1d0f8f51ea",
+   "url": "https://cybersecuritynews.com/apache-activemq-flaw",
+   "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+   "published_at": "2026-12-29T11:14:58Z",
+   "published_raw": "Tue, 29 Dec 2026 11:14:58 +0000",
+   "categories": [
+    "Apache",
+    "Cyber Security News",
+    "Vulnerability",
+    "cyber security"
+   ],
+   "description": "<p>Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket connector an attacker can reach. Apache recommends upgrading to 5.19.13 or 6.4.1, depending on the release branch. Both [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-activemq-flaw/\">Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=188941",
+   "authors": [
+    {
+     "name": "Abinaya",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b07e78186b-Critical-Apache-ActiveMQ-Flaw-Lets-Hackers-Execute-Malicious-Code-Without-Login-.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "188941",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker <a href=\"https://cybersecuritynews.com/apache-activemq-vulnerability-3/\" rel=\"noreferrer noopener\" target=\"_blank\">run malicious code</a> without logging in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket connector an attacker can reach.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apache recommends upgrading to 5.19.13 or 6.4.1, depending on the release branch. Both updates were released on December 25, 2026, a day before Apache disclosed the flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ActiveMQ is a Java-based message broker that passes messages between applications. Its WebSocket support lets web applications exchange messages with the broker over a persistent connection.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apache says WebSocket transport is disabled in the standard broker configuration. However, administrators should check the settings their systems actually use rather than assume the default still applies.</p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-apache-activemq-flaw\"><strong>Apache ActiveMQ Flaw</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The bug occurs when ActiveMQ and a client agree on which messaging protocol to<a href=\"https://cybersecuritynews.com/milk-dragon-aitm-kit/\" rel=\"noreferrer noopener\" target=\"_blank\"> use over a WebSocket connection</a>. ActiveMQ does not properly limit which connection handler it can select at that stage.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As a result, a vulnerable broker can load attacker-controlled settings before it checks the client’s identity or permissions. Any code that runs through the flaw would have the same access as the broker process, which could include files and other resources available to its service account.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Both standard WebSocket (WS) and encrypted WebSocket (WSS) connectors are affected. Encryption protects traffic in transit, but it does not fix how the broker handles the connection.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A broker does not have to face the public internet to be at risk. An attacker who already has access to a private network could still reach an enabled connector there. <a href=\"https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Apache lists affected releases</a> from 5.14.0 up to, but not including, 5.19.13, and from 6.0.0 up to, but not including, 6.4.1.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The affected components named in the disclosure include ActiveMQ, ActiveMQ Broker, ActiveMQ HTTP, ActiveMQ OSGi, and ActiveMQ All. Apache credits researcher Kimheng Lim, also known as scarface, with finding the flaw.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should check which broker version is running and whether a WS or WSS connector is enabled. Prioritize upgrades for brokers with reachable <a href=\"https://cybersecuritynews.com/marimo-security-vulnerability/\" rel=\"noreferrer noopener\" target=\"_blank\">WebSocket endpoints</a>, including those exposed through a reverse proxy.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If an upgrade must wait, turn off unused WebSocket connectors and limit access to those that applications still need. These steps reduce exposure, but upgrading fixes the underlying flaw. After updating, confirm that the broker is running the fixed version and that its messaging clients can still connect.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apache’s disclosure does not report active exploitation of this flaw. It is separate from the <a href=\"https://cybersecuritynews.com/threat-actors-exploit-apache-activemq-server-vulnerability/\" rel=\"noopener\" target=\"_blank\">older ActiveMQ flaw linked to a LockBit ransomware incident</a> and the <a href=\"https://cybersecuritynews.com/apache-activemq-vulnerabilities/\" rel=\"noopener\" target=\"_blank\">ActiveMQ bugs that could crash brokers or allow unauthorized access</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For this issue, the first question is whether an unpatched broker has a reachable WebSocket connector. The Apache mailing list advisory and the Rapid7 vulnerability entry detail the affected versions and fixes.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" rel=\"noreferrer noopener nofollow\" target=\"_blank\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-activemq-flaw/\">Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:4a8b21ea7af73d4a5d784d2d708c1b7db9683726e106175ff9c71257b008afb9",
    "url": "https://cybersecuritynews.com/halo2shell-0-day-exploit",
