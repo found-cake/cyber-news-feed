@@ -1,15 +1,37 @@
 {
  "schema_version": 1,
  "source": "boannews",
- "updated_at": "2026-12-29T09:00:18Z",
+ "updated_at": "2026-12-29T10:00:33Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-29T09:00:18Z",
+  "last_success_at": "2026-12-29T10:00:33Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:57da4bbf97c9f363cd033e972c85708336f17326420d40de62f5f04abd0f4b40",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148333",
+   "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+   "published_at": "2026-12-29T18:04:18Z",
+   "published_raw": "2026-12-29 18:04:18",
+   "categories": [
+    "사건·사고",
+    "긴급경보"
+   ],
+   "description": "네오위즈가 운영하는 게임 포털 피망에서 클라우드 접근 키 악용으로 이용자 정보가 유출됐다.네오위즈는 29일 피망 공지사항에서 외부 무단 접근으로 이용자 개인정보가 유출된 사실을 확인했다고 밝혔다. 지난 10일경 클라우드 서비스 접근 키를 악용한 외부 침입이 발생해 클라우드 저장소 파일 일부가 외부로 전송된 것. 다만 구체적 유출 규모와 피해 계정 수는 공지에 담기지 않았다.유출 항목은 △회원번호 △온라인 본인확인 식별값인 연계정보(CI) △중복가입확인정보(DI·미등록자 제외)다. 현재 사용 중인 계정뿐 아니라 과거 이용했거나 탈퇴한",
+   "feed_id": "",
+   "authors": [
+    {
+     "name": "조재호 기자",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:f81992f447e86ab1cf382f07e66ae514816680fbb71bedfc692367599322ffa2",
    "url": "https://www.boannews.com/news/articleView.html?idxno=148332",
@@ -4102,28 +4124,6 @@
     "국제"
    ],
    "description": "마이크로소프트가 윈도우 결함 ‘IIS2Bleed’(CVE-2026-145705)가 실제 공격에 쓰였다고 확인했다. 마이크로소프트는 최근 보안 권고문을 수정해 “악용됐다는 믿을 만한 증거가 있다”고 밝혔다. 다만 공격 규모나 피해 기관 같은 세부 내용은 공개하지 않았다.이 결함은 윈도우에서 웹 요청을 처리하는 커널 드라이버 HTTP.sys에 있다. 메모리를 정해진 범위 밖까지 읽는 오류여서 권한 없는 공격자도 IIS 웹서버를 멈추게 하거나 원격에서 코드를 실행할 수 있다. 공격자는 이 결함으로 ASP.NET 암호화·검증 키(machi",
-   "feed_id": "",
-   "authors": [
-    {
-     "name": "정지원 기자",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:47f8977eddc3be8235712294ff72b2df8e36946326be0d812f8c4ee2b0ef17c4",
-   "url": "https://www.boannews.com/news/articleView.html?idxno=148087",
-   "title": "투자하라더니 휴대폰 장악... 가짜 거래소가 퍼뜨린 악성코드 ‘고스트브로커’",
-   "published_at": "2026-12-19T10:00:00Z",
-   "published_raw": "2026-12-19 10:00:00",
-   "categories": [
-    "사건·사고",
-    "국제"
-   ],
-   "description": "보안 기업 이셋(ESET)이 가짜 투자 플랫폼 ‘오로라EX’(AuroraEx)에서 퍼진 안드로이드 악성코드 ‘고스트브로커’(GhostBroker)의 분석 결과를 17일(현지시각) 공개했다. 이 사이트에선 아이폰을 노린 악성코드 ‘다크소드브로커’(DarkSwordBroker)도 함께 퍼졌다.오로라EX는 가상자산과 외환, 원자재, 귀금속을 거래할 수 있다고 내세운 플랫폼이다. 이셋은 이 사이트가 돈을 넣게 한 뒤 출금을 막는 이른바 ‘돼지 도살’(pig butchering) 투자 사기에 쓰인 것으로 본다. 추천 코드가 있어야 가입할 수",
    "feed_id": "",
    "authors": [
     {
