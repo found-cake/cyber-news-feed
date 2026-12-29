@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2026-12-29T07:00:15Z",
+ "updated_at": "2026-12-29T08:00:18Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-29T07:00:15Z",
+  "last_success_at": "2026-12-29T08:00:18Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -254,6 +254,33 @@
    "source_metadata": {}
   },
   {
+   "id": "sha256:342f77946780c1c80571b029dac980be1121ec87fce42b0d90f0095aaacdee3f",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "published_at": "2026-12-29T07:50:25Z",
+   "published_raw": "2026-12-29T13:20:25.636+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-6242037666850525537",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s260-e100/byte.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
    "id": "sha256:2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5",
    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
@@ -310,7 +337,7 @@
   {
    "id": "sha256:38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "published_at": "2026-12-28T17:00:39Z",
    "published_raw": "2026-12-28T22:30:39.549+05:30",
    "categories": [
@@ -787,33 +814,6 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s260-e100/android-ios.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "published_at": "2026-12-19T07:23:54Z",
-   "published_raw": "2026-12-19T12:53:54.214+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-4386702420195140998",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s260-e100/linux-tcp%20%281%29.png",
      "kind": "thumbnail",
      "medium": ""
     }
