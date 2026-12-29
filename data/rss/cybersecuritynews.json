@@ -1,15 +1,83 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-29T04:00:22Z",
+ "updated_at": "2026-12-29T05:00:24Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-29T04:00:22Z",
+  "last_success_at": "2026-12-29T05:00:24Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:fe4226b64e4de8e972ab279c17eb1990d81cf990def06c67ef7211d36b677976",
+   "url": "https://cybersecuritynews.com/citrix-cloud-breach",
+   "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+   "published_at": "2026-12-29T04:54:25Z",
+   "published_raw": "Tue, 29 Dec 2026 04:54:25 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices. Citrix says it cut off the attacker’s access, rebuilt the service on new servers, and notified affected customers directly. The company is treating all credentials and keys stored [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/citrix-cloud-breach/\">Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=189234",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-38355e31a3-Citrix-Cloud-Breach.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "189234",
+     "content_encoded": "<p class=\"wp-block-paragraph\">An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Citrix says it cut off the attacker’s access, rebuilt the service on new servers, and notified affected customers directly. The company is treating all credentials and keys stored for affected customers as exposed, even if they were encrypted.</p>\n\n\n\n<h2 id=\"h-citrix-cloud-breach\" class=\"wp-block-heading\"><strong>Citrix Cloud Breach</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The attacker exploited CVE-2026-90436, a known vulnerability affecting Apache Axis 1.4, a component that handles messages between applications. The vulnerability allowed the attacker to compromise one cloud server without signing in. From there, the intruder reached other parts of the live service, including customer databases, backup data and service credentials.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Citrix says it has no evidence that the attacker accessed other Citrix or Cloud Software Group products or services. It has not named a suspect or disclosed how many customers were affected. The breach is separate from the <a href=\"https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/\">recent attacks on Citrix NetScaler management systems</a>, which involved a different product and vulnerability.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The data involved depends on what each affected customer stored in CEM. It can include usernames, email addresses, mobile numbers, device details and location history. Directory and gateway settings may also have been exposed, along with passwords, access tokens, certificates and keys configured in the service.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Citrix’s decision to treat encrypted credentials as exposed does not mean it confirmed that the attacker decrypted them. It means customers should replace those credentials rather than assume they remain safe. Citrix says it replaced credentials, keys and certificates it manages. Customers still need to replace the ones they configured.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Citrix recommends that every CEM cloud customer rotate credentials, even if it did not receive a breach notice. Administrators should replace API keys and access tokens, including Apple VPP and DEP tokens, and renew or replace Apple Push Notification service certificates.</p>\n\n\n\n<p class=\"wp-block-paragraph\">They should also reset Active Directory and Microsoft Entra ID credentials used by CEM, including the LDAP service account password, and change Wi-Fi and VPN passwords set in device policies.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Security teams should review devices enrolled through CEM and accounts set up through the service for unfamiliar activity dating back to December 24. Citrix also advises customers to warn users about phishing that uses their names, email addresses or mobile numbers and assess whether local privacy laws require them to notify anyone.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Organizations running XenMobile Server on their own infrastructure were not part of the cloud breach. However, Cloud Software Group says it has seen exploitation of the same vulnerability on unprotected XenMobile servers. Its <a href=\"https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">December 28 security bulletin, CTX697472</a>, tells administrators to install 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix, or a later release in the same version series.</p>\n\n\n\n<p class=\"wp-block-paragraph\">NetScaler has released updated web application firewall rules to help block attempts against this vulnerability. Those rules are distinct from the software updates covered in our <a href=\"https://cybersecuritynews.com/citrix-netscaler-adc-and-gateway-rce/\">NetScaler ADC and Gateway patch report</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For cloud customers, Citrix has already applied the server-side fix. Replacing customer-managed credentials remains necessary because the fix closes the entry point but does not invalidate credentials that may have been copied.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/citrix-cloud-breach/\">Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:0c5cdce47e9f9c4c3e0696ade02f17a57a210c942bb5dba4e0894366846e73b2",
+   "url": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection",
+   "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+   "published_at": "2026-12-29T04:25:29Z",
+   "published_raw": "Tue, 29 Dec 2026 04:25:29 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. The protection is on by default and stops an entire message from reaching recipients when it contains a blocked attachment. The change is not the introduction of file blocking itself. It [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/\">Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=189162",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-4cc14beb8c-Microsoft-Teams-Weaponizable-File-Protection.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "189162",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The protection is on by default and stops an entire message from reaching recipients when it contains a blocked attachment. The change is not the introduction of file blocking itself. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It lets organizations replace Microsoft’s recommended list with one that reflects their own security needs, according to <a href=\"https://learn.microsoft.com/en-us/microsoftteams/weaponizable-file-protection-teams#customize-file-extensions-blocked-by-weaponizable-file-protection\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Microsoft’s Teams documentation</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The change builds on <a href=\"https://cybersecuritynews.com/microsoft-teams-messaging-safety-defaults/\" target=\"_blank\" rel=\"noopener\">Microsoft’s earlier Teams messaging safety defaults</a>, which enabled file type protection for organizations that had not saved their own settings. </p>\n\n\n\n<h2 id=\"h-microsoft-teams-weaponizable-file-protection\" class=\"wp-block-heading\"><strong>Microsoft Teams Weaponizable File Protection</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The default list covers Windows executables (<code>.exe</code>), Windows Installer packages (<code>.msi</code>), command scripts (<code>.cmd</code>), and Word documents that can run macros (<code>.docm</code>). </p>\n\n\n\n<p class=\"wp-block-paragraph\">These formats have legitimate uses, but they can also run code or install software. Teams blocks them based on their extensions, not on proof that a particular file contains malware.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Teams checks the attachment’s file extension before delivering the message. If the extension is on the block list, Teams withholds both the file and the message text. The sender sees a notice and can edit the original message, remove the attachment, and send the text again.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Recipients see that Teams blocked a message for security reasons, but they cannot read its contents or download the file. The details they see can vary by Teams client version.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The protection does not apply when users chat with themselves. In conversations with people from other organizations, Microsoft says the protection applies to everyone if any participating organization has it enabled. </p>\n\n\n\n<p class=\"wp-block-paragraph\">That means an external participant can see a message blocked even if their own organization has turned off the feature.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An attachment block does not make every download offered in chat safe. In a <a href=\"https://cybersecuritynews.com/microsoft-teams-phishing/\" target=\"_blank\" rel=\"noopener\">Teams phishing campaign that delivered SynkLoader malware</a>, an attacker posing as IT support persuaded an employee to download a Windows installer from a cloud storage link. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The installer was not sent as a Teams attachment, so an attachment extension check would not have stopped that delivery.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the Teams admin center, go to Messaging &gt; Messaging settings &gt; Messaging safety and confirm that Weaponizable file protection is on. Administrators can add or remove extensions in the list and save their changes. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Microsoft also supports configuration through the <code>Set-CsTeamsMessagingConfiguration</code> PowerShell command. A custom list can contain between 1 and 250 extensions, with up to 30 characters per entry.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The trade-off is that a custom list replaces Microsoft’s recommended list rather than adding to it. Once an organization switches, it stops receiving Microsoft’s automatic list updates. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should carry over the default entries they still need and assign someone to review the custom list. Selecting Reset to default restores Microsoft’s list and resumes automatic updates.</p>\n\n\n\n<p class=\"wp-block-paragraph\">File type blocking is separate from <a href=\"https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-for-spo-odfb-teams-about\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Safe Attachments in Microsoft Defender for Office 365</a>, which can open files in an isolated environment to check how they behave. An attachment that passes the extension check has not been declared safe. </p>\n\n\n\n<p class=\"wp-block-paragraph\">For security teams, the decision is whether a business need justifies maintaining a separate list. If Microsoft’s list already meets that need, keeping the default preserves automatic updates without requiring administrators to track changes themselves.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/\">Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:d1d5d7a014a8532f85e6cce7b486af20607f4d52bd2fa34efab92991b2b2dda0",
    "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack",
