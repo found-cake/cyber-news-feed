@@ -1,15 +1,51 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2026-12-30T03:00:46Z",
+ "updated_at": "2026-12-30T04:00:40Z",
  "retention_days": 10,
  "status": {
-  "ok": false,
-  "last_success_at": "2026-12-30T02:00:33Z",
-  "last_error_at": "2026-12-30T03:00:46Z",
-  "last_error": "fetch https://cybersecuritynews.com/feed/: unexpected feed response: received HTML content-type \"text/html\""
+  "ok": true,
+  "last_success_at": "2026-12-30T04:00:40Z",
+  "last_error_at": null,
+  "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:01cfba8a441efb52cd296ff83ee0614ca5acecda313dfaa41a17ceec17c4e0aa",
+   "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation",
+   "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+   "published_at": "2026-12-30T02:33:22Z",
+   "published_raw": "Wed, 30 Dec 2026 02:33:22 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-glibc-privilege-escalation/\">26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=189628",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-4253ed306a-26-Year-Old-Linux-glibc-Flaw.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "189628",
+     "content_encoded": "<p class=\"wp-block-paragraph\">A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the <code>su</code> utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, 2026, and assigned it a severity score of 7.8 out of 10.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The key word is local. The vulnerability does not let someone gain root on a Linux server simply by reaching it over the internet. It gives someone who can already run code on the machine a way to gain full control.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Cyber Security News previously covered the issue in its <a href=\"https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/\">report on the four December glibc advisories</a>. Wakefield’s later write-up explains why the risk varies even between installations of the same Linux release.</p>\n\n\n\n<h2 id=\"h-26-year-old-linux-glibc-flaw\" class=\"wp-block-heading\"><strong>26-Year-Old Linux glibc Flaw</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Some Linux tools, including <code>su</code>, can start with elevated rights so they can perform tasks that ordinary users cannot. Those tools still need to handle routine tasks, such as displaying a translated error message.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.openwall.com/lists/oss-security/2026/12/08/8\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">GNU C Library advisory</a> says glibc let a setting named <code>OUTPUT_CHARSET</code>, which controls how text is encoded, reach programs running in secure mode when it should have blocked it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Wakefield found that converting a translated message could erase the marker that tells the program where the text ends. The program could then read past the message and treat nearby data as instructions for formatting the output. Because this happened while the process already had elevated rights, an error message became a route to root before authentication.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-9-16 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<div class=\"youtube-embed\" data-video_id=\"\"><iframe title=\"26 Year Old Linux glibc Flaw\" width=\"563\" height=\"1000\" src=\"https://www.youtube.com/embed/XVcMcFlxVzE?feature=oembed&#038;enablejsapi=1\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div>\n</div></figure>\n\n\n\n<p class=\"wp-block-paragraph\">The 26-year history does not mean the same technique worked unchanged since 2000. The advisory lists upstream glibc versions 2.2 through 2.44 as affected, but Wakefield traced its demonstrated route to two changes made in 2020.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Distribution maintainers also brought those changes into some older packages, including Debian 11 and Red Hat Enterprise Linux 8. That makes the distribution’s patch status more useful than the upstream version number alone.</p>\n\n\n\n<h2 id=\"h-which-linux-systems-need-the-update\" class=\"wp-block-heading\"><strong>Which Linux Systems need the Update?</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Wakefield confirmed root access</a> on tested versions of Debian, Ubuntu, Red Hat Enterprise Linux, Fedora, Amazon Linux, Arch and openSUSE. Installed translations mattered.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Desktop images often included them, while the Ubuntu server and cloud images in the report lacked the translations needed for the demonstrated technique unless a language pack was added. Alpine and other systems that use musl instead of glibc are not affected by this vulnerability.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is separate from the <a href=\"https://cybersecuritynews.com/glibc-vulnerability/\" target=\"_blank\" rel=\"noreferrer noopener\">2025 glibc vulnerability involving library search paths</a>, but both cases show why privileged programs must limit which settings they accept from ordinary users. The new fix removes <code>OUTPUT_CHARSET</code> before a privileged program starts and makes glibc’s translation code ignore it in secure mode. Normal translated messages still work.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Administrators should install the fixed glibc package through their distribution’s package manager and check the installed package against the vendor’s notice for CVE-2026-136270.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The upstream fix is recorded for glibc 2.45, but a vendor can ship it in an older package. Prioritize shared Linux hosts and systems that run code from less trusted users. Do not treat a minimal installation or a missing language pack as a substitute for patching.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-glibc-privilege-escalation/\">26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:4162c52f2127fe0628ac8c57752ff1e600158ea9458fc645a5258c020f987c67",
    "url": "https://cybersecuritynews.com/google-gemini-hacked",
