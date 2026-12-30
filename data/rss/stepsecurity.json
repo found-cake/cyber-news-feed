@@ -1,15 +1,63 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-30T21:00:58Z",
+ "updated_at": "2026-12-30T22:01:11Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-30T21:00:58Z",
+  "last_success_at": "2026-12-30T22:01:11Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:692757c0c5e13f193099bf37a3fe90c9735c751995e639a459c01a07c17d29d7",
+   "url": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
+   "title": "ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc",
+   "published_at": "2026-12-30T21:47:25Z",
+   "published_raw": "Wed, 30 Dec 2026 21:47:25 GMT",
+   "categories": [],
+   "description": "Version 1.2.30 of ByteDance's UI-TARS MCP filesystem server still follows symlinks out of its allowed folder. What we tested, and how to find and replace it.",
+   "feed_id": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b357a29cb90966c917ee0c1_6b3579bac322f660538b98d9_ui-tars-mcp-symlink-escape-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b357a29cb90966c917ee0c1_6b3579bac322f660538b98d9_ui-tars-mcp-symlink-escape-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+   "published_at": "2026-12-30T21:14:41Z",
+   "published_raw": "Wed, 30 Dec 2026 21:14:41 GMT",
+   "categories": [],
+   "description": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
+   "feed_id": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:2d36a549f68a833ad6be52e78e5def938b57f06b22b7d00075afa829c3de2e59",
    "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
@@ -76,30 +124,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b306217f1f39e05f7dfbe46_6b306178f1f39e05f7dfa6c0_open-mercato-ci-incident-hero.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce",
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
-   "published_at": "2026-12-25T17:52:36Z",
-   "published_raw": "Fri, 25 Dec 2026 17:52:36 GMT",
-   "categories": [],
-   "description": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
-   "feed_id": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
      "kind": "content",
      "medium": "image"
     }
