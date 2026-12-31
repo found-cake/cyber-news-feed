@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2026-12-31T10:00:44Z",
+ "updated_at": "2026-12-31T11:00:37Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-31T10:00:44Z",
+  "last_success_at": "2026-12-31T11:00:37Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -13,9 +13,9 @@
   {
    "id": "sha256:692757c0c5e13f193099bf37a3fe90c9735c751995e639a459c01a07c17d29d7",
    "url": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
-   "title": "ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc",
-   "published_at": "2026-12-31T05:55:48Z",
-   "published_raw": "Thu, 31 Dec 2026 05:55:48 GMT",
+   "title": "ByteDance MCP Filesystem Server: Symlinks in a Cloned Git Repo Expose SSH Keys and .zshrc",
+   "published_at": "2026-12-31T10:55:42Z",
+   "published_raw": "Thu, 31 Dec 2026 10:55:42 GMT",
    "categories": [],
    "description": "Version 1.2.30 of ByteDance's UI-TARS MCP filesystem server still follows symlinks out of its allowed folder. What we tested, and how to find and replace it.",
    "feed_id": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",

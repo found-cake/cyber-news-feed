@@ -1,15 +1,119 @@
 {
  "schema_version": 1,
  "source": "securityweek",
- "updated_at": "2026-12-31T10:00:44Z",
+ "updated_at": "2026-12-31T11:00:37Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2026-12-31T10:00:44Z",
+  "last_success_at": "2026-12-31T11:00:37Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:37606d98cfaa75c4991bef97b71d4ddb4d5e14d673f39762f0d76b4c2a59daa8",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "published_at": "2026-12-31T10:47:21Z",
+   "published_raw": "Thu, 31 Dec 2026 10:47:21 +0000",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "In Other News"
+   ],
+   "description": "<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/\">In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51799",
+   "authors": [
+    {
+     "name": "SecurityWeek News",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:f0a0960fb42f3d8ace91f336da212116a9cdb5332197be233d56982bb473a0d9",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "published_at": "2026-12-31T10:30:44Z",
+   "published_raw": "Thu, 31 Dec 2026 10:30:44 +0000",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Featured",
+    "VMware",
+    "vulnerability"
+   ],
+   "description": "<p>CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/\">Third VMware vCenter Flaw Flagged as Exploited in Two Months</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51796",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
+  {
+   "id": "sha256:871c850320bbe9c8c2bd7a806b6cdbf68fe58a3f08c9f4807fa8a48038a5d484",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "published_at": "2026-12-31T10:11:07Z",
+   "published_raw": "Thu, 31 Dec 2026 10:11:07 +0000",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Featured",
+    "social engineering",
+    "Zoho"
+   ],
+   "description": "<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/\">Zoho Customer Data Exfiltrated in Social Engineering Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "feed_id": "https://www.securityweek.com/?p=51793",
+   "authors": [
+    {
+     "name": "Ionut Arghire",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [],
+   "source_metadata": {
+    "securityweek": {
+     "image": {
+      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
+      "title": "SecurityWeek",
+      "link": "https://www.securityweek.com/",
+      "width": "32",
+      "height": "32"
+     }
+    }
+   }
+  },
   {
    "id": "sha256:24b8663e625e97336949cf216df3b7e4e829a17e187c1fc81ef5ad2a59bf8483",
    "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries",
@@ -1571,40 +1675,6 @@
    "authors": [
     {
      "name": "Eduard Kovacs",
-     "uri": "",
-     "email": ""
-    }
-   ],
-   "media": [],
-   "source_metadata": {
-    "securityweek": {
-     "image": {
-      "url": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg",
-      "title": "SecurityWeek",
-      "link": "https://www.securityweek.com/",
-      "width": "32",
-      "height": "32"
-     }
-    }
-   }
-  },
-  {
-   "id": "sha256:d05dd1d110c7de2a78579dc6dbfa1810f3951379789f5e5fc5cd9b0ff54ce764",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "published_at": "2026-12-21T10:40:10Z",
-   "published_raw": "Mon, 21 Dec 2026 10:40:10 +0000",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "HMRC",
-    "UK"
-   ],
-   "description": "<p>HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/\">British Tax Agency Data Breach Impacts 8.5 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "feed_id": "https://www.securityweek.com/?p=51627",
-   "authors": [
-    {
-     "name": "Ionut Arghire",
      "uri": "",
      "email": ""
     }
