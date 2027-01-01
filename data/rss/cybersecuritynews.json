@@ -1,15 +1,85 @@
 {
  "schema_version": 1,
  "source": "cybersecuritynews",
- "updated_at": "2027-01-01T05:00:28Z",
+ "updated_at": "2027-01-01T06:00:27Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2027-01-01T05:00:28Z",
+  "last_success_at": "2027-01-01T06:00:27Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:3d7f556605102ae19d10971031a0e6155ac6727e72b14e0c22a25f086b3102fd",
+   "url": "https://cybersecuritynews.com/gemini-4-neon-2",
+   "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+   "published_at": "2027-01-01T05:51:13Z",
+   "published_raw": "Fri, 01 Jan 2027 05:51:13 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News",
+    "Vulnerability",
+    "Vulnerability News"
+   ],
+   "description": "<p>Google’s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix. The Sashiko design document says the team checked the finding against [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gemini-4-neon-2/\">Google&#8217;s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=190241",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-243d01fe69-Gemini-4-Neon-2-Linux-kernel-deadlock.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "190241",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Google’s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://github.com/sashiko-dev/sashiko/blob/main/designs/DESIGN_TLA_STAGE.md\" target=\"_blank\" rel=\"noopener\">Sashiko design document</a> says the team checked the finding against the mainline Linux <code>v7.4-rc1</code> source and found it remained unfixed in that tree. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The document does not identify a CVE, list affected distributions, or establish that the issue can be triggered remotely.</p>\n\n\n\n<h2 id=\"h-google-gemini-4-neon-2-discovers-linux-kernel-deadlock\" class=\"wp-block-heading\"><strong>Google Gemini 4 Neon 2 Discovers Linux Kernel Deadlock</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">The pilot used a model labeled <code>gemini-4-neon-2-high</code> to review kernel code with Sashiko. The affected component, Intel CATPT, is part of the Linux ALSA System on Chip audio subsystem. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A deadlock occurs when operations cannot move forward because each is waiting for something another operation must do. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Sashiko describes the CATPT issue as a timing-dependent deadlock involving three operations. A review that examines each operation in isolation can miss the way they block one another.</p>\n\n\n\n<p class=\"wp-block-paragraph\">What makes the result notable is where it turned up. The researchers did not pick the CATPT commit because they already knew it contained a deadlock. It was one of four controls with no previous <code>Fixes:</code> tag linking it to a corrective commit. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The other three finished without a reported issue, although one initially produced an incorrect result that the reviewer later rejected. The CATPT finding also differs from <a href=\"https://cybersecuritynews.com/15-year-old-ghostlock-linux-kernel-vulnerability/\" target=\"_blank\" rel=\"noopener\">GhostLock, a separate Linux kernel issue</a> tied to privilege escalation. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The Sashiko report does not establish that the audio driver deadlock grants elevated access. <a href=\"https://github.com/sashiko-dev/sashiko\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Sashiko</a> is an open-source code review system that checks changes sent to Linux kernel mailing lists. The pilot paired Gemini with TLA+, a language for describing how software behaves, and TLC, a tool that checks the possible order of events within that description.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The distinction matters: TLC checks the model it is given, not the Linux kernel itself. Sashiko’s design calls for a separate review to confirm that the sequence flagged by TLC can happen in the actual code.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ten of the 14 commits contained known issues that earlier Sashiko reviews had missed. The pilot recovered the original issue in four cases, covering kernel memory walks, slab memory allocation, a BPF hash table, and SRCU, a mechanism that lets readers access shared data safely. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It raised different concerns in five more cases. One matched a separate upstream <code>io_uring</code> fix, while four had not been individually verified against the latest upstream code. </p>\n\n\n\n<p class=\"wp-block-paragraph\">In the remaining case, involving the kernel scheduler, TLC checked 371,189 states but missed the known issue because the model made the wrong assumption about when an operation could block.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That miss illustrates why a large search is not the same as a reliable one. Across 65 TLC calls, cases ending in a finding spent 0.9 to 9 seconds in the checker. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Cases ending without a finding took 15.3 to 86.1 seconds across their attempts. Three calls hit the 30-second limit. Those timings cover the checker, not the full review, and a run that reports no issue does not prove the patch is safe.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The reviewer reported that TLC confirmed a suspicion in all 10 cases that ended in a finding. It did not credit TLC with making any of those discoveries on its own. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The project still needs to rerun the same cases with the same model and instructions but without TLC, and compare the results with Sashiko v0.9.11. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Until then, it cannot say whether the newer Gemini model, the focused instructions, or the act of writing out the software’s behavior made the biggest difference.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The design keeps the new stage off by default and enables it selectively on the public Linux review service. When the stage is disabled, Sashiko adds no new review instructions, tools, or Java processes. That narrow rollout gives the team a way to test whether TLC catches problems that ordinary review would otherwise miss.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is separate from <a href=\"https://cybersecuritynews.com/sqlite-0-day-vulnerability/\" target=\"_blank\" rel=\"noopener\">Google’s Big Sleep work on SQLite</a>, which involved a disclosed security vulnerability. The CATPT report is evidence that AI-assisted review can uncover a timing issue in code selected as a control. It is not a patch notice, and it does not yet show that the extra checker improves Linux kernel reviews overall.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gemini-4-neon-2/\">Google&#8217;s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
+  {
+   "id": "sha256:fd5e5eed7a08ffc344fd774914eaad9c42fe263d7d7ed26b869a01a1a61d1e03",
+   "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach",
+   "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+   "published_at": "2027-01-01T05:26:30Z",
+   "published_raw": "Fri, 01 Jan 2027 05:26:30 +0000",
+   "categories": [
+    "Cyber Security",
+    "Cyber Security News"
+   ],
+   "description": "<p>Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID. In its December 31 incident notice, Foxit said attackers accessed some client secrets used for directory synchronization, along with credentials for SAML single sign-on. The company confirmed unauthorized Entra application sign-ins [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/\">Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+   "feed_id": "https://cybersecuritynews.com/?p=190292",
+   "authors": [
+    {
+     "name": "Guru Baran",
+     "uri": "",
+     "email": ""
+    }
+   ],
+   "media": [
+    {
+     "url": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-6da9ed8741-Foxit-Microsoft-Entra-ID-Breach.webp/Featuredimage",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {
+    "cybersecuritynews": {
+     "guid_is_permalink": "false",
+     "post_id": "190292",
+     "content_encoded": "<p class=\"wp-block-paragraph\">Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In its <a href=\"https://status.foxit.com/history/inci_EjaXR3OZucx42A\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">December 31 incident notice</a>, Foxit said attackers accessed some client secrets used for directory synchronization, along with credentials for SAML single sign-on. The company confirmed unauthorized Entra application sign-ins and said it was notifying affected customers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Foxit detected unusual activity on December 29 at 2:52 p.m. Pacific time and deployed an emergency fix on December 30 at 4 p.m. The fix addressed the vulnerability in the Admin Console, but it did not cancel secrets already taken. That left customers with a separate task: deleting the affected credentials from Microsoft Entra ID.</p>\n\n\n\n<h2 id=\"h-foxit-microsoft-entra-id-breach\" class=\"wp-block-heading\"><strong>Foxit Microsoft Entra ID Breach</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Security firm <a href=\"https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Huntress</a> initially reported more than 100 attempts across the environments it monitors, including 75 successful sign-ins. Its guidance flagged traffic from <code>149.88.98[.]71</code> between 07:18 and 07:34 UTC on December 31.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The requests used the user agent <code>python-requests/2.34.2</code>. The early count describes what Huntress observed, not the total number of affected customers.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A client secret works like a password for an app. Entra calls the identity that represents the app in a customer’s directory a service principal. It can sign in without an employee present, so resetting user passwords does not remove that access. The same distinction mattered in a separate case involving <a href=\"https://cybersecuritynews.com/stolen-entra-id-and-azure-credentials/\" target=\"_blank\" rel=\"noreferrer noopener\">stolen Microsoft Entra ID and Azure DevOps credentials</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Huntress saw token requests for Microsoft Graph, Azure Resource Manager, Key Vault, Azure Storage and Exchange Online, among other services. A token request is not proof that someone opened a mailbox or copied data.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A successful sign-in establishes that Entra accepted the credential. What the attacker could do next depended on the app’s permissions and cloud roles.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Start in the Entra admin center under Sign-in logs and open <a href=\"https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-service-principal-sign-ins\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Service principal sign-ins</a>. Search for the reported IP and time window, then look for other unfamiliar sources.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Do not rely on the app’s name alone, since a customer may have registered it under a different name. Record the application ID and review its API permissions, directory roles, and Azure role assignments.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Check Microsoft Graph activity logs if collection was already enabled, then review Entra audit logs and Azure Activity Log where relevant. These records help distinguish a sign-in from actions taken afterward.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the separate <a href=\"https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/\" target=\"_blank\" rel=\"noreferrer noopener\">Ivanti credential theft</a>, investigators found mailbox access and newly added app credentials in some environments. Those findings illustrate what responders can look for, not what happened in the Foxit case.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Foxit told customers to delete all directory synchronization secrets for the integration, including older and replacement secrets, even if they find no suspicious activity. In Entra, open App registrations, select the app and go to Certificates &amp; secrets. Do not create a new secret or resume synchronization until Foxit confirms it is safe.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers using SAML single sign-on should review their setup with their identity provider administrator while Foxit prepares separate guidance.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For other integrations, preserve sign-in and audit logs, pause any connection with a suspected exposed credential, and revoke that credential in the connected service. Organizations that manage multiple customers should check each environment separately.</p>\n\n\n\n<p style=\"background-image:linear-gradient(180deg,rgb(238,238,238) 87%,rgb(169,184,195) 100%);\" class=\"has-text-align-center has-background wp-block-paragraph\">Stay ahead of cyberattacks! Follow <strong>Cyber Security News</strong> on <strong><a href=\"https://news.google.com/publications/CAAqMggKIixDQklTR3dnTWFoY0tGV041WW1WeWMyVmpkWEpwZEhsdVpYZHpMbU52YlNnQVAB?hl=en-IN&amp;gl=IN&amp;ceid=IN:en\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">Google News</a></strong>, <strong><a href=\"https://x.com/The_Cyber_News\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">X</a></strong>, and <strong><a href=\"https://www.linkedin.com/company/cybers%E4%B8%80security%E4%B8%80news/\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">LinkedIn</a></strong> for breaking security alerts.</p>\n<p>The post <a href=\"https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/\">Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>"
+    }
+   }
+  },
   {
    "id": "sha256:3222945852e61988496832736f0ab6b63cbaef734b49697b95ba4fcb1df8ed5d",
    "url": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit",
