@@ -1,21 +1,45 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2027-01-01T09:00:28Z",
+ "updated_at": "2027-01-01T10:00:28Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2027-01-01T09:00:28Z",
+  "last_success_at": "2027-01-01T10:00:28Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
   {
+   "id": "sha256:886bd257fb9215712faf4cdae35e6c7f8610d84a4a705ba9499f4d2c068d0c2f",
+   "url": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns",
+   "title": "Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours",
+   "published_at": "2027-01-01T09:44:49Z",
+   "published_raw": "Fri, 01 Jan 2027 09:44:49 GMT",
+   "categories": [],
+   "description": "23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond.",
+   "feed_id": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b37354779986650c353a3c0_6b3734c3814c871e2f8f6e05_mcp-wallet-stealers-cover.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b37354779986650c353a3c0_6b3734c3814c871e2f8f6e05_mcp-wallet-stealers-cover.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
    "id": "sha256:5e8400d633cf0451dcd53b2534f486ffa15d4d0e8e7f5a3490acd16e91c1a5a2",
    "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
    "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
-   "published_at": "2027-01-01T08:26:50Z",
-   "published_raw": "Fri, 01 Jan 2027 08:26:50 GMT",
+   "published_at": "2027-01-01T09:23:14Z",
+   "published_raw": "Fri, 01 Jan 2027 09:23:14 GMT",
    "categories": [],
    "description": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.",
    "feed_id": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
@@ -220,30 +244,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2ab3d2ad0ec5dd4dad3345_6b2ab34fad0ec5dd4dad0023_leaderboardcoup-hero.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:c9c30ae85978e1962c4c5ea1e6477bb90692e9a6b103f7fbbf31310aac2d2170",
-   "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
-   "title": "pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline",
-   "published_at": "2026-12-22T09:43:15Z",
-   "published_raw": "Tue, 22 Dec 2026 09:43:15 GMT",
-   "categories": [],
-   "description": "pymilvus 3.0.6 on PyPI carried a credential stealer that runs on import. Two bugs stop it from sending data. Analysis, IOCs, and how to respond.",
-   "feed_id": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2a3d00b7f08fbd2d2e47f6_6b2a3c9b58e8e787bda5f943_pymilvus-3-0-6-cover.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2a3d00b7f08fbd2d2e47f6_6b2a3c9b58e8e787bda5f943_pymilvus-3-0-6-cover.png",
      "kind": "content",
      "medium": "image"
     }
