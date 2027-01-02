@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "source": "thehackernews",
- "updated_at": "2027-01-02T15:00:31Z",
+ "updated_at": "2027-01-02T16:00:44Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2027-01-02T15:00:31Z",
+  "last_success_at": "2027-01-02T16:00:44Z",
   "last_error_at": null,
   "last_error": null
  },
@@ -19,7 +19,7 @@
    "categories": [
     "threat-intelligence"
    ],
-   "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+   "description": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit",
    "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-4379715609077147648",
    "authors": [
     {
@@ -193,6 +193,33 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s260-e100/payment-skimmer.jpg",
+     "kind": "thumbnail",
+     "medium": ""
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:1b874118d154f4950a4bbf6bb85fba1fadaed9f4a1c0a6d91fa4dc9ec10a0d6f",
+   "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "published_at": "2027-01-02T15:34:53Z",
+   "published_raw": "2027-01-02T21:04:53.846+05:30",
+   "categories": [
+    "vulnerability"
+   ],
+   "description": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console.\n\nThe scope of the breach is below -\n\n\n  Sign-on configuration information for about 11,000 customer",
+   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1291646878334789097",
+   "authors": [
+    {
+     "name": "Ravie Lakshmanan",
+     "uri": "http://www.blogger.com/profile/09767675513435997467",
+     "email": "noreply@blogger.com"
+    }
+   ],
+   "media": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s260-e100/foxit.png",
      "kind": "thumbnail",
      "medium": ""
     }
@@ -814,33 +841,6 @@
    "media": [
     {
      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s260-e100/mongodb.jpg",
-     "kind": "thumbnail",
-     "medium": ""
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:4664bbacdfcd35bbab5ed5ab2be562861a730275f2dd6f20a9b0f7d95b5749e4",
-   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "published_at": "2026-12-23T15:43:25Z",
-   "published_raw": "2026-12-23T21:13:25.465+05:30",
-   "categories": [
-    "vulnerability"
-   ],
-   "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-   "feed_id": "tag:blogger.com,1999:blog-4802841478634147276.post-1709651507164175018",
-   "authors": [
-    {
-     "name": "Swati Khandelwal",
-     "uri": "http://www.blogger.com/profile/06009796704238391750",
-     "email": "noreply@blogger.com"
-    }
-   ],
-   "media": [
-    {
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s260-e100/grafana.jpg",
      "kind": "thumbnail",
      "medium": ""
     }
