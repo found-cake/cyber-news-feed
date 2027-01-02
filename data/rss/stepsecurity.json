@@ -1,15 +1,39 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2027-01-02T19:00:29Z",
+ "updated_at": "2027-01-02T20:00:28Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2027-01-02T19:00:29Z",
+  "last_success_at": "2027-01-02T20:00:28Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:47f123b985db538283f47d2c8597561b4a2f8f4374d850aca3464378d3d9a5d3",
+   "url": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
+   "title": "EPAM-Linked Open Source Projects Hit by a GitHub Actions Secret-Theft Campaign: Secrets Written to Public Build Logs",
+   "published_at": "2027-01-02T19:45:39Z",
+   "published_raw": "Sat, 02 Jan 2027 19:45:39 GMT",
+   "categories": [],
+   "description": "A GitHub Actions secret-theft campaign hit EPAM-linked and other open source projects. Timeline, affected software and what to do.",
+   "feed_id": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:1c604a106a3fffa9382948c208bfea6499c890b76035d550377c1576d818a7f7",
    "url": "https://www.stepsecurity.io/blog/canonical-juju-supply-chain-attack",
@@ -52,30 +76,6 @@
     },
     {
      "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b3929ff915a06934979f55f_6b3929bf5343f2e64be3d718_replicas-incident-hero-customer-workflows.png",
-     "kind": "content",
-     "medium": "image"
-    }
-   ],
-   "source_metadata": {}
-  },
-  {
-   "id": "sha256:47f123b985db538283f47d2c8597561b4a2f8f4374d850aca3464378d3d9a5d3",
-   "url": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
-   "title": "EPAM-Linked Open Source Projects Hit by a GitHub Actions Secret-Theft Campaign",
-   "published_at": "2027-01-02T16:48:48Z",
-   "published_raw": "Sat, 02 Jan 2027 16:48:48 GMT",
-   "categories": [],
-   "description": "A campaign is adding unauthorized GitHub Actions workflows to open source projects, including EPAM-linked ones. Affected maintainers have been notified.",
-   "feed_id": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
-   "authors": [],
-   "media": [
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
-     "kind": "thumbnail",
-     "medium": ""
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
      "kind": "content",
      "medium": "image"
     }
