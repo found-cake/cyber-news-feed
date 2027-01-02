@@ -1,15 +1,87 @@
 {
  "schema_version": 1,
  "source": "stepsecurity",
- "updated_at": "2027-01-02T16:00:44Z",
+ "updated_at": "2027-01-02T17:00:30Z",
  "retention_days": 10,
  "status": {
   "ok": true,
-  "last_success_at": "2027-01-02T16:00:44Z",
+  "last_success_at": "2027-01-02T17:00:30Z",
   "last_error_at": null,
   "last_error": null
  },
  "articles": [
+  {
+   "id": "sha256:56ecb15184a68e14858240970ae0213380b5945bbc9bc010c31d527f9884c61f",
+   "url": "https://www.stepsecurity.io/blog/replicas-github-app-compromise",
+   "title": "How the Replicas GitHub App Compromise Reached Customer Workflows",
+   "published_at": "2027-01-02T16:50:16Z",
+   "published_raw": "Sat, 02 Jan 2027 16:50:16 GMT",
+   "categories": [],
+   "description": "How the compromised Replicas GitHub App reached customer workflows, exposed a credential in GitHub Actions logs, and what customers should do.",
+   "feed_id": "https://www.stepsecurity.io/blog/replicas-github-app-compromise",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b3929ff915a06934979f55f_6b3929bf5343f2e64be3d718_replicas-incident-hero-customer-workflows.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b3929ff915a06934979f55f_6b3929bf5343f2e64be3d718_replicas-incident-hero-customer-workflows.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:47f123b985db538283f47d2c8597561b4a2f8f4374d850aca3464378d3d9a5d3",
+   "url": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
+   "title": "EPAM-Linked Open Source Projects Hit by a GitHub Actions Secret-Theft Campaign",
+   "published_at": "2027-01-02T16:48:48Z",
+   "published_raw": "Sat, 02 Jan 2027 16:48:48 GMT",
+   "categories": [],
+   "description": "A campaign is adding unauthorized GitHub Actions workflows to open source projects, including EPAM-linked ones. Affected maintainers have been notified.",
+   "feed_id": "https://www.stepsecurity.io/blog/epam-linked-open-source-github-actions-secret-theft-campaign",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b39270e4b3afd19eae498ff_6b3926ef34b26c3c43148465_epam-linked-ci-campaign-hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
+  {
+   "id": "sha256:1c604a106a3fffa9382948c208bfea6499c890b76035d550377c1576d818a7f7",
+   "url": "https://www.stepsecurity.io/blog/canonical-juju-supply-chain-attack",
+   "title": "Canonical Juju Supply Chain Attack: jujubot Abused to Exfiltrate Secrets Across Three GitHub Repositories",
+   "published_at": "2027-01-02T16:15:04Z",
+   "published_raw": "Sat, 02 Jan 2027 16:15:04 GMT",
+   "categories": [],
+   "description": "On January 2, 2027, the jujubot GitHub account pushed branches into three public Canonical Juju repositories and modified CI workflows to collect secrets. Six jobs uploaded secret dumps as GitHub Actions artifacts, and six image release jobs printed likely ECR credential material in public logs. Timeline, techniques, indicators, and open questions inside.",
+   "feed_id": "https://www.stepsecurity.io/blog/canonical-juju-supply-chain-attack",
+   "authors": [],
+   "media": [
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b391f8ad719452a5dbe6fc9_Juju%20CI%20Hijack%20Hero.png",
+     "kind": "thumbnail",
+     "medium": ""
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b391f8ad719452a5dbe6fc9_Juju%20CI%20Hijack%20Hero.png",
+     "kind": "content",
+     "medium": "image"
+    }
+   ],
+   "source_metadata": {}
+  },
   {
    "id": "sha256:a2d7bf814a3b8d71d3a09a6eb4a9c1a879ec8e67471bd08bd9f280b25a11bafa",
    "url": "https://www.stepsecurity.io/blog/dagster-supply-chain-attack",
